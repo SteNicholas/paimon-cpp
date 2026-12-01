@@ -1,0 +1,42 @@
+src/paimon/common/utils/arrow/mem_utils_test.cpp
+  s_5c7b830e39e7f9::t_b20cc9b65c7797 47,56-58,60,63-65,67,70-72,74,77,81,83-88,90,198-200,202,204-206,208,210-214,217-219,221-229,231-234
+  s_5c7b830e39e7f9::t_af45830828b803 25,220,230
+  s_69749c685d0f62::t_c2d3442d196499 40,42-46
+  s_254e0f34f4774b::t_e6c585a9b15bc7 49,51-54,82,89,201,203,207,209,215-216
+  s_254e0f34f4774b::t_53b43279a4a2d0 48
+src/paimon/common/utils/arrow/mem_utils.cpp
+  s_69749c685d0f62::t_84c2b542e5923f 71-73,89
+  s_69749c685d0f62::t_3040eaf0912ab9 91-92
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "228d2a6ea74cf93131d08b0373b2694498443ee9",
+  "prompts": {},
+  "sessions": {
+    "s_254e0f34f4774b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22fa1-1a4e-7983-a238-278179e7392a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    },
+    "s_5c7b830e39e7f9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22f9a-f381-7f82-9c51-f39d2b0e3763",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    },
+    "s_69749c685d0f62": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22f7d-21f7-79c1-8c36-38be58669a20",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    }
+  }
+}
