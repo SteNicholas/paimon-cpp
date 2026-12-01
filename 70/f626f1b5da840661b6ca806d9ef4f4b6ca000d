@@ -1,0 +1,31 @@
+src/paimon/common/utils/arrow/mem_utils_test.cpp
+  s_69749c685d0f62::t_c2d3442d196499 39-45
+  s_5c7b830e39e7f9::t_b20cc9b65c7797 46,50-51,53-55,57,60-62,64,67-69,71,74,78-87,195-230
+src/paimon/common/utils/arrow/mem_utils.cpp
+  s_69749c685d0f62::t_84c2b542e5923f 71-73,89
+  s_69749c685d0f62::t_3040eaf0912ab9 91-92
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "70f626f1b5da840661b6ca806d9ef4f4b6ca000d",
+  "prompts": {},
+  "sessions": {
+    "s_5c7b830e39e7f9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22f9a-f381-7f82-9c51-f39d2b0e3763",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    },
+    "s_69749c685d0f62": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22f7d-21f7-79c1-8c36-38be58669a20",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    }
+  }
+}
