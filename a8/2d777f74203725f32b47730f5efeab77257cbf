@@ -1,0 +1,22 @@
+src/paimon/common/utils/arrow/mem_utils.cpp
+  s_69749c685d0f62::t_3040eaf0912ab9 91-92
+  s_69749c685d0f62::t_84c2b542e5923f 71-73,89
+src/paimon/common/utils/arrow/mem_utils_test.cpp
+  s_69749c685d0f62::t_c2d3442d196499 39-45,54,62,189-191,195-197,205-208,212-216
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a82d777f74203725f32b47730f5efeab77257cbf",
+  "prompts": {},
+  "sessions": {
+    "s_69749c685d0f62": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22f7d-21f7-79c1-8c36-38be58669a20",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    }
+  }
+}
