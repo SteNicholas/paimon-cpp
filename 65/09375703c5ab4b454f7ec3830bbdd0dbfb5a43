@@ -1,0 +1,37 @@
+src/paimon/core/utils/snapshot_manager_test.cpp
+  h_c2741d62aa4e6d 24,27,31,33,36-37,584-668,682-716,722-786
+  h_c2741d62aa4e6d 669-681,717-721
+src/paimon/common/fs/resolving_file_system_test.cpp
+  h_c2741d62aa4e6d 62-63,234-271
+src/paimon/rest/rest_token_file_system.cpp
+  h_c2741d62aa4e6d 122-126
+src/paimon/core/utils/snapshot_manager.cpp
+  h_c2741d62aa4e6d 301
+src/paimon/common/fs/file_system_test.cpp
+  h_c2741d62aa4e6d 27,37,1499-1509,1514-1559
+  h_c2741d62aa4e6d 1510-1513
+include/paimon/fs/file_system.h
+  h_c2741d62aa4e6d 331-342
+src/paimon/common/fs/resolving_file_system.h
+  h_c2741d62aa4e6d 57
+src/paimon/rest/rest_token_file_system.h
+  h_c2741d62aa4e6d 89
+src/paimon/common/fs/resolving_file_system.cpp
+  h_c2741d62aa4e6d 132-136
+src/paimon/common/fs/file_system.cpp
+  h_c2741d62aa4e6d 100-103
+src/paimon/rest/rest_token_file_system_test.cpp
+  h_c2741d62aa4e6d 848-908,919-920
+  h_c2741d62aa4e6d 235,909-918
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6509375703c5ab4b454f7ec3830bbdd0dbfb5a43",
+  "prompts": {},
+  "humans": {
+    "h_c2741d62aa4e6d": {
+      "author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    }
+  }
+}
