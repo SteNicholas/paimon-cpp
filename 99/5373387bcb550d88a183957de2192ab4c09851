@@ -1,0 +1,102 @@
+src/paimon/core/table/source/data_evolution_full_text_read.cpp
+  h_f0a0fbe8c9b934 110-111,191-192,252,257-259,269-270,307-309,330,353-354,473-478,553-555,576-577,579,584-585,592,594,638
+src/paimon/common/global_index/hybrid_search_ranker_test.cpp
+  h_f0a0fbe8c9b934 1-80,82-117
+  h_f0a0fbe8c9b934 81
+src/paimon/core/table/source/raw_full_text_read_impl.h
+  h_f0a0fbe8c9b934 24,32,76-78
+include/paimon/global_index/global_indexer.h
+  h_f0a0fbe8c9b934 93-98
+src/paimon/common/global_index/scored_global_index_result_utils.cpp
+  h_f0a0fbe8c9b934 31-33,58-65
+src/paimon/indexer/lumina/lumina_index_searcher.h
+  h_f0a0fbe8c9b934 55-56
+src/paimon/core/table/source/raw_full_text_read_impl.cpp
+  h_f0a0fbe8c9b934 203-204,216-218
+src/paimon/core/table/source/filtered_row_id_reader.cpp
+  h_f0a0fbe8c9b934 44,46,73-78,125-126,134-135,149-162,175-176
+src/paimon/core/table/source/table_search_context.cpp
+  h_f0a0fbe8c9b934 1-423
+src/paimon/core/table/format/format_table_test.cpp
+  h_f0a0fbe8c9b934 67,71,657-664
+include/paimon/global_index/hybrid_search_ranker.h
+  h_f0a0fbe8c9b934 1-54
+include/paimon/table/source/vector_search_builder.h
+  h_f0a0fbe8c9b934 1-76
+include/paimon/defs.h
+  h_f0a0fbe8c9b934 668-671,673-674,676-678,685
+src/paimon/indexer/lumina/lumina_global_index.cpp
+  h_f0a0fbe8c9b934 264-265
+src/paimon/common/global_index/hybrid_search_ranker.cpp
+  h_f0a0fbe8c9b934 1-128
+include/paimon/table/source/vector_read.h
+  h_f0a0fbe8c9b934 1-39
+src/paimon/indexer/lumina/lumina_index_searcher.cpp
+  h_f0a0fbe8c9b934 40-49
+src/paimon/core/global_index/global_index_scan_impl.cpp
+  h_f0a0fbe8c9b934 219-230,233-273,276,279,287-291,294-300,314-317,329-330,332-333,336-362,366,370-376,396-423,425-426,431-436
+src/paimon/core/table/source/table_search_context.h
+  h_f0a0fbe8c9b934 1-102
+docs/source/user_guide/global_index.rst
+  h_f0a0fbe8c9b934 455,542-659
+src/paimon/indexer/lumina/lumina_global_index.h
+  h_f0a0fbe8c9b934 74-77
+docs/source/api/global_index.rst
+  h_f0a0fbe8c9b934 67-86
+src/paimon/core/table/source/data_evolution_full_text_read.h
+  h_f0a0fbe8c9b934 35,76,82-84,110-111,115,120-121
+src/paimon/common/defs.cpp
+  h_f0a0fbe8c9b934 176-177
+src/paimon/core/table/source/filtered_row_id_reader.h
+  h_f0a0fbe8c9b934 25,54,61-62,72-75,80-83,110
+src/paimon/core/table/source/vector_search_builder.cpp
+  h_f0a0fbe8c9b934 1-478
+include/paimon/predicate/vector_search.h
+  h_f0a0fbe8c9b934 104-107
+src/paimon/core/global_index/global_index_scan_impl.h
+  h_f0a0fbe8c9b934 43-44,69-82,87,90-91,105-107,128-136,139
+src/paimon/core/table/source/hybrid_search_builder.cpp
+  h_f0a0fbe8c9b934 1-211
+include/paimon/catalog/table.h
+  h_f0a0fbe8c9b934 39-40,104-108
+include/paimon/table/source/vector_scan.h
+  h_f0a0fbe8c9b934 1-44
+src/paimon/core/table/table.cpp
+  h_f0a0fbe8c9b934 21-23,33-40
+include/paimon/table/source/hybrid_search_builder.h
+  h_f0a0fbe8c9b934 1-83
+src/paimon/common/global_index/scored_global_index_result_utils.h
+  h_f0a0fbe8c9b934 23,25,38-49
+src/paimon/core/table/file_store_table.h
+  h_f0a0fbe8c9b934 91-93,106
+src/paimon/CMakeLists.txt
+  h_f0a0fbe8c9b934 89,524-526,714,1109
+src/paimon/indexer/lumina/lumina_global_index_test.cpp
+  h_f0a0fbe8c9b934 344,347-378
+  h_f0a0fbe8c9b934 345-346
+test/inte/global_index_test.cpp
+  h_f0a0fbe8c9b934 74-75,2116,2126-2129,2149-2188,4188-4287,4344,4368-4373,4433-4451,4454,4471,4475-4476,4480-4486,4494-4497,4500-4505,4514-4515,4527-4535
+src/paimon/common/global_index/global_index_utils.h
+  h_f0a0fbe8c9b934 39-52,130-143
+src/paimon/core/table/source/hybrid_search_builder_test.cpp
+  h_f0a0fbe8c9b934 1-197,210-264,266,269-288,292-299,303-428,430-433,436,439-522,528-529,531-535,547-618,621,645-770,776-778,785-936
+  h_f0a0fbe8c9b934 198-209,265,267-268,289-291,300-302,429,434-435,437-438,523-527,530,536-546,619-620,622-644,771-775,779-784
+src/paimon/core/table/source/data_evolution_full_text_scan.cpp
+  h_f0a0fbe8c9b934 309
+src/paimon/common/global_index/global_index_utils_test.cpp
+  h_f0a0fbe8c9b934 181,186-187
+  h_f0a0fbe8c9b934 26-27,33,182-185,189-234
+src/paimon/core/table/source/filtered_row_id_reader_test.cpp
+  h_f0a0fbe8c9b934 33,37,39,111-128
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "995373387bcb550d88a183957de2192ab4c09851",
+  "prompts": {},
+  "humans": {
+    "h_f0a0fbe8c9b934": {
+      "author": "子懿 <ziyi.jxf@antgroup.com>"
+    }
+  }
+}
