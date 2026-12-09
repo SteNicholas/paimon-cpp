@@ -1,0 +1,204 @@
+src/paimon/format/orc/orc_file_batch_reader_test.cpp
+  s_42264307b7cbdd::t_63bb712cca4534 1327,1331,1347-1353,1362-1366,1368-1370,1384-1385,1393-1425
+benchmark/benchmark_suite.cpp
+  s_42264307b7cbdd::t_acce98f394b486 299-303,305-307,400-403,405
+include/paimon/data/shredding/map_shared_shredding_schema_utils.h
+  s_c4f6820bd68b9c::t_a48de3ac3f01c5 34
+  s_c4f6820bd68b9c::t_c951c2e345fc06 33
+src/paimon/format/parquet/page_filtered_row_group_reader_test.cpp
+  s_42264307b7cbdd::t_1eb89d93d39a36 83-86,89,121,123-126,132-141,1021,2009,3033,3107,3125
+cmake_modules/ThirdpartyToolchain.cmake
+  s_056067ed067066::t_05c18f971be1ac 1132
+  s_42264307b7cbdd::t_e25e02a099a896 2077-2078,2087,2115
+  s_c86f89b4852b54::t_fa5880cf6ed356 1146
+src/paimon/format/parquet/file_reader_wrapper.cpp
+  s_c4f6820bd68b9c::t_83683052a81b81 122-123,130,138,144,181,184
+  s_c4f6820bd68b9c::t_6e157ec2c884c6 145-147
+  s_8e4c685f8ee3af::t_e799650d989f23 126-127,132-135,150
+  s_c4f6820bd68b9c::t_a151ade2c658ad 259-261,566-568
+  s_c86f89b4852b54::t_4e76334baf2bf1 125,129
+third_party/versions.txt
+  s_42264307b7cbdd::t_49f2322fe81757 67-68
+cmake_modules/arrow.diff
+  s_c4f6820bd68b9c::t_c951c2e345fc06 684,707,716,726,736
+  s_c4f6820bd68b9c::t_2789660b49769a 581
+  s_42264307b7cbdd::t_d48c5380d2b3d3 19,22,25-55,58-74,77-148,150,163,166,178,185-186,223,249,275,318-319,324,331,336,343-344,346-351,355,370,377-379,381,406,434,487,498,510-511,516-518,520,523,533,536,551,567,570,584,624,631,640,653-654,662-665,669,680,705-706,737,744-747,753,755,763,766,784-785,807,819,840,843,847,919-920,943-944,946,956,965,982,1006,1009,1028,1031,1039,1045,1047,1053,1055,1069,1073-1078,1084,1086,1094-1095,1099-1103,1105,1111,1113,1119
+examples/CMakeLists.txt
+  s_42264307b7cbdd::t_68690db4adab96 21-22
+include/paimon/schema/schema.h
+  s_42264307b7cbdd::t_b4fab6d7b73e9b 24,28
+src/paimon/format/parquet/predicate_pushdown_test.cpp
+  s_42264307b7cbdd::t_de412bb997dd3f 107-108
+src/paimon/testing/arrow_compat/arrow/ipc/json_simple.h
+  s_42264307b7cbdd::t_2e815d895b2557 1-43
+test/inte/pk_compaction_inte_test.cpp
+  s_c4f6820bd68b9c::t_656c6f7c71f88b 1709-1712,1724-1727
+  s_cb096934a68d25::t_f316bee66556e2 1751-1752
+  s_056067ed067066::t_05c18f971be1ac 1693
+  s_cb096934a68d25::t_30f7cb2c4a2e9a 46,1750,1753-1755
+  s_cb096934a68d25::t_1f147fb6393e85 1701-1702,1733-1734,1743
+  s_cb096934a68d25::t_7f039c78e92b03 1713-1714,1728-1729,1741-1742
+  s_c4f6820bd68b9c::t_c951c2e345fc06 1735-1740
+src/paimon/format/parquet/column_index_filter_test.cpp
+  s_42264307b7cbdd::t_38cb0484082101 355-370,377-379
+src/paimon/format/parquet/parquet_format_writer_test.cpp
+  s_8e4c685f8ee3af::t_300c91b713220a 435-437,579-582,588
+  s_42264307b7cbdd::t_c1fefe1aed30ac 61,151-152,276-277,400-429,432-434,438-445,524-526,530-536,542-543,549-550,555,558,565-568,571-578,583,585-587,673,746,805,929
+  s_c86f89b4852b54::t_f36b72e3357b24 430-431
+  s_cb096934a68d25::t_e40725183c308a 527-529
+src/paimon/format/parquet/file_reader_wrapper_test.cpp
+  s_c86f89b4852b54::t_1985c6e5a3a617 450-451,461
+  s_c86f89b4852b54::t_fd7e2bc95ddcb4 476-477
+  s_c86f89b4852b54::t_b97a4346f857e7 37,57,445-449,452-460,462-475
+ci/scripts/build_paimon.sh
+  s_8e4c685f8ee3af::t_79eb7851796501 216-217
+src/paimon/core/operation/read_context.cpp
+  s_c4f6820bd68b9c::t_c951c2e345fc06 97-100
+docs/source/build_system.rst
+  s_42264307b7cbdd::t_b79440f6fe99b1 27-30,42-44,56
+  s_8e4c685f8ee3af::t_79eb7851796501 45-48
+src/paimon/format/parquet/parquet_stats_extractor_test.cpp
+  s_42264307b7cbdd::t_d3cdbf6fc7b4fc 147-149,165-167,198-200
+src/paimon/core/realtime/realtime_primary_key_writer.cpp
+  s_cb096934a68d25::t_64c9592b82621a 83-84,88,90
+  s_c4f6820bd68b9c::t_656c6f7c71f88b 87
+src/paimon/core/casting/cast_executor_test.cpp
+  s_cb096934a68d25::t_36216b24b27bf2 1958
+  s_cb096934a68d25::t_efeb8b085c5362 1355-1357,1388-1390
+  s_8e4c685f8ee3af::t_f26bb268c97d3c 1937,1948
+  s_cb096934a68d25::t_fb8fba60e79a6b 1954-1957
+  s_cb096934a68d25::t_7f039c78e92b03 1354,1387
+src/paimon/common/data/binary_string_test.cpp
+  s_42264307b7cbdd::t_b9972d2cd78c60 86-89,199-201,235-236
+README.md
+  s_42264307b7cbdd::t_094421159ea8a4 49-50
+src/paimon/common/utils/arrow/arrow_input_stream_adapter.cpp
+  s_42264307b7cbdd::t_565eeeec39e415 22,125-129,132,136-150,154,156,158-160,164,166-169,171-172,174
+  s_c4f6820bd68b9c::t_c951c2e345fc06 87,109
+  s_056067ed067066::t_277c379795ddeb 161-162,165
+ci/scripts/setup_flatc.sh
+  s_42264307b7cbdd::t_8499de68f639d2 39
+src/paimon/format/parquet/parquet_writer_builder.cpp
+  s_c86f89b4852b54::t_6247fd66ba7ac2 100
+  s_42264307b7cbdd::t_d6cd7c4ee11842 21,97-98,122-123
+  s_056067ed067066::t_05c18f971be1ac 99
+src/paimon/core/table/format/format_table.cpp
+  s_c4f6820bd68b9c::t_0a587fd1221f44 23
+src/paimon/core/io/key_value_in_memory_record_reader.cpp
+  s_cb096934a68d25::t_64c9592b82621a 136-137,143,145
+src/paimon/testing/utils/testharness.h
+  s_42264307b7cbdd::t_9585d731b575c4 56
+.github/workflows/build_and_test.yaml
+  s_42264307b7cbdd::t_1e8998ab71d682 67
+AGENTS.md
+  s_42264307b7cbdd::t_a2530cf5edddf6 63
+scripts/releasing/install_smoke/CMakeLists.txt
+  s_42264307b7cbdd::t_5614ef25aefcd1 22
+  s_056067ed067066::t_53f5454122dc39 26-27
+  s_056067ed067066::t_98ea4de4741b50 28-29
+scripts/releasing/install_smoke/main.cpp
+  s_42264307b7cbdd::t_9607dda2b3767e 24-26,34,37,44
+  s_c4f6820bd68b9c::t_c951c2e345fc06 23
+  s_056067ed067066::t_277c379795ddeb 30-33
+  s_056067ed067066::t_53f5454122dc39 35-36,45-48
+scripts/releasing/install_smoke/arrow_schema.cpp
+  s_056067ed067066::t_87772153ab2be2 23
+  s_056067ed067066::t_53f5454122dc39 1-22,24-46
+include/paimon/read_context.h
+  s_c4f6820bd68b9c::t_c951c2e345fc06 36-37,196
+src/paimon/common/predicate/literal_converter_test.cpp
+  s_42264307b7cbdd::t_649b0fc970ec43 192-194,196-197
+src/paimon/common/utils/binary_row_partition_computer_test.cpp
+  s_42264307b7cbdd::t_d2528312342e80 269
+src/paimon/common/utils/arrow/arrow_stream_adapter_test.cpp
+  s_c4f6820bd68b9c::t_1e362f202ae3ac 258-259
+  s_42264307b7cbdd::t_d5e9f0d87eab15 167-169,171-182,189-190,200,237-238
+  s_056067ed067066::t_277c379795ddeb 76-78,94,109,231
+  s_c4f6820bd68b9c::t_5bb20a04a491c2 75,85-87,89,235,245,249-257
+  s_8e4c685f8ee3af::t_300c91b713220a 183-188
+  s_c4f6820bd68b9c::t_5ccb634d6b7d3d 170,196
+src/paimon/common/utils/arrow/arrow_lifetime_failure_test.cpp
+  s_8e4c685f8ee3af::t_79eb7851796501 26
+CMakeLists.txt
+  s_42264307b7cbdd::t_19ec86d30c6401 20-21,46,286,288-289,390
+CONTRIBUTING.md
+  s_42264307b7cbdd::t_c142bcaccb2175 88-89
+src/paimon/format/parquet/variant_parquet_test.cpp
+  s_42264307b7cbdd::t_8d9a6ae0d622a2 552,600-602,721-723
+  s_cb096934a68d25::t_1f147fb6393e85 603-604
+  s_cb096934a68d25::t_fb8fba60e79a6b 605
+src/paimon/core/mergetree/compact/aggregate/field_listagg_agg_test.cpp
+  s_42264307b7cbdd::t_79091b553ee5f8 110-112,119,123,161
+src/paimon/format/parquet/file_reader_wrapper.h
+  s_c4f6820bd68b9c::t_83683052a81b81 159
+docs/source/building.rst
+  s_42264307b7cbdd::t_8f70a675181408 35,326-327
+src/paimon/common/utils/string_utils_test.cpp
+  s_42264307b7cbdd::t_013d70c29695f5 213,218-219,226,230-233,240
+src/paimon/format/parquet/parquet_file_batch_reader_test.cpp
+  s_42264307b7cbdd::t_a9f72c43171f2c 2360-2361,2456-2457
+src/paimon/format/orc/orc_file_batch_reader.cpp
+  s_42264307b7cbdd::t_3361ad7c4f6541 131-135,137,155
+docs/code-style.md
+  s_42264307b7cbdd::t_0a5294fdfc3b35 28-30
+src/paimon/core/realtime/realtime_reader_test.cpp
+  s_8e4c685f8ee3af::t_79eb7851796501 26
+src/paimon/common/utils/arrow/arrow_input_stream_adapter.h
+  s_42264307b7cbdd::t_1b9d9f0debe140 45-48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c4dec49b82d2bfcec85f0e7e4fe9a71a83164348",
+  "prompts": {},
+  "sessions": {
+    "s_056067ed067066": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22a91-095a-7301-b5ca-a492abe5538a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    },
+    "s_42264307b7cbdd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a212c5-ef89-7782-86bf-6b51939aced7",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "s_8e4c685f8ee3af": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22a74-7334-7003-b125-e28791a0f954",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    },
+    "s_c4f6820bd68b9c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22a56-f6ab-7d03-845b-edd3ca7dfc9b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    },
+    "s_c86f89b4852b54": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21316-8850-7e53-9f75-d31ebb9df05f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    },
+    "s_cb096934a68d25": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21369-877e-73a3-9b2a-d696c0f45460",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    }
+  }
+}

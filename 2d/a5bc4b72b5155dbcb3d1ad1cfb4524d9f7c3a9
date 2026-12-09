@@ -1,0 +1,34 @@
+src/paimon/core/utils/snapshot_manager_test.cpp
+  h_c2741d62aa4e6d 24,27,31,33,36-37,584-787
+src/paimon/rest/rest_token_file_system.cpp
+  h_c2741d62aa4e6d 122-126
+src/paimon/common/fs/file_system_test.cpp
+  h_c2741d62aa4e6d 27,37,1499-1558
+src/paimon/core/utils/snapshot_manager.cpp
+  h_c2741d62aa4e6d 301
+src/paimon/common/fs/resolving_file_system.h
+  h_c2741d62aa4e6d 57
+include/paimon/fs/file_system.h
+  h_c2741d62aa4e6d 331-342
+src/paimon/common/fs/resolving_file_system_test.cpp
+  h_c2741d62aa4e6d 62-63,234-271
+src/paimon/common/fs/resolving_file_system.cpp
+  h_c2741d62aa4e6d 132-136
+src/paimon/rest/rest_token_file_system_test.cpp
+  h_c2741d62aa4e6d 235,848-920
+src/paimon/rest/rest_token_file_system.h
+  h_c2741d62aa4e6d 89
+src/paimon/common/fs/file_system.cpp
+  h_c2741d62aa4e6d 100-103
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "2da5bc4b72b5155dbcb3d1ad1cfb4524d9f7c3a9",
+  "prompts": {},
+  "humans": {
+    "h_c2741d62aa4e6d": {
+      "author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    }
+  }
+}
