@@ -1,0 +1,33 @@
+src/paimon/rest/rest_catalog.cpp
+  s_a01e5681fac2d8::t_4cd5d02c79393f 359,367-369,447-452,454-455,469,472,478,517-520,527,535-536,538,553-555,573-591,679-685
+src/paimon/core/table/file_store.h
+  s_a01e5681fac2d8::t_bfd4394ed2075a 47,74-76
+src/paimon/core/catalog/version_managed_catalog.h
+  s_a01e5681fac2d8::t_b56d2c51a12b84 78-83,94-112
+src/paimon/core/operation/file_store_commit_impl_test.cpp
+  s_a01e5681fac2d8::t_00308edca4d400 4545-4581
+src/paimon/rest/rest_catalog_test.cpp
+  s_a01e5681fac2d8::t_7a03d1209ade1b 63,83,138,140-141,144,491,541-549,557,565-572,579,702-712,734,762-763,770-771,790-876,879,903-904,921-922,945,1569-1570,1573,1576,1972-2268
+src/paimon/core/table/file_store_table.cpp
+  s_a01e5681fac2d8::t_b8fd9bddbf5683 158-161,165-168,183,742-743,745,758-760,783-785
+docs/source/user_guide/catalog.rst
+  s_a01e5681fac2d8::t_829039c47ffcf4 203-209
+src/paimon/rest/rest_catalog.h
+  s_a01e5681fac2d8::t_84a69a2c567eaf 84-91,119-120,157,160-163
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c71d35ee5d5a5e0cd2ad9594c11aa8aeea22adc1",
+  "prompts": {},
+  "sessions": {
+    "s_a01e5681fac2d8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24fcd-1804-7050-82ac-4fcb33e89c16",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    }
+  }
+}
