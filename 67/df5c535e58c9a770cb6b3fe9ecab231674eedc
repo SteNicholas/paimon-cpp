@@ -1,0 +1,21 @@
+src/paimon/core/catalog/version_managed_catalog.h
+  s_a01e5681fac2d8::t_b56d2c51a12b84 78-87,98-116
+src/paimon/core/table/file_store.h
+  s_a01e5681fac2d8::t_bfd4394ed2075a 47,74-76
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "67df5c535e58c9a770cb6b3fe9ecab231674eedc",
+  "prompts": {},
+  "sessions": {
+    "s_a01e5681fac2d8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24fcd-1804-7050-82ac-4fcb33e89c16",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    }
+  }
+}
