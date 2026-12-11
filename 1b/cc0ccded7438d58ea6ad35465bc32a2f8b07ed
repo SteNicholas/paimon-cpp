@@ -1,0 +1,57 @@
+src/paimon/core/operation/file_store_commit_impl_test.cpp
+  s_a01e5681fac2d8::t_00308edca4d400 4545-4593
+docs/source/user_guide/catalog.rst
+  s_c4d0e4d944c461::t_66d039404df617 126-130,244-247
+  s_a01e5681fac2d8::t_829039c47ffcf4 206-220
+src/paimon/rest/rest_catalog.cpp
+  s_a01e5681fac2d8::t_4cd5d02c79393f 81-82,85-86,89,371,379-381,459-464,466-467,481,484,490,529-532,539,547-548,550,565-567,585-629,717-752
+  s_a01e5681fac2d8::t_1a156415b1c20c 79-80
+  s_a01e5681fac2d8::t_a03a77fd916cd7 83-84
+  s_a01e5681fac2d8::t_808289f8077a11 87-88
+  s_a01e5681fac2d8::t_0648b98d209a5b 90
+src/paimon/rest/rest_catalog.h
+  s_a01e5681fac2d8::t_84a69a2c567eaf 84-91,119-125,162,165-168
+  s_a01e5681fac2d8::t_9ff4b965cc32b2 169-171
+src/paimon/rest/rest_catalog_test.cpp
+  s_a01e5681fac2d8::t_7a03d1209ade1b 63,83,138,140-141,144,491,541-549,557,565-572,579,702-782,804,832-833,840-841,860-946,949,973-974,991-992,1015,1639-1640,1643,1646,2042-2836
+src/paimon/core/catalog/version_managed_catalog.h
+  s_a01e5681fac2d8::t_2960408cb51091 91
+  s_a01e5681fac2d8::t_b56d2c51a12b84 61,63,78,90,92,135-153,164-184
+  s_a01e5681fac2d8::t_fc85db6eb8aee1 64-74
+  s_a01e5681fac2d8::t_eebad640c315fc 79-89
+  s_a01e5681fac2d8::t_3fd9c8c9126de2 75-77
+  s_a01e5681fac2d8::t_5c026374de989a 62
+  s_a01e5681fac2d8::t_a6b5a19e7ee96b 93
+  s_a01e5681fac2d8::t_6247385ed19c57 58-60
+  s_a01e5681fac2d8::t_3bb025416e7c86 55-57
+src/paimon/core/table/table_factory.cpp
+  s_a01e5681fac2d8::t_fffd229405ef1a 91-98,100-104,106-123,129-131,161-171,197-203,205-222,224-228,235-236,263-273
+src/paimon/core/table/file_store_table.cpp
+  s_a01e5681fac2d8::t_b8fd9bddbf5683 158-161,165-168,183-186,380-405,454-459,747-761,763-767,771,773-774,784,797-799,822-824
+src/paimon/core/table/file_store.h
+  s_a01e5681fac2d8::t_bfd4394ed2075a 47,72
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1bcc0ccded7438d58ea6ad35465bc32a2f8b07ed",
+  "prompts": {},
+  "sessions": {
+    "s_a01e5681fac2d8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24fcd-1804-7050-82ac-4fcb33e89c16",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "s_c4d0e4d944c461": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26025-6f4a-7983-8d09-207eb162dd4d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    }
+  }
+}
