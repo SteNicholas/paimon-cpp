@@ -1,0 +1,155 @@
+src/paimon/format/nimble/nimble_file_format.cpp
+  h_9e29ead854b7fd 1-63
+src/paimon/format/nimble/nimble_types.h
+  h_9e29ead854b7fd 1-205
+src/paimon/core/operation/orphan_files_cleaner_test.cpp
+  h_9e29ead854b7fd 108,111
+benchmark/CMakeLists.txt
+  h_9e29ead854b7fd 46-53,87,108-123,150-165
+src/paimon/format/nimble/nimble_file_format_factory.cpp
+  h_9e29ead854b7fd 1-36
+src/paimon/format/nimble/nimble_schema.h
+  h_9e29ead854b7fd 1-53,56,58-81,96-98
+  h_9e29ead854b7fd 54-55,57,82-95
+docs/source/build_system.rst
+  h_9e29ead854b7fd 117
+src/paimon/format/nimble/nimble_column_writer.cpp
+  h_9e29ead854b7fd 1-753
+src/paimon/core/table/format/format_table_read.cpp
+  h_9e29ead854b7fd 72-76,84
+benchmark/nimble_format_benchmark.cpp
+  h_9e29ead854b7fd 1-468,470,475-537,540-1054,1059-1416
+  h_9e29ead854b7fd 469,471-474,538-539,1055-1058
+src/paimon/format/nimble/nimble_encoding_test.cpp
+  h_9e29ead854b7fd 1-688
+src/paimon/format/nimble/nimble_format_writer.h
+  h_9e29ead854b7fd 1-103
+src/paimon/format/nimble/nimble_decoder.cpp
+  h_9e29ead854b7fd 1-779
+src/paimon/format/nimble/nimble_schema.cpp
+  h_9e29ead854b7fd 1-426,491-531
+  h_9e29ead854b7fd 427-490
+src/paimon/format/nimble/nimble_encoder.cpp
+  h_9e29ead854b7fd 1-624
+src/paimon/format/nimble/nimble_file_batch_reader.h
+  h_9e29ead854b7fd 1-175,177-181
+  h_9e29ead854b7fd 176
+src/paimon/format/nimble/CMakeLists.txt
+  h_9e29ead854b7fd 1-66
+src/paimon/common/reader/prefetch_file_batch_reader_impl_test.cpp
+  h_9e29ead854b7fd 23,238-265,279-280,409-412,1517-1520,1523-1527,1549-1552,1584-1617
+  h_9e29ead854b7fd 1314-1323
+src/paimon/format/nimble/nimble_stats_extractor.h
+  h_9e29ead854b7fd 1-57
+src/paimon/format/nimble/nimble_tablet_reader.h
+  h_9e29ead854b7fd 1-85,87-125,128-150
+  h_9e29ead854b7fd 86,126-127
+src/paimon/format/nimble/nimble_column_writer.h
+  h_9e29ead854b7fd 1-70
+src/paimon/core/operation/orphan_files_cleaner_impl.cpp
+  h_9e29ead854b7fd 93-94
+src/paimon/format/nimble/nimble_compression.h
+  h_9e29ead854b7fd 1-71
+test/inte/write_and_read_inte_test.cpp
+  h_9e29ead854b7fd 379-426
+src/paimon/format/nimble/nimble_metadata.h
+  h_9e29ead854b7fd 1-132
+src/paimon/core/table/format/format_table_test.cpp
+  h_9e29ead854b7fd 615-617
+src/paimon/format/nimble/nimble_metadata.cpp
+  h_9e29ead854b7fd 1-618
+src/paimon/format/nimble/nimble_stats_extractor.cpp
+  h_9e29ead854b7fd 1-60
+src/paimon/core/table/format/format_table_write.cpp
+  h_9e29ead854b7fd 220
+src/paimon/format/nimble/nimble_tablet_reader.cpp
+  h_9e29ead854b7fd 1-38,43-261,281-287,291-317
+  h_9e29ead854b7fd 39-42,262-280,288-290
+test/generate_coverage.sh
+  h_9e29ead854b7fd 35
+include/paimon/table/format/format_table.h
+  h_9e29ead854b7fd 63
+src/paimon/format/nimble/nimble_flatbuffers.cpp
+  h_9e29ead854b7fd 1-342
+src/paimon/format/nimble/nimble_file_format_factory.h
+  h_9e29ead854b7fd 1-42
+benchmark/benchmark_suite.cpp
+  h_9e29ead854b7fd 214-220
+src/paimon/format/nimble/nimble_encoder.h
+  h_9e29ead854b7fd 1-60
+src/paimon/format/nimble/nimble_decoder.h
+  h_9e29ead854b7fd 1-105
+src/paimon/format/nimble/nimble_stats.cpp
+  h_9e29ead854b7fd 1-812
+src/paimon/format/nimble/nimble_compression.cpp
+  h_9e29ead854b7fd 1-175
+src/paimon/format/nimble/nimble_column_reader.h
+  h_9e29ead854b7fd 1-116
+docs/source/user_guide/format_table.rst
+  h_9e29ead854b7fd 30,162,194-195,299,307-309,327-329
+docs/source/building.rst
+  h_9e29ead854b7fd 193-194
+src/paimon/format/nimble/nimble_file_format_test.cpp
+  h_9e29ead854b7fd 1-39,41-172,174-726,731-754,805-859,877-1061
+  h_9e29ead854b7fd 40,173,727-730,755-804,860-876
+src/paimon/format/nimble/nimble_flatbuffers.h
+  h_9e29ead854b7fd 1-210
+src/paimon/format/nimble/nimble_file_batch_reader.cpp
+  h_9e29ead854b7fd 1-125,130-175,177-223,235-436,439-675
+  h_9e29ead854b7fd 126-129,176,224-234,437-438
+src/paimon/format/nimble/nimble_tablet_writer.cpp
+  h_9e29ead854b7fd 1-244
+src/paimon/core/table/format/format_table.cpp
+  h_9e29ead854b7fd 82-84,89,93-94,103-104
+ci/scripts/build_paimon.sh
+  h_9e29ead854b7fd 161
+src/paimon/core/table/format/format_data_split.h
+  h_9e29ead854b7fd 34-36
+CMakeLists.txt
+  h_9e29ead854b7fd 63,102-104,418-421,496-502,609-611
+src/paimon/format/nimble/nimble_reader_builder.h
+  h_9e29ead854b7fd 1-56
+src/paimon/format/nimble/nimble_stats.h
+  h_9e29ead854b7fd 1-114
+src/paimon/format/nimble/nimble_format_defs.h
+  h_9e29ead854b7fd 1-49,52,54-55,57-61
+  h_9e29ead854b7fd 50-51,53,56
+src/paimon/format/nimble/nimble_column_reader.cpp
+  h_9e29ead854b7fd 1-579
+src/paimon/format/nimble/nimble_writer_builder.cpp
+  h_9e29ead854b7fd 1-79
+src/paimon/format/nimble/nimble_format_writer.cpp
+  h_9e29ead854b7fd 1-236
+docs/source/examples/benchmark.rst
+  h_9e29ead854b7fd 43-47,239-251,254-287
+  h_9e29ead854b7fd 72-76,252-253
+src/paimon/format/nimble/nimble_writer_builder.h
+  h_9e29ead854b7fd 1-56
+src/paimon/format/nimble/nimble_bytes.h
+  h_9e29ead854b7fd 1-150
+docs/source/api/file_format.rst
+  h_9e29ead854b7fd 160-189,193-201,204-214,216-228,231-251
+  h_9e29ead854b7fd 190-192,202-203,215,229-230
+src/paimon/format/nimble/nimble_file_format.h
+  h_9e29ead854b7fd 1-54
+src/paimon/format/nimble/nimble_tablet_writer.h
+  h_9e29ead854b7fd 1-100
+benchmark/nimble_format_benchmark_test.cpp
+  h_9e29ead854b7fd 1-131,133-179,181-354,356-393,397-512
+  h_9e29ead854b7fd 132,180,355,394-396
+src/paimon/common/predicate/leaf_predicate_impl.h
+  h_9e29ead854b7fd 79-85
+src/paimon/common/predicate/predicate_test.cpp
+  h_9e29ead854b7fd 641-643,674-676
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "97ed10bce0a4e4cd91ed7d47d423836ca6dada0c",
+  "prompts": {},
+  "humans": {
+    "h_9e29ead854b7fd": {
+      "author": "Nicholas Jiang <programgeek@163.com>"
+    }
+  }
+}
