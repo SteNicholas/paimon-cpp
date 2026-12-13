@@ -18,6 +18,12 @@ src/paimon/core/core_options_test.cpp
   s_27cc258e664632::t_9b9a6cf9722062 602
   s_27cc258e664632::t_3e6d01e7612001 603
   s_27cc258e664632::t_29302b66e980a7 607-609
+src/paimon/format/parquet/page_filtered_row_group_reader.cpp
+  s_6bf0b646cfee28::t_fac2cc4d274703 406
+src/paimon/format/parquet/page_filtered_row_group_reader_test.cpp
+  s_6bf0b646cfee28::t_5d8a9139d8f0c9 2692
+  s_6bf0b646cfee28::t_2ca0b3a3c8f219 2663,2687,2688,2695,2697-2698
+  s_e27245c431f823::t_e3c40b45b390c0 909-910
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -25,10 +31,98 @@ src/paimon/core/core_options_test.cpp
   "base_commit_sha": "95740118c0b77d00ff4a79ccc547ef64485dc199",
   "prompts": {},
   "sessions": {
+    "s_044a48f7cbc758": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e9ae-2910-7702-a65d-e1621781ef0f",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
+    "s_175b57aec27acb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1dfe1-851a-7d00-953e-16e25689f22b",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
+    "s_190212ea5c4738": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1dfa1-4e16-78d0-8d6b-9307a6904d3d",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
+    "s_26d65d67962c52": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1dfeb-fc9d-7a53-9768-c00eb6d5ac1c",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
     "s_27cc258e664632": {
       "agent_id": {
         "tool": "codex",
         "id": "01a1ea2d-da4a-7461-ac3b-cf2a88278914",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
+    "s_2abf099275bf58": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1dfa9-d9ea-71d3-8cef-4b42d8f9effd",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
+    "s_2dfa7fe6b4b5a1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1df83-7030-7392-bf4d-e8ef5e25dd52",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
+    "s_58f2bdb4846980": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1df61-6b0d-7361-9218-7f06945bd659",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
+    "s_6bf0b646cfee28": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1de0f-cbc2-7171-aabe-57a2c82969f5",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": null
+    },
+    "s_8a5bdeb3a429ef": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1dfd2-ba12-7f50-bbd8-28b181fd3a0d",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
+    "s_e27245c431f823": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e980-943c-7cc1-b507-b93b1fb2c6f5",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
+    "s_f7af31fafe2a51": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1df97-ed3c-7981-8781-a1df0a8473c1",
         "model": "gpt-6-astra"
       },
       "human_author": null
