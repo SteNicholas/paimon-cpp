@@ -8,6 +8,7 @@ src/paimon/format/parquet/file_reader_wrapper_test.cpp
   s_c86f89b4852b54::t_b97a4346f857e7 37,57,445-449,452-460,462-475
   s_c86f89b4852b54::t_1985c6e5a3a617 450-451,461
   s_c86f89b4852b54::t_fd7e2bc95ddcb4 476-477
+  s_c86f89b4852b54::t_a839fa0ca3a3f4 476-477
 src/paimon/core/operation/read_context.cpp
   s_c4f6820bd68b9c::t_c951c2e345fc06 97-100
 docs/source/user_guide/data_types.rst
@@ -31,7 +32,8 @@ include/paimon/schema/schema.h
 src/paimon/core/casting/string_to_timestamp_cast_executor.h
   s_4ad49740514d60::t_6035b84e6a7a8e 40-41
 src/paimon/format/orc/orc_file_batch_reader_test.cpp
-  s_42264307b7cbdd::t_63bb712cca4534 1327,1331,1347-1353,1362-1366,1368-1370,1384-1385,1393-1425
+  s_42264307b7cbdd::t_63bb712cca4534 1327,1331,1347-1353,1362-1366,1368-1370,1384-1385,1393-1425,1393-1423
+  s_42264307b7cbdd::t_ad068886e8e747 1424-1425
 src/paimon/core/casting/cast_executor_test.cpp
   s_cb096934a68d25::t_7f039c78e92b03 1353,1385
   s_cb096934a68d25::t_efeb8b085c5362 1354-1356,1386-1388
@@ -49,7 +51,7 @@ scripts/releasing/install_smoke/main.cpp
   s_056067ed067066::t_277c379795ddeb 30-33
   s_056067ed067066::t_53f5454122dc39 35-36,45-48
   s_c4f6820bd68b9c::t_c951c2e345fc06 23
-  s_42264307b7cbdd::t_9607dda2b3767e 24-26,34,37,44
+  s_42264307b7cbdd::t_9607dda2b3767e 24-26,34,34-35,37,44
 cmake_modules/ThirdpartyToolchain.cmake
   s_056067ed067066::t_05c18f971be1ac 1132
   s_c86f89b4852b54::t_fa5880cf6ed356 1146
@@ -126,11 +128,12 @@ CMakeLists.txt
 src/paimon/format/parquet/file_reader_wrapper.cpp
   s_c4f6820bd68b9c::t_6e157ec2c884c6 145-147
   s_8e4c685f8ee3af::t_e799650d989f23 126-127,132-135
-  s_c86f89b4852b54::t_4e76334baf2bf1 125,129
+  s_c86f89b4852b54::t_4e76334baf2bf1 124-127,125,125-127,129,133-135
   s_c4f6820bd68b9c::t_83683052a81b81 122-123,130,138,144,181,184
   s_c4f6820bd68b9c::t_a151ade2c658ad 259-261,565-567
   s_4ad49740514d60::t_c3430ab765cee5 149-150,429,431-432
   s_4ad49740514d60::t_8dd0a0dad60727 430
+  s_c86f89b4852b54::t_5c88e9ca942aa2 132
 docs/code-style.md
   s_42264307b7cbdd::t_0a5294fdfc3b35 28-30
 src/paimon/core/io/key_value_in_memory_record_reader.cpp
@@ -141,7 +144,7 @@ scripts/releasing/install_smoke/arrow_schema.cpp
   s_4ad49740514d60::t_e488cb28ae2a8c 23,28
   s_4ad49740514d60::t_e05c9995af29ee 24-27
   s_056067ed067066::t_87772153ab2be2 22
-  s_056067ed067066::t_53f5454122dc39 1-21,29-51
+  s_056067ed067066::t_53f5454122dc39 1-21,23,29-51,30-51
 scripts/releasing/install_smoke/CMakeLists.txt
   s_056067ed067066::t_98ea4de4741b50 28-29
   s_42264307b7cbdd::t_5614ef25aefcd1 22
@@ -162,6 +165,8 @@ src/paimon/format/orc/orc_file_batch_reader.cpp
   s_4ad49740514d60::t_c3430ab765cee5 134-135
 AGENTS.md
   s_42264307b7cbdd::t_a2530cf5edddf6 63
+ci/scripts/download_release_asset.sh
+  s_cb096934a68d25::t_fe8ed2ad8c3b94 50
 ---
 {
   "schema_version": "authorship/3.0.0",
