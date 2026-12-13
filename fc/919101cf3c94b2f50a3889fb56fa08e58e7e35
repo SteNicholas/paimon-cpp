@@ -1,0 +1,48 @@
+src/paimon/format/parquet/parquet_format_writer_test.cpp
+  s_a5edfbaad73715::t_86e3d57b41f40a 533
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "fc919101cf3c94b2f50a3889fb56fa08e58e7e35",
+  "prompts": {},
+  "humans": {
+    "h_c2741d62aa4e6d": {
+      "author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    }
+  },
+  "sessions": {
+    "s_089ffe28a67219": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a210b6-ca78-7e63-8e44-62f6510abdc0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    },
+    "s_0b0aa738e8f92b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a210c8-5476-7173-b975-67996ed523cb",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    },
+    "s_2005b6a64ff085": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a210d8-1e69-74f0-a472-51d981911d68",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    },
+    "s_a5edfbaad73715": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20e58-89e9-7d53-9235-45f3fc28c3ff",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    }
+  }
+}
