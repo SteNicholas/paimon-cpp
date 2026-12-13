@@ -1,0 +1,14 @@
+build_support/tsan-suppressions.txt
+  h_c2741d62aa4e6d 38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "541584dd1e8bd2b71c430426daa756d271bcb8f9",
+  "prompts": {},
+  "humans": {
+    "h_c2741d62aa4e6d": {
+      "author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    }
+  }
+}
