@@ -6,12 +6,14 @@ include/paimon/write_context.h
   h_c2741d62aa4e6d 262-266
 src/paimon/core/catalog/version_managed_catalog.h
   h_c2741d62aa4e6d 26,29-30,34,36,42-93,135-153,164-184
+  s_a01e5681fac2d8::t_b56d2c51a12b84 135,143-144,164-165,170-176,179-184
 src/paimon/core/operation/file_store_commit_impl_test.cpp
   h_c2741d62aa4e6d 4544-4592
 src/paimon/core/table/file_store.cpp
   h_c2741d62aa4e6d 78,82,88-89
 src/paimon/core/table/file_store.h
   h_c2741d62aa4e6d 47,72
+  s_a01e5681fac2d8::t_bfd4394ed2075a 47,73
 src/paimon/core/table/file_store_table.cpp
   h_c2741d62aa4e6d 160-163,167-170,185-188,396-421,470-475,753-767,769-773,777,779-780,790,803-805,828-830
 src/paimon/core/table/file_store_table.h
@@ -35,6 +37,16 @@ src/paimon/testing/mock/mock_catalog.h
   "humans": {
     "h_c2741d62aa4e6d": {
       "author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    }
+  },
+  "sessions": {
+    "s_a01e5681fac2d8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24fcd-1804-7050-82ac-4fcb33e89c16",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
     }
   }
 }
