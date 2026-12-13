@@ -1,0 +1,14 @@
+docs/source/_static/versions.json
+  h_c2741d62aa4e6d 8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1606856d3061c22414ef1816b163f1d1ec536961",
+  "prompts": {},
+  "humans": {
+    "h_c2741d62aa4e6d": {
+      "author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    }
+  }
+}
