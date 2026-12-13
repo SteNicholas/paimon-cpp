@@ -1,0 +1,18 @@
+src/paimon/format/orc/orc_adapter.cpp
+  h_c2741d62aa4e6d 781,784-785
+src/paimon/format/orc/orc_adapter_test.cpp
+  h_c2741d62aa4e6d 498-517
+test/inte/write_and_read_inte_test.cpp
+  h_c2741d62aa4e6d 379-465
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9520864cb8b222a671eda24cf6c56b48231d63e5",
+  "prompts": {},
+  "humans": {
+    "h_c2741d62aa4e6d": {
+      "author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    }
+  }
+}
