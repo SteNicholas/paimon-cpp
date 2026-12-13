@@ -130,6 +130,7 @@ src/paimon/common/reader/concat_batch_reader_test.cpp
 src/paimon/core/operation/raw_file_split_read.cpp
   s_e7bf4c6619fd03::t_9e6d06491fba2a 183-186
   s_e7bf4c6619fd03::t_24bdf14f168c88 27
+  s_a3a2a9c029bf08::t_178c033cf9588b 183-184
 ---
 {
   "schema_version": "authorship/3.0.0",
