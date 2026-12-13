@@ -39,7 +39,7 @@ src/paimon/core/table/source/append_only_table_read.h
 src/paimon/core/table/format/lazy_concat_batch_reader_test.cpp
   s_adc59af3d8bc6f::t_685b27595572a1 265-269,271-272
   s_adc59af3d8bc6f::t_243b135c6c49c2 23,77,104,110-113,123-127,131
-  s_a3a2a9c029bf08::t_6af4ea045077e0 21-22,24,35,37,41,213-223,226-229,231,234,236-252
+  s_a3a2a9c029bf08::t_6af4ea045077e0 21-22,24,35,37,41,213-223,213-220,221-223,226-229,231,234,236-252
   s_c4f4ced7390e2a::t_2a9047c7e22398 190-195,291,352,354-357,371-372,374,387,391,393-394
   s_fe37d7014dee09::t_03cd126e0ddf6a 198,255
   s_0c9f420a8eb3d3::t_974c45ebfc68c8 351,353,358,360-362,370,375,390
@@ -47,8 +47,9 @@ src/paimon/core/table/format/lazy_concat_batch_reader_test.cpp
   s_4dcbd15ab5b274::t_f4170fb0212758 152-155,157,161,167-168,170-171,177-178,199
   s_a3a2a9c029bf08::t_3d4e5e4cf26f02 224-225,232,304-307,326,373
   s_adc59af3d8bc6f::t_4a9ec64fc01417 54-55,59,81-88,103,256-264,270,273-290
-  s_c4f4ced7390e2a::t_6a9dad118be7e5 33,45,140,147,151,158-159,162-164,169,175,179-180,185-189,196-197,200-202,204-210,294-303,308-325,327-344
+  s_c4f4ced7390e2a::t_6a9dad118be7e5 33,45,140,147,151,158-159,162-164,169,175,179-180,184-189,185-189,196-197,200-202,200-210,204-210,294-303,308-325,327-344
   s_350e6129f0b3df::t_545d86bc349d77 233
+  s_2d625ba106328b::t_e30ed42b9241bd 345-346
 src/paimon/core/core_options_test.cpp
   s_27cc258e664632::t_ef56762f72b76a 615-618
   s_27cc258e664632::t_31449bc61fc9ff 620-621
@@ -83,12 +84,12 @@ src/paimon/core/table/source/table_read_utils.cpp
   s_adc59af3d8bc6f::t_09f292c025170f 22
   s_adc59af3d8bc6f::t_685b27595572a1 45,47,83
 src/paimon/core/table/source/table_read_test.cpp
-  s_c4f4ced7390e2a::t_2a9047c7e22398 394-398,419-420,430,434
+  s_c4f4ced7390e2a::t_2a9047c7e22398 394-398,419-420,419-421,430,434
   s_adc59af3d8bc6f::t_685b27595572a1 449-450
   s_adc59af3d8bc6f::t_a335c37e3bbdd9 38,62,370-393,399-400,404-410,414-418,436,438-448,451-482,484-487,489-498,500-508
   s_0c9f420a8eb3d3::t_974c45ebfc68c8 509-545,548-561
   s_a3a2a9c029bf08::t_3d4e5e4cf26f02 401-403,432,546-547
-  s_a3a2a9c029bf08::t_6af4ea045077e0 22,411-413,421-429,431,433,435,437,483,488,499
+  s_a3a2a9c029bf08::t_6af4ea045077e0 22,411-413,421-429,421,422-429,431,433,435,437,483,488,499
 src/paimon/core/table/format/lazy_concat_batch_reader.h
   s_adc59af3d8bc6f::t_591bb6daa494e8 39-41
   s_75f4efcf521bef::t_d026a2022857a4 45-46
@@ -101,7 +102,7 @@ src/paimon/core/core_options.h
   s_a3a2a9c029bf08::t_d4ad7a6852ba89 129
 src/paimon/core/table/source/table_read_utils.h
   s_adc59af3d8bc6f::t_09f292c025170f 44
-  s_adc59af3d8bc6f::t_591bb6daa494e8 1-43,45-47,51-55
+  s_adc59af3d8bc6f::t_591bb6daa494e8 1-43,1-35,36-43,45-47,51-55
   s_c4f4ced7390e2a::t_fed174c1172ce7 48-50
 test/inte/realtime_write_inte_test.cpp
   s_adc59af3d8bc6f::t_9034d75e26cfc2 6379,6409-6414
@@ -115,6 +116,12 @@ test/inte/realtime_write_inte_test.cpp
   s_adc59af3d8bc6f::t_67a14a8e008f62 199-200,203-204,216-218,234,4209,4212-4213,6403,6438-6467,6469-6488,6519-6564
   s_350e6129f0b3df::t_8365f8f894a390 6415,6420-6425,6429-6434
   s_75f4efcf521bef::t_d026a2022857a4 6426-6428
+src/paimon/format/parquet/page_filtered_row_group_reader.cpp
+  s_6bf0b646cfee28::t_fac2cc4d274703 406
+src/paimon/format/parquet/page_filtered_row_group_reader_test.cpp
+  s_6bf0b646cfee28::t_5d8a9139d8f0c9 2692
+  s_6bf0b646cfee28::t_2ca0b3a3c8f219 2663,2687,2688,2695,2697-2698
+  s_e27245c431f823::t_e3c40b45b390c0 909-910
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -122,10 +129,42 @@ test/inte/realtime_write_inte_test.cpp
   "base_commit_sha": "55078d5efd72f56d3ac85fb88060f84034a5d27b",
   "prompts": {},
   "sessions": {
+    "s_044a48f7cbc758": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e9ae-2910-7702-a65d-e1621781ef0f",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
     "s_0c9f420a8eb3d3": {
       "agent_id": {
         "tool": "codex",
         "id": "01a1ea73-a4ce-7121-8991-234068be5731",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
+    "s_175b57aec27acb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1dfe1-851a-7d00-953e-16e25689f22b",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
+    "s_190212ea5c4738": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1dfa1-4e16-78d0-8d6b-9307a6904d3d",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
+    "s_26d65d67962c52": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1dfeb-fc9d-7a53-9768-c00eb6d5ac1c",
         "model": "gpt-6-astra"
       },
       "human_author": null
@@ -138,6 +177,14 @@ test/inte/realtime_write_inte_test.cpp
       },
       "human_author": null
     },
+    "s_2abf099275bf58": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1dfa9-d9ea-71d3-8cef-4b42d8f9effd",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
     "s_2d625ba106328b": {
       "agent_id": {
         "tool": "codex",
@@ -145,6 +192,14 @@ test/inte/realtime_write_inte_test.cpp
         "model": "gpt-6-astra"
       },
       "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "s_2dfa7fe6b4b5a1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1df83-7030-7392-bf4d-e8ef5e25dd52",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
     },
     "s_350e6129f0b3df": {
       "agent_id": {
@@ -162,10 +217,34 @@ test/inte/realtime_write_inte_test.cpp
       },
       "human_author": null
     },
+    "s_58f2bdb4846980": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1df61-6b0d-7361-9218-7f06945bd659",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
+    "s_6bf0b646cfee28": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1de0f-cbc2-7171-aabe-57a2c82969f5",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": null
+    },
     "s_75f4efcf521bef": {
       "agent_id": {
         "tool": "codex",
         "id": "01a1eaaf-90b2-7be2-a135-1a1d0bbfb6c2",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
+    "s_8a5bdeb3a429ef": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1dfd2-ba12-7f50-bbd8-28b181fd3a0d",
         "model": "gpt-6-astra"
       },
       "human_author": null
@@ -190,6 +269,22 @@ test/inte/realtime_write_inte_test.cpp
       "agent_id": {
         "tool": "codex",
         "id": "01a1ea67-53fe-7132-a145-749bac95ae77",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
+    "s_e27245c431f823": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e980-943c-7cc1-b507-b93b1fb2c6f5",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
+    "s_f7af31fafe2a51": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1df97-ed3c-7981-8781-a1df0a8473c1",
         "model": "gpt-6-astra"
       },
       "human_author": null
