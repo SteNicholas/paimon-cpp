@@ -17,6 +17,7 @@ src/paimon/common/reader/concat_batch_reader.cpp
 docs/source/examples/benchmark.rst
   s_f1ccbf52333787::t_8ed544a3dee224 214-241
   h_c2741d62aa4e6d 214-241
+  s_e68c263f809f07::t_29c0e4aec47191 214
 src/paimon/testing/utils/counting_reader_file_system.h
   s_f1ccbf52333787::t_39f62e0a04b1d7 1-22,24-99,24-33,34-99,108-124
   s_f1ccbf52333787::t_8ed544a3dee224 23
@@ -82,6 +83,9 @@ docs/source/user_guide/prefetch.rst
   s_f1ccbf52333787::t_621278d2b9abac 83
   s_f1ccbf52333787::t_f777362b7dacdd 110
   h_c2741d62aa4e6d 74-94,107-110
+src/paimon/format/parquet/parquet_file_batch_reader_test.cpp
+  s_e68c263f809f07::t_5bd2c0865e4f12 1165
+  s_e68c263f809f07::t_106175f5f44ace 1140
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -134,10 +138,26 @@ docs/source/user_guide/prefetch.rst
       },
       "human_author": null
     },
+    "s_b3bc6e9cbbdbcb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e5a8-b325-72f0-b02e-253bee138648",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
     "s_b548bdff9d9dee": {
       "agent_id": {
         "tool": "codex",
         "id": "01a1e285-07ee-7463-9e39-4e4fbb03e749",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
+    "s_e68c263f809f07": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e557-7df4-7842-9690-0dd7017018df",
         "model": "gpt-6-astra"
       },
       "human_author": null
