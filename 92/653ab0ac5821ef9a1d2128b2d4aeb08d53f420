@@ -19,6 +19,7 @@ src/paimon/format/parquet/file_reader_wrapper_test.cpp
   s_c86f89b4852b54::t_fd7e2bc95ddcb4 476-477
   s_c86f89b4852b54::t_1985c6e5a3a617 450-451,461
   s_c86f89b4852b54::t_b97a4346f857e7 37,57,445-449,452-460,462-475
+  s_c86f89b4852b54::t_a839fa0ca3a3f4 476-477
 .github/workflows/build_and_test.yaml
   s_42264307b7cbdd::t_1e8998ab71d682 67
 README.md
@@ -76,7 +77,7 @@ include/paimon/schema/schema.h
 src/paimon/format/parquet/file_reader_wrapper.cpp
   s_c4f6820bd68b9c::t_83683052a81b81 122-123,130,138,144,150,181,184
   s_c4f6820bd68b9c::t_6e157ec2c884c6 145-147
-  s_c86f89b4852b54::t_4e76334baf2bf1 125-127,129,133-135
+  s_c86f89b4852b54::t_4e76334baf2bf1 124-127,125-127,129,133-135
   s_c86f89b4852b54::t_5c88e9ca942aa2 132
   s_c4f6820bd68b9c::t_a151ade2c658ad 259-261,566-568
 third_party/versions.txt
@@ -91,7 +92,8 @@ src/paimon/core/casting/cast_executor_test.cpp
 scripts/releasing/install_smoke/CMakeLists.txt
   s_42264307b7cbdd::t_5614ef25aefcd1 22
 src/paimon/format/orc/orc_file_batch_reader_test.cpp
-  s_42264307b7cbdd::t_63bb712cca4534 1327,1331,1347-1353,1362-1366,1368-1370,1384-1385,1393-1425
+  s_42264307b7cbdd::t_63bb712cca4534 1327,1331,1347-1353,1362-1366,1368-1370,1384-1385,1393-1425,1393-1423
+  s_42264307b7cbdd::t_ad068886e8e747 1424-1425
 cmake_modules/arrow.diff
   s_c4f6820bd68b9c::t_2bf04cf1831a35 1124,1127
   s_c4f6820bd68b9c::t_2789660b49769a 581
@@ -130,6 +132,8 @@ benchmark/benchmark_suite.cpp
   s_42264307b7cbdd::t_acce98f394b486 299-303,305-307,400-403,405
 AGENTS.md
   s_42264307b7cbdd::t_a2530cf5edddf6 63
+ci/scripts/download_release_asset.sh
+  s_cb096934a68d25::t_fe8ed2ad8c3b94 50
 ---
 {
   "schema_version": "authorship/3.0.0",
