@@ -1,0 +1,40 @@
+docs/source/user_guide/catalog.rst
+  h_c2741d62aa4e6d 126-130,141,152-155,159,206-220,244-247,265
+include/paimon/commit_context.h
+  h_c2741d62aa4e6d 190-195,214-218
+include/paimon/write_context.h
+  h_c2741d62aa4e6d 262-266
+src/paimon/core/catalog/version_managed_catalog.h
+  h_c2741d62aa4e6d 26,29-30,34,36,42-93,135-153,164-184
+src/paimon/core/operation/file_store_commit_impl_test.cpp
+  h_c2741d62aa4e6d 4544-4592
+src/paimon/core/table/file_store.cpp
+  h_c2741d62aa4e6d 78,82,88-89
+src/paimon/core/table/file_store.h
+  h_c2741d62aa4e6d 47,72
+src/paimon/core/table/file_store_table.cpp
+  h_c2741d62aa4e6d 160-163,167-170,185-188,396-421,470-475,753-767,769-773,777,779-780,790,803-805,828-830
+src/paimon/core/table/file_store_table.h
+  h_c2741d62aa4e6d 47,106-118,149-150
+src/paimon/core/table/table_factory.cpp
+  h_c2741d62aa4e6d 91-98,100-104,106-120,126-129,157-167,193-199,201-218,220-221,228-229,255-265
+src/paimon/rest/rest_catalog.cpp
+  h_c2741d62aa4e6d 36,80-91,372,380-382,478,481,487,526-529,536,544-545,547,562-563,581-630,674,685-714,747-781
+src/paimon/rest/rest_catalog.h
+  h_c2741d62aa4e6d 84-91,119-125,162,165-175
+src/paimon/rest/rest_catalog_test.cpp
+  h_c2741d62aa4e6d 115,139,141-142,145,456-460,497,547-555,563,571-578,585,708-788,810,838-839,846-847,866-949,952,976-977,994-995,1018,2102-2983
+src/paimon/testing/mock/mock_catalog.h
+  h_c2741d62aa4e6d 68-83,338
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3e7ed7ef0c4a9d5bcc54231f5d75d0fa1096f33c",
+  "prompts": {},
+  "humans": {
+    "h_c2741d62aa4e6d": {
+      "author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    }
+  }
+}
