@@ -19,6 +19,8 @@ src/paimon/format/parquet/file_reader_wrapper.cpp
   s_087f52f8d44481::t_597ba6ed84428d 131-133,537-538
   s_087f52f8d44481::t_c574401abfe7db 363-366,400,408-409,411-412,414-424,426,430-432,435,440-445,451-461,463-467,469-475,477,480-483,485-486,488-490,492-495,499-502,504-509,511-515,517-527,529-536,539-541,543-549,551-553
   s_087f52f8d44481::t_bc9043ef4d9bdd 564
+  s_c4f6820bd68b9c::t_a151ade2c658ad 260,268,271-272,274,282-284,287,289-290,292-295,363-366,400,408-409,411-412,414-424,426,430-432,435,440-445,451-461,463-475,477,480-483,485-486,488-490,492-497,499-502,504-509,511
+  s_c4f6820bd68b9c::t_b4b549942a4746 512-514
 src/paimon/format/parquet/page_filtered_row_group_reader_test.cpp
   s_087f52f8d44481::t_90421447b83375 1590-1591
   s_087f52f8d44481::t_ee2fac758a7101 1592-1597,1599-1608,1610-1613
@@ -47,6 +49,7 @@ src/paimon/format/parquet/file_reader_wrapper_test.cpp
   s_087f52f8d44481::t_ab1dc53bf7144d 469
   s_087f52f8d44481::t_2c41267ec96563 600-601,605-607
   s_087f52f8d44481::t_5139982e3d5f55 127,395-406,408-409,414-419,423-427,430-445,454,456-462,465,467-468,470-478,483-497,500-501,503-508,514-525,529-534,537-538,540,542-543,621-622
+  s_c86f89b4852b54::t_b97a4346f857e7 39,59
 src/paimon/format/parquet/page_filtered_row_group_reader.cpp
   s_087f52f8d44481::t_b629603fdc5498 531
 src/paimon/format/parquet/page_filtered_row_group_reader.h
@@ -63,6 +66,22 @@ src/paimon/format/parquet/page_filtered_row_group_reader.h
       "agent_id": {
         "tool": "codex",
         "id": "01a22be1-603b-7ad0-a072-f278803ed2ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    },
+    "s_c4f6820bd68b9c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22a56-f6ab-7d03-845b-edd3ca7dfc9b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    },
+    "s_c86f89b4852b54": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21316-8850-7e53-9f75-d31ebb9df05f",
         "model": "gpt-6.2-sol"
       },
       "human_author": null
