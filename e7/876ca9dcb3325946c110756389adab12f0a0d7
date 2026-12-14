@@ -1,0 +1,19 @@
+ci/scripts/download_release_asset.sh
+  h_c2741d62aa4e6d 18-19,41-48
+ci/scripts/setup_rust.sh
+  h_c2741d62aa4e6d 22,26,28,33-36,38-41,43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e7876ca9dcb3325946c110756389adab12f0a0d7",
+  "prompts": {},
+  "humans": {
+    "h_c2741d62aa4e6d": {
+      "author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "h_f0a0fbe8c9b934": {
+      "author": "子懿 <ziyi.jxf@antgroup.com>"
+    }
+  }
+}
