@@ -1,0 +1,31 @@
+docs/source/user_guide/global_index.rst
+  s_c4d0e4d944c461::t_9e8d2f3f086f06 356-368
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "fcf53a37343ad5490a7ef9a14197ab770c705a6c",
+  "prompts": {},
+  "sessions": {
+    "s_c4d0e4d944c461": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26025-6f4a-7983-8d09-207eb162dd4d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    }
+  },
+  "trace_turns": {
+    "t_4bfacbdd3e4447": 3,
+    "t_7e647a212bc8a8": 1,
+    "t_9c5575e2074a1d": 1,
+    "t_a9769b5846f4e7": 1,
+    "t_cfc7f64ac0ed0f": 3,
+    "t_d399cdb50e48a0": 3,
+    "t_d67b0bddfddcb2": 1,
+    "t_d9d47c05f803a0": 3,
+    "t_fb9b98e2dbb421": 3,
+    "t_fe079afeb000ba": 1
+  }
+}
