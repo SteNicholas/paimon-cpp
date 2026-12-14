@@ -9,6 +9,7 @@ src/paimon/indexer/lumina/lumina_global_index.cpp
   h_f0a0fbe8c9b934 264-265
 docs/source/user_guide/global_index.rst
   h_f0a0fbe8c9b934 455,542-659
+  s_c4d0e4d944c461::t_83b3cd95e1b6c2 455,542-659
 include/paimon/defs.h
   h_f0a0fbe8c9b934 668-671,673-674,676-678,685
 src/paimon/indexer/lumina/lumina_index_searcher.h
@@ -35,13 +36,14 @@ include/paimon/table/source/vector_search_builder.h
 include/paimon/catalog/table.h
   h_f0a0fbe8c9b934 39-40,104-108
 src/paimon/core/global_index/global_index_scan_impl.cpp
-  h_f0a0fbe8c9b934 219-230,233-273,276,279,287-291,294-300,314-317,329-330,332-333,336-362,366,370-376,396-423,425-426,431-436
+  h_f0a0fbe8c9b934 219-230,233-273,276,279,287-291,292-293,294-300,314-317,329-330,332-333,336-362,366,370-376,396-423,425-426,431-436
 src/paimon/core/table/source/table_search_context.h
   h_f0a0fbe8c9b934 1-102
 src/paimon/core/table/source/data_evolution_full_text_read_test.cpp
   h_f0a0fbe8c9b934 785-788
 src/paimon/core/table/source/vector_search_builder.cpp
   h_f0a0fbe8c9b934 1-478
+  s_c4d0e4d944c461::t_1cef70027cc045 1-478
 src/paimon/indexer/lumina/lumina_global_index.h
   h_f0a0fbe8c9b934 74-77
 include/paimon/table/source/vector_scan.h
@@ -82,14 +84,17 @@ src/paimon/core/global_index/global_index_scan_impl.h
 src/paimon/core/table/source/raw_full_text_read_impl.cpp
   h_f0a0fbe8c9b934 203-204,216-218
 src/paimon/core/table/source/hybrid_search_builder_test.cpp
-  h_f0a0fbe8c9b934 1-52,54-60,62-112,117-280,289,298-391,415-527,534-536,538-601,607-665,674-885,891-894,901-958,1003-1064
+  h_f0a0fbe8c9b934 1-52,54-60,62-112,117-280,117-268,271-279,289,298-391,299-392,415-527,416-527,534-536,534-535,538-601,539-601,607-665,674-885,891-894,891-896,901-958,903-930,931-935,936-958,1003-1064
   h_c2741d62aa4e6d 53,61,113-116,281-288,290-297,392-414,528-533,537,602-606,666-673,886-890,895-900,959-1002
+  s_c4d0e4d944c461::t_3aa2b64f35709f 1-52,54-60,62-112,117-268,271-279,299-392,416-527,534-535,539-601,607-665,674-885,891-896,903-930,936-958,1003-1064
 include/paimon/global_index/global_indexer.h
   h_f0a0fbe8c9b934 93-98
 src/paimon/CMakeLists.txt
   h_f0a0fbe8c9b934 89,524-526,714,1109
 src/paimon/core/table/source/filtered_row_id_reader.cpp
   h_f0a0fbe8c9b934 44,46,73-78,125-126,134-135,149-162,175-176
+src/paimon/core/stats/simple_stats_collector.cpp
+  s_0557cc0628303d::t_a7f4a590b2c281 149
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -102,6 +107,96 @@ src/paimon/core/table/source/filtered_row_id_reader.cpp
     },
     "h_f0a0fbe8c9b934": {
       "author": "子懿 <ziyi.jxf@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_0557cc0628303d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f07f-8c5f-7322-9713-870f7ce484fc",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
+    "s_1e7c4543bb3934": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f28c-5992-7742-9af8-8e2036ef569b",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
+    "s_2393a3df4caaf6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f0a8-bdc0-7211-bfb7-b7d0d93e296c",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
+    "s_2d460099ce20ce": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f099-4615-7a11-8db2-1f3f6002a819",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
+    "s_572fa3dfd8faaa": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f227-a526-7dd2-97f0-f8a2e0647402",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
+    "s_6364682dfeadc0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f1e0-6339-7030-9cb7-1729fb50e844",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
+    "s_7cf79dd857ee13": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f234-1899-7180-b877-b829c3beb425",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
+    "s_843d701f0ed4d3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a254ac-7582-7a33-8330-2e48db7028c6",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "s_c4d0e4d944c461": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26025-6f4a-7983-8d09-207eb162dd4d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "s_c61830651256f1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f1f9-4b7f-73e3-8053-cd25d3e55cea",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
+    "s_f5c0661b88852f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25497-e957-7c82-86d0-facd673b4289",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
     }
   }
 }
