@@ -2,7 +2,7 @@ src/paimon/format/parquet/file_reader_wrapper_test.cpp
   s_c86f89b4852b54::t_b97a4346f857e7 39,59
 src/paimon/format/parquet/file_reader_wrapper.cpp
   s_c4f6820bd68b9c::t_a151ade2c658ad 260,268,271-272,274,282-284,287,289-290,292-295,363-366,374,403,411-412,414-415,417-427,429,432-435,438,443-448,454-464,466-480,483-486,488-500,502-505,507-512,514
-  s_c4f6820bd68b9c::t_b4b549942a4746 515-517
+  s_c4f6820bd68b9c::t_2b2357653f2f58 515-517
 ---
 {
   "schema_version": "authorship/3.0.0",
