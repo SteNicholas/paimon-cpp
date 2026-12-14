@@ -99,6 +99,11 @@ include/paimon/table/source/vector_read.h
   h_f0a0fbe8c9b934 1-39
 src/paimon/core/stats/simple_stats_collector.cpp
   s_0557cc0628303d::t_a7f4a590b2c281 149
+src/paimon/core/table/file_store.h
+  s_a01e5681fac2d8::t_bfd4394ed2075a 70,70,72,72
+  h_c2741d62aa4e6d 70,72
+src/paimon/core/table/file_store.cpp
+  h_c2741d62aa4e6d 77,79
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -174,6 +179,14 @@ src/paimon/core/stats/simple_stats_collector.cpp
       "agent_id": {
         "tool": "codex",
         "id": "01a254ac-7582-7a33-8330-2e48db7028c6",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "s_a01e5681fac2d8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24fcd-1804-7050-82ac-4fcb33e89c16",
         "model": "gpt-6.2-sol"
       },
       "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
