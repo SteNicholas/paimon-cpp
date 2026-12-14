@@ -1,21 +1,33 @@
 src/paimon/core/catalog/version_managed_catalog.h
-  s_a01e5681fac2d8::t_b56d2c51a12b84 78-87,98-116
+  h_c2741d62aa4e6d 78-87,98-116
+src/paimon/core/operation/file_store_commit_impl_test.cpp
+  h_c2741d62aa4e6d 4545-4575
+src/paimon/core/table/file_store.cpp
+  h_c2741d62aa4e6d 80-87,90
 src/paimon/core/table/file_store.h
-  s_a01e5681fac2d8::t_bfd4394ed2075a 47,74-76
+  h_c2741d62aa4e6d 47,74-76
+src/paimon/core/table/file_store_table.cpp
+  h_c2741d62aa4e6d 158-161,165-168,183-184,743-744,746,759-761,784-786
+src/paimon/rest/rest_catalog.cpp
+  h_c2741d62aa4e6d 359,367-369,447-452,454-455,469,472,478,517-520,527,535-536,538,552-556,574-592,680-686
+src/paimon/rest/rest_catalog.h
+  h_c2741d62aa4e6d 84-91,119-120,157,160-163
+src/paimon/rest/rest_catalog_test.cpp
+  h_c2741d62aa4e6d 63,83,138,140-141,144,491,541-549,557,565-572,579,702-712,734,762-763,770-771,790-847,850,874-875,892-893,916,1939-2181
+src/paimon/testing/mock/mock_catalog.h
+  h_c2741d62aa4e6d 68-75,330
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.7.8",
   "base_commit_sha": "67df5c535e58c9a770cb6b3fe9ecab231674eedc",
   "prompts": {},
-  "sessions": {
-    "s_a01e5681fac2d8": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a24fcd-1804-7050-82ac-4fcb33e89c16",
-        "model": "gpt-6.2-sol"
-      },
-      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+  "humans": {
+    "h_c2741d62aa4e6d": {
+      "author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "h_f0a0fbe8c9b934": {
+      "author": "子懿 <ziyi.jxf@antgroup.com>"
     }
   }
 }
