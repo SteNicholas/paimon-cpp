@@ -1,0 +1,23 @@
+docs/source/user_guide/global_index.rst
+  s_c4d0e4d944c461::t_ea32f86aaa259a 455,542-659
+src/paimon/core/table/source/hybrid_search_builder_test.cpp
+  s_c4d0e4d944c461::t_a801ac3b8cc401 1-758
+src/paimon/core/table/source/vector_search_builder.cpp
+  s_c4d0e4d944c461::t_64c92c73f8377b 1-478
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7fc67a1d7bf917d59eb64f13bfc47b10a9fd66f1",
+  "prompts": {},
+  "sessions": {
+    "s_c4d0e4d944c461": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26025-6f4a-7983-8d09-207eb162dd4d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    }
+  }
+}
