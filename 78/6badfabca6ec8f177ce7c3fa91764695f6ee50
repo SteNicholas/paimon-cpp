@@ -1,0 +1,16 @@
+src/paimon/format/parquet/file_reader_wrapper.cpp
+  h_c2741d62aa4e6d 197-199,514,576
+src/paimon/format/parquet/file_reader_wrapper_test.cpp
+  h_c2741d62aa4e6d 343
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "786badfabca6ec8f177ce7c3fa91764695f6ee50",
+  "prompts": {},
+  "humans": {
+    "h_c2741d62aa4e6d": {
+      "author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    }
+  }
+}
