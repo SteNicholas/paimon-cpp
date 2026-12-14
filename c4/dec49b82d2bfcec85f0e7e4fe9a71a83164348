@@ -1,6 +1,7 @@
 src/paimon/format/orc/orc_file_batch_reader_test.cpp
   s_42264307b7cbdd::t_63bb712cca4534 1327,1331,1347-1353,1362-1366,1368-1370,1384-1385,1393-1425,1393-1423
   s_42264307b7cbdd::t_ad068886e8e747 1424-1425
+  s_42264307b7cbdd::t_934904252005a4 1424-1425
 benchmark/benchmark_suite.cpp
   s_42264307b7cbdd::t_acce98f394b486 299-303,305-307,400-403,405
 include/paimon/data/shredding/map_shared_shredding_schema_utils.h
@@ -53,6 +54,7 @@ src/paimon/format/parquet/file_reader_wrapper_test.cpp
   s_c86f89b4852b54::t_fd7e2bc95ddcb4 476-477
   s_c86f89b4852b54::t_b97a4346f857e7 37,57,445-449,452-460,462-475
   s_c86f89b4852b54::t_a839fa0ca3a3f4 476-477
+  s_c86f89b4852b54::t_dab24acba3270b 476-477
 ci/scripts/build_paimon.sh
   s_8e4c685f8ee3af::t_79eb7851796501 216-217
 src/paimon/core/operation/read_context.cpp
