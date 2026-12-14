@@ -1,7 +1,7 @@
 src/paimon/common/data/binary_string_test.cpp
   s_42264307b7cbdd::t_b9972d2cd78c60 86-89,199-201,235-236
 src/paimon/format/orc/orc_file_batch_reader_test.cpp
-  s_42264307b7cbdd::t_63bb712cca4534 1327,1331,1347-1353,1362-1366,1368-1370,1384-1385,1393-1423
+  s_42264307b7cbdd::t_63bb712cca4534 1327,1331,1347-1353,1362-1366,1368-1370,1384-1385,1393-1423,1393-1425
   s_42264307b7cbdd::t_ad068886e8e747 1424-1425
 include/paimon/realtime/realtime_store.h
   s_42264307b7cbdd::t_5050b004a458fd 30
@@ -66,6 +66,7 @@ src/paimon/format/parquet/file_reader_wrapper_test.cpp
   s_c86f89b4852b54::t_b97a4346f857e7 37,57,445-449,452-460,462-475
   s_c86f89b4852b54::t_1985c6e5a3a617 450-451,461
   s_c86f89b4852b54::t_a839fa0ca3a3f4 476-477
+  s_c86f89b4852b54::t_fd7e2bc95ddcb4 476-477
 src/paimon/format/parquet/variant_parquet_test.cpp
   s_42264307b7cbdd::t_8d9a6ae0d622a2 552,600-602,721-723
 src/paimon/testing/utils/testharness.h
