@@ -300,6 +300,14 @@ src/paimon/common/types/data_field.cpp
       },
       "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
     },
+    "s_c4d0e4d944c461": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26025-6f4a-7983-8d09-207eb162dd4d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
     "s_c61830651256f1": {
       "agent_id": {
         "tool": "codex",
