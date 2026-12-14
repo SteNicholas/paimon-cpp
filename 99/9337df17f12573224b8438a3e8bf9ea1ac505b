@@ -5,15 +5,22 @@ src/paimon/common/utils/arrow/mem_utils_test.cpp
   s_254e0f34f4774b::t_53b43279a4a2d0 48
   s_254e0f34f4774b::t_e6c585a9b15bc7 49,51-54,82,89,201,203,208,211,218-219
   s_2d48dbfc3f029a::t_e398491e701cef 205-206,209,212,227-232,237-239
+  h_c2741d62aa4e6d 40-46
 src/paimon/common/utils/arrow/mem_utils.cpp
   s_69749c685d0f62::t_84c2b542e5923f 71-73,89
   s_69749c685d0f62::t_3040eaf0912ab9 91-92
+  h_c2741d62aa4e6d 71-73,89,91-92
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.7.5",
   "base_commit_sha": "999337df17f12573224b8438a3e8bf9ea1ac505b",
   "prompts": {},
+  "humans": {
+    "h_c2741d62aa4e6d": {
+      "author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    }
+  },
   "sessions": {
     "s_254e0f34f4774b": {
       "agent_id": {
