@@ -4,6 +4,8 @@ src/paimon/core/table/source/hybrid_search_builder_test.cpp
   s_c4d0e4d944c461::t_a801ac3b8cc401 1-758
 src/paimon/core/table/source/vector_search_builder.cpp
   s_c4d0e4d944c461::t_64c92c73f8377b 1-478
+src/paimon/core/stats/simple_stats_collector.cpp
+  s_0557cc0628303d::t_a7f4a590b2c281 149
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -11,11 +13,83 @@ src/paimon/core/table/source/vector_search_builder.cpp
   "base_commit_sha": "7fc67a1d7bf917d59eb64f13bfc47b10a9fd66f1",
   "prompts": {},
   "sessions": {
+    "s_0557cc0628303d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f07f-8c5f-7322-9713-870f7ce484fc",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
+    "s_2393a3df4caaf6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f0a8-bdc0-7211-bfb7-b7d0d93e296c",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
+    "s_2d460099ce20ce": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f099-4615-7a11-8db2-1f3f6002a819",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
+    "s_572fa3dfd8faaa": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f227-a526-7dd2-97f0-f8a2e0647402",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
+    "s_6364682dfeadc0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f1e0-6339-7030-9cb7-1729fb50e844",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
+    "s_7cf79dd857ee13": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f234-1899-7180-b877-b829c3beb425",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
+    "s_843d701f0ed4d3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a254ac-7582-7a33-8330-2e48db7028c6",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
     "s_c4d0e4d944c461": {
       "agent_id": {
         "tool": "codex",
         "id": "01a26025-6f4a-7983-8d09-207eb162dd4d",
         "model": "gpt-6.3-astra"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "s_c61830651256f1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f1f9-4b7f-73e3-8053-cd25d3e55cea",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
+    "s_f5c0661b88852f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25497-e957-7c82-86d0-facd673b4289",
+        "model": "gpt-6.2-sol"
       },
       "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
     }
