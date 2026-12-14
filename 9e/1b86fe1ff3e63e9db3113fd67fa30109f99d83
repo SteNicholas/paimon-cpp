@@ -1,7 +1,7 @@
 src/paimon/core/utils/snapshot_manager_test.cpp
-  h_c2741d62aa4e6d 24,27,31,33,36-37,584-784
+  h_c2741d62aa4e6d 24,27,31,33,36-37,584-784,584-597,598-660,661-666,667-679,680-714,715-719,720-784
 src/paimon/common/fs/file_system_test.cpp
-  h_c2741d62aa4e6d 27,37,1499-1558
+  h_c2741d62aa4e6d 27,37,1499-1558,1499-1508,1509-1512,1513-1558
 src/paimon/rest/rest_token_file_system.cpp
   h_c2741d62aa4e6d 122-126
 src/paimon/common/fs/file_system.cpp
@@ -13,7 +13,7 @@ include/paimon/fs/file_system.h
 src/paimon/common/fs/resolving_file_system.cpp
   h_c2741d62aa4e6d 132-136
 src/paimon/rest/rest_token_file_system_test.cpp
-  h_c2741d62aa4e6d 235,848-920
+  h_c2741d62aa4e6d 235,848-920,848-908,909-918,919-920
 src/paimon/core/utils/snapshot_manager.cpp
   h_c2741d62aa4e6d 301
 src/paimon/rest/rest_token_file_system.h
