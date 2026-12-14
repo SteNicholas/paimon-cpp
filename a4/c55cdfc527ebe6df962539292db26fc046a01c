@@ -16,6 +16,7 @@ src/paimon/format/parquet/file_reader_wrapper_test.cpp
   s_c86f89b4852b54::t_1985c6e5a3a617 450-451,461
   s_c86f89b4852b54::t_fd7e2bc95ddcb4 476-477
   s_c86f89b4852b54::t_a839fa0ca3a3f4 476-477
+  s_c86f89b4852b54::t_dab24acba3270b 476-477
 third_party/versions.txt
   s_42264307b7cbdd::t_49f2322fe81757 67-68
 src/paimon/common/utils/string_utils_test.cpp
@@ -65,6 +66,7 @@ scripts/releasing/install_smoke/main.cpp
 src/paimon/format/orc/orc_file_batch_reader_test.cpp
   s_42264307b7cbdd::t_63bb712cca4534 1327,1331,1347-1353,1362-1366,1368-1370,1384-1385,1393-1425,1393-1423
   s_42264307b7cbdd::t_ad068886e8e747 1424-1425
+  s_42264307b7cbdd::t_934904252005a4 1424-1425
 include/paimon/read_context.h
   s_c4f6820bd68b9c::t_c951c2e345fc06 36-37,196
 src/paimon/format/parquet/parquet_format_writer_test.cpp
