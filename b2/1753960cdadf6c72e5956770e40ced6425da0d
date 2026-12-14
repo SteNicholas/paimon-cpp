@@ -237,12 +237,19 @@ src/paimon/common/predicate/predicate_validator.h
 src/paimon/common/types/map_type.h
   s_0557cc0628303d::t_957e218a4184b9 35-38,40-41,56,60
   s_0557cc0628303d::t_cbf9ba8bdff26f 39
+src/paimon/core/global_index/global_index_scan_impl.cpp
+  h_f0a0fbe8c9b934 236-237
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.7.7",
   "base_commit_sha": "b21753960cdadf6c72e5956770e40ced6425da0d",
   "prompts": {},
+  "humans": {
+    "h_f0a0fbe8c9b934": {
+      "author": "子懿 <ziyi.jxf@antgroup.com>"
+    }
+  },
   "sessions": {
     "s_0557cc0628303d": {
       "agent_id": {
@@ -297,6 +304,14 @@ src/paimon/common/types/map_type.h
         "tool": "codex",
         "id": "01a254ac-7582-7a33-8330-2e48db7028c6",
         "model": "gpt-6.2-sol"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "s_c4d0e4d944c461": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26025-6f4a-7983-8d09-207eb162dd4d",
+        "model": "gpt-6.3-astra"
       },
       "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
     },
