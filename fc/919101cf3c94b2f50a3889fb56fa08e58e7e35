@@ -1,47 +1,45 @@
-docs/source/api/write.rst
-  h_c2741d62aa4e6d 30-47
+src/paimon/core/append/append_only_writer.h
+  h_c2741d62aa4e6d 73
+src/paimon/core/append/append_file_compaction_planner_test.cpp
+  h_c2741d62aa4e6d 1-382
+src/paimon/core/append/bucketed_append_compact_manager.h
+  h_c2741d62aa4e6d 26,94
+src/paimon/core/io/rolling_file_writer.h
+  h_c2741d62aa4e6d 51-55,86,110-112
+src/paimon/core/append/bucketed_append_compact_manager.cpp
+  h_c2741d62aa4e6d 22,72,80,82,88,97-101
+src/paimon/core/operation/append_only_file_store_write.h
+  h_c2741d62aa4e6d 25,113,172
+src/paimon/core/append/append_file_compaction_planner.cpp
+  h_c2741d62aa4e6d 1-464
 docs/source/user_guide/compaction.rst
   h_c2741d62aa4e6d 111-116,137-155
-include/paimon/api.h
-  h_c2741d62aa4e6d 23-44
+src/paimon/core/append/append_only_writer.cpp
+  h_c2741d62aa4e6d 114
+src/paimon/core/operation/append_only_file_store_write_test.cpp
+  h_c2741d62aa4e6d 21,26,40,295,356-357
+test/inte/append_compaction_inte_test.cpp
+  h_c2741d62aa4e6d 22,27,30-31,56,245,257-260,307-452,480-489
+src/paimon/core/operation/append_only_file_store_write.cpp
+  h_c2741d62aa4e6d 21,132,163,253-255,383-387
 include/paimon/append/append_file_compaction.h
   h_c2741d62aa4e6d 24,46-47,61,69
-include/paimon/append/append_file_compaction_planner.h
-  h_c2741d62aa4e6d 1-122
 src/paimon/CMakeLists.txt
   h_c2741d62aa4e6d 235-236,867
 src/paimon/core/append/append_file_compaction.cpp
   h_c2741d62aa4e6d 19,33
-src/paimon/core/append/append_file_compaction_planner.cpp
-  h_c2741d62aa4e6d 1-464
-src/paimon/core/append/append_file_compaction_planner_test.cpp
-  h_c2741d62aa4e6d 1-382
-src/paimon/core/append/append_only_writer.cpp
-  h_c2741d62aa4e6d 114
-src/paimon/core/append/append_only_writer.h
-  h_c2741d62aa4e6d 73
-src/paimon/core/append/bucketed_append_compact_manager.cpp
-  h_c2741d62aa4e6d 22,72,80,82,88,97-101
-src/paimon/core/append/bucketed_append_compact_manager.h
-  h_c2741d62aa4e6d 26,94
-src/paimon/core/append/bucketed_append_compact_manager_test.cpp
-  h_c2741d62aa4e6d 24,319-322
-src/paimon/core/io/rolling_file_writer.h
-  h_c2741d62aa4e6d 51-55,86,110-112
-src/paimon/core/operation/append_only_file_store_write.cpp
-  h_c2741d62aa4e6d 21,132,163,253-255,383-387
-src/paimon/core/operation/append_only_file_store_write.h
-  h_c2741d62aa4e6d 25,113,172
-src/paimon/core/operation/append_only_file_store_write_test.cpp
-  h_c2741d62aa4e6d 21,26,40,295,356-357
-src/paimon/core/operation/key_value_file_store_write_test.cpp
-  h_c2741d62aa4e6d 42
-test/inte/append_compaction_inte_test.cpp
-  h_c2741d62aa4e6d 22,27,30-31,56,245,257-260,307-452,480-489
 test/inte/realtime_write_inte_test.cpp
   h_c2741d62aa4e6d 46
-src/paimon/format/parquet/parquet_format_writer_test.cpp
-  s_a5edfbaad73715::t_86e3d57b41f40a 533
+include/paimon/api.h
+  h_c2741d62aa4e6d 23-44
+src/paimon/core/append/bucketed_append_compact_manager_test.cpp
+  h_c2741d62aa4e6d 24,319-322
+include/paimon/append/append_file_compaction_planner.h
+  h_c2741d62aa4e6d 1-122
+src/paimon/core/operation/key_value_file_store_write_test.cpp
+  h_c2741d62aa4e6d 42
+docs/source/api/write.rst
+  h_c2741d62aa4e6d 30-47
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -51,40 +49,6 @@ src/paimon/format/parquet/parquet_format_writer_test.cpp
   "humans": {
     "h_c2741d62aa4e6d": {
       "author": "Nicholas Jiang <nicholasjiang@apache.org>"
-    }
-  },
-  "sessions": {
-    "s_089ffe28a67219": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a210b6-ca78-7e63-8e44-62f6510abdc0",
-        "model": "gpt-6.2-sol"
-      },
-      "human_author": null
-    },
-    "s_0b0aa738e8f92b": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a210c8-5476-7173-b975-67996ed523cb",
-        "model": "gpt-6.2-sol"
-      },
-      "human_author": null
-    },
-    "s_2005b6a64ff085": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a210d8-1e69-74f0-a472-51d981911d68",
-        "model": "gpt-6.2-sol"
-      },
-      "human_author": null
-    },
-    "s_a5edfbaad73715": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a20e58-89e9-7d53-9235-45f3fc28c3ff",
-        "model": "gpt-6.2-sol"
-      },
-      "human_author": null
     }
   }
 }
