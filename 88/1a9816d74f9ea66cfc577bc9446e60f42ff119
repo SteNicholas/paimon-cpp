@@ -23,6 +23,7 @@ src/paimon/core/casting/string_to_timestamp_cast_executor.h
 src/paimon/format/orc/orc_file_batch_reader_test.cpp
   s_42264307b7cbdd::t_63bb712cca4534 1327,1331,1347-1353,1362-1366,1368-1370,1384-1385,1393-1425,1393-1423
   s_42264307b7cbdd::t_ad068886e8e747 1424-1425
+  s_42264307b7cbdd::t_934904252005a4 1424-1425
 src/paimon/core/operation/read_context.cpp
   s_c4f6820bd68b9c::t_c951c2e345fc06 97-100
 ci/scripts/build_paimon.sh
@@ -52,6 +53,7 @@ src/paimon/format/parquet/file_reader_wrapper_test.cpp
   s_c86f89b4852b54::t_1985c6e5a3a617 450-451,461
   s_c86f89b4852b54::t_fd7e2bc95ddcb4 476-477
   s_c86f89b4852b54::t_a839fa0ca3a3f4 476-477
+  s_c86f89b4852b54::t_dab24acba3270b 476-477
 src/paimon/core/io/key_value_in_memory_record_reader.cpp
   s_cb096934a68d25::t_64c9592b82621a 136-137,143,145
 src/paimon/format/parquet/predicate_pushdown_test.cpp
