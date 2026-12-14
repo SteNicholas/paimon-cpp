@@ -137,6 +137,11 @@ src/paimon/core/operation/raw_file_split_read.cpp
   "git_ai_version": "1.7.4",
   "base_commit_sha": "8fb66de0200c0f300cf5416e9e434961bb2540dd",
   "prompts": {},
+  "humans": {
+    "h_c2741d62aa4e6d": {
+      "author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    }
+  },
   "sessions": {
     "s_0c9f420a8eb3d3": {
       "agent_id": {
