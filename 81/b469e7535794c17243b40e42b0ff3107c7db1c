@@ -6,11 +6,13 @@ src/paimon/common/global_index/global_index_utils.h
   h_f0a0fbe8c9b934 39-52,130-143
 docs/source/user_guide/global_index.rst
   h_f0a0fbe8c9b934 455,542-659
+  s_c4d0e4d944c461::t_83b3cd95e1b6c2 455,542-659
 src/paimon/common/global_index/hybrid_search_ranker.cpp
   h_f0a0fbe8c9b934 1-128
 src/paimon/core/table/source/hybrid_search_builder_test.cpp
   h_f0a0fbe8c9b934 1-851,857-941
   h_f0a0fbe8c9b934 852-856
+  s_c4d0e4d944c461::t_3aa2b64f35709f 1-851,857-941
 include/paimon/table/source/hybrid_search_builder.h
   h_f0a0fbe8c9b934 1-83
 src/paimon/indexer/lumina/lumina_index_searcher.h
@@ -69,6 +71,7 @@ src/paimon/core/table/source/data_evolution_full_text_read.cpp
   h_f0a0fbe8c9b934 110-111,191-192,252,257-259,269-270,307-309,330,353-354,473-478,553-555,576-577,579,584-585,592,594,638
 src/paimon/core/table/source/vector_search_builder.cpp
   h_f0a0fbe8c9b934 1-478
+  s_c4d0e4d944c461::t_1cef70027cc045 1-478
 docs/source/api/global_index.rst
   h_f0a0fbe8c9b934 67-86
 src/paimon/core/global_index/global_index_scan_impl.cpp
@@ -96,6 +99,16 @@ src/paimon/core/table/source/data_evolution_full_text_read_test.cpp
   "humans": {
     "h_f0a0fbe8c9b934": {
       "author": "子懿 <ziyi.jxf@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_c4d0e4d944c461": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26025-6f4a-7983-8d09-207eb162dd4d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
     }
   }
 }
