@@ -73,7 +73,7 @@ src/paimon/common/utils/arrow/arrow_lifetime_failure_test.cpp
 src/paimon/core/casting/cast_executor_test.cpp
   s_cb096934a68d25::t_fb8fba60e79a6b 1954-1957
   s_cb096934a68d25::t_7f039c78e92b03 1353,1385
-  s_8e4c685f8ee3af::t_f26bb268c97d3c 1935-1936,1947-1948
+  s_8e4c685f8ee3af::t_f26bb268c97d3c 1935-1936,1947-1948,1948
   s_cb096934a68d25::t_efeb8b085c5362 1354-1356,1386-1388
   s_cb096934a68d25::t_36216b24b27bf2 1958
 src/paimon/format/parquet/file_reader_wrapper.cpp
@@ -102,6 +102,7 @@ src/paimon/common/utils/arrow/arrow_stream_adapter_test.cpp
   s_4ad49740514d60::t_e488cb28ae2a8c 244,254
   s_42264307b7cbdd::t_d053fc937e445a 191-193
   s_c4f6820bd68b9c::t_5f84497662ddd7 265
+  s_c4f6820bd68b9c::t_1e362f202ae3ac 266-267
 src/paimon/core/table/format/format_table.cpp
   s_c4f6820bd68b9c::t_0a587fd1221f44 23
 test/inte/pk_compaction_inte_test.cpp
@@ -114,8 +115,8 @@ test/inte/pk_compaction_inte_test.cpp
   s_cb096934a68d25::t_f316bee66556e2 1753-1754
   s_cb096934a68d25::t_1f147fb6393e85 1704-1705,1734-1735,1746
 src/paimon/format/parquet/file_reader_wrapper_test.cpp
-  s_c86f89b4852b54::t_b97a4346f857e7 37,57,445-449,452-461,467-489,493,498
-  s_a407dda5fcc927::t_d49d713a15cd99 490-492,494-497,499-507
+  s_c86f89b4852b54::t_b97a4346f857e7 37,57,445-449,445,446-447,452-461,460,467-489,467-480,493,498
+  s_a407dda5fcc927::t_d49d713a15cd99 481,490-492,491-492,494-497,499-507
   s_c86f89b4852b54::t_fd7e2bc95ddcb4 519-520
   s_c86f89b4852b54::t_1985c6e5a3a617 450-451,462-466
 include/paimon/schema/schema.h
