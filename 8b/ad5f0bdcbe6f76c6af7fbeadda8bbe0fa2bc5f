@@ -18,6 +18,7 @@ cmake_modules/ThirdpartyToolchain.cmake
   s_a5edfbaad73715::t_1c66a391416730 2077,2115
   s_a5edfbaad73715::t_d456af25deb29e 2078,2087
   h_c2741d62aa4e6d 2077-2078,2087,2115
+  s_c4d0e4d944c461::t_fc8da2777ebea1 2077-2078,2087,2115
 include/paimon/read_context.h
   s_a5edfbaad73715::t_e3720c256c6835 28
   h_c2741d62aa4e6d 28
@@ -63,6 +64,7 @@ src/paimon/format/orc/orc_file_batch_reader.cpp
 third_party/versions.txt
   s_a5edfbaad73715::t_e3720c256c6835 67-68
   h_c2741d62aa4e6d 67-68
+  s_c4d0e4d944c461::t_4ac4a5ac77ca9c 67-68
 CMakeLists.txt
   s_a5edfbaad73715::t_e3720c256c6835 20,46
   s_a5edfbaad73715::t_4542325a4e254d 393
@@ -78,6 +80,7 @@ docs/source/building.rst
   s_a5edfbaad73715::t_7b7ce3e3db27cd 326-327
   s_a5edfbaad73715::t_ae6c5ecd924222 35
   h_c2741d62aa4e6d 35
+  s_c4d0e4d944c461::t_16883fc8cd1048 35
 src/paimon/common/utils/arrow/arrow_stream_adapter_test.cpp
   s_a5edfbaad73715::t_694abf36b2ee51 160,163-170,173,216,219-220
   s_089ffe28a67219::t_871ac074c66ab4 161-162,171-172,182
@@ -170,6 +173,14 @@ src/paimon/format/parquet/parquet_writer_builder_test.cpp
         "model": "gpt-6.2-sol"
       },
       "human_author": null
+    },
+    "s_c4d0e4d944c461": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26025-6f4a-7983-8d09-207eb162dd4d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "子懿 <ziyi.jxf@antgroup.com>"
     }
   }
 }
