@@ -13,6 +13,8 @@ src/paimon/common/utils/arrow/arrow_input_stream_adapter.cpp
   s_087f52f8d44481::t_c9f83e85532189 146
 ci/scripts/download_release_asset.sh
   s_cb096934a68d25::t_fe8ed2ad8c3b94 50
+src/paimon/common/utils/arrow/arrow_stream_adapter_test.cpp
+  s_c4f6820bd68b9c::t_1e362f202ae3ac 212-213
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -43,6 +45,14 @@ ci/scripts/download_release_asset.sh
         "model": "gpt-6.2-sol"
       },
       "human_author": null
+    },
+    "s_19af7218dfad07": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2358a-cc19-7ce0-9af0-e1ddcd278497",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
     },
     "s_42264307b7cbdd": {
       "agent_id": {
@@ -83,6 +93,14 @@ ci/scripts/download_release_asset.sh
         "model": "gpt-6.2-sol"
       },
       "human_author": null
+    },
+    "s_a407dda5fcc927": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20d43-83da-77a1-ae27-0130099a843f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
     },
     "s_a73bfccd99e87d": {
       "agent_id": {
