@@ -41,6 +41,7 @@ docs/source/user_guide/prefetch.rst
   s_f1ccbf52333787::t_621278d2b9abac 83
   s_f1ccbf52333787::t_f777362b7dacdd 110
   h_c2741d62aa4e6d 74-94,107-110
+  s_c4d0e4d944c461::t_4918c99115b7e0 74-94,107-110
 src/paimon/common/reader/concat_batch_reader.h
   s_f1ccbf52333787::t_52a1df0a50a4a5 46,52-53
   s_f1ccbf52333787::t_8fbc6ae7e46689 28,36
@@ -88,6 +89,9 @@ src/paimon/common/reader/concat_batch_reader_test.cpp
   "humans": {
     "h_c2741d62aa4e6d": {
       "author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "h_f0a0fbe8c9b934": {
+      "author": "子懿 <ziyi.jxf@antgroup.com>"
     }
   },
   "sessions": {
@@ -122,6 +126,14 @@ src/paimon/common/reader/concat_batch_reader_test.cpp
         "model": "gpt-6-astra"
       },
       "human_author": null
+    },
+    "s_c4d0e4d944c461": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26025-6f4a-7983-8d09-207eb162dd4d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "子懿 <ziyi.jxf@antgroup.com>"
     },
     "s_f1ccbf52333787": {
       "agent_id": {
