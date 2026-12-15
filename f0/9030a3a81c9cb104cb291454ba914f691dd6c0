@@ -6,6 +6,7 @@ docs/source/user_guide/read.rst
   s_e68c263f809f07::t_9d322ed92eba08 44-66,75-98
   s_e68c263f809f07::t_29c0e4aec47191 67-68
   h_c2741d62aa4e6d 44-66,75-98
+  s_c4d0e4d944c461::t_7756f5d664c4f1 44-66,75-98
 benchmark/parquet_format_benchmark.cpp
   s_e68c263f809f07::t_566ed8468456bb 1311
   s_e68c263f809f07::t_a4b71772300964 49,1312-1317,1322,1324,1326-1327,1330-1331,1336-1339,1342-1344,1350,1354,1357-1358,1632-1643
@@ -61,6 +62,14 @@ docs/source/examples/benchmark.rst
         "model": "gpt-6-astra"
       },
       "human_author": null
+    },
+    "s_c4d0e4d944c461": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26025-6f4a-7983-8d09-207eb162dd4d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "子懿 <ziyi.jxf@antgroup.com>"
     },
     "s_e68c263f809f07": {
       "agent_id": {
