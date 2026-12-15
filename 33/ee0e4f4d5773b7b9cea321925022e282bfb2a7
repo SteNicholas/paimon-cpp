@@ -21,6 +21,7 @@ docs/source/user_guide/prefetch.rst
   s_f1ccbf52333787::t_621278d2b9abac 83
   s_f1ccbf52333787::t_f777362b7dacdd 110
   h_c2741d62aa4e6d 74-94,107-110
+  s_c4d0e4d944c461::t_4918c99115b7e0 74-94,107-110
 benchmark/CMakeLists.txt
   s_f1ccbf52333787::t_2a6531057a92d2 47-48,51-53,60-65
   s_f1ccbf52333787::t_06fda50191c380 54-59
@@ -81,6 +82,9 @@ docs/source/examples/benchmark.rst
   "humans": {
     "h_c2741d62aa4e6d": {
       "author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "h_f0a0fbe8c9b934": {
+      "author": "子懿 <ziyi.jxf@antgroup.com>"
     }
   },
   "sessions": {
@@ -99,6 +103,14 @@ docs/source/examples/benchmark.rst
         "model": "gpt-6-astra"
       },
       "human_author": null
+    },
+    "s_c4d0e4d944c461": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26025-6f4a-7983-8d09-207eb162dd4d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "子懿 <ziyi.jxf@antgroup.com>"
     },
     "s_f1ccbf52333787": {
       "agent_id": {
