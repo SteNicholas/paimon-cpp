@@ -1,10 +1,12 @@
 src/paimon/common/utils/arrow/mem_utils_test.cpp
   s_69749c685d0f62::t_c2d3442d196499 39-45,54,62,189-191,195-197,205-208,212-216
   h_c2741d62aa4e6d 39-45,54,62,189-191,195-197,205-208,212-216
+  h_f0a0fbe8c9b934 39-45,54,62,189-191,195-197,205-208,212-216
 src/paimon/common/utils/arrow/mem_utils.cpp
   s_69749c685d0f62::t_84c2b542e5923f 71-73,89
   s_69749c685d0f62::t_3040eaf0912ab9 91-92
   h_c2741d62aa4e6d 71-73,89,91-92
+  h_f0a0fbe8c9b934 71-73,89,91-92
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -14,6 +16,9 @@ src/paimon/common/utils/arrow/mem_utils.cpp
   "humans": {
     "h_c2741d62aa4e6d": {
       "author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "h_f0a0fbe8c9b934": {
+      "author": "子懿 <ziyi.jxf@antgroup.com>"
     }
   },
   "sessions": {
