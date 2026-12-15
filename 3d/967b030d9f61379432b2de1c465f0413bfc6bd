@@ -39,6 +39,7 @@ include/paimon/read_context.h
 third_party/versions.txt
   s_a5edfbaad73715::t_e3720c256c6835 67-68
   h_c2741d62aa4e6d 67-68
+  s_c4d0e4d944c461::t_4ac4a5ac77ca9c 67-68
 src/paimon/format/parquet/parquet_writer_builder.cpp
   s_a5edfbaad73715::t_51d3d0607c9a1d 120-121
   s_a5edfbaad73715::t_ecfd49a691f263 97
@@ -99,6 +100,7 @@ cmake_modules/ThirdpartyToolchain.cmake
   s_a5edfbaad73715::t_1c66a391416730 2077,2115
   s_a5edfbaad73715::t_d456af25deb29e 2078,2087
   h_c2741d62aa4e6d 2077-2078,2087,2115
+  s_c4d0e4d944c461::t_fc8da2777ebea1 2077-2078,2087,2115
 src/paimon/common/utils/string_utils_test.cpp
   s_a5edfbaad73715::t_89fc78f47a40a3 213,219,226,230-233,240
   s_a5edfbaad73715::t_df3e35e93b19d4 218
@@ -107,6 +109,7 @@ docs/source/building.rst
   s_a5edfbaad73715::t_7b7ce3e3db27cd 326-327
   s_a5edfbaad73715::t_ae6c5ecd924222 35
   h_c2741d62aa4e6d 35
+  s_c4d0e4d944c461::t_16883fc8cd1048 35
 scripts/releasing/install_smoke/main.cpp
   s_a5edfbaad73715::t_e3720c256c6835 25-27,31
   s_a5edfbaad73715::t_03fbd36ef77625 32
@@ -161,6 +164,14 @@ src/paimon/common/predicate/literal_converter_test.cpp
         "model": "gpt-6.2-sol"
       },
       "human_author": null
+    },
+    "s_c4d0e4d944c461": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26025-6f4a-7983-8d09-207eb162dd4d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "子懿 <ziyi.jxf@antgroup.com>"
     }
   }
 }
