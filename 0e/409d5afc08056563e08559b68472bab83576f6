@@ -53,6 +53,7 @@ src/paimon/format/parquet/variant_parquet_test.cpp
 third_party/versions.txt
   s_a5edfbaad73715::t_e3720c256c6835 67-68
   h_c2741d62aa4e6d 67-68
+  s_c4d0e4d944c461::t_4ac4a5ac77ca9c 67-68
 ci/scripts/setup_flatc.sh
   s_0b0aa738e8f92b::t_063ed61c706c09 39
 docs/code-style.md
@@ -116,6 +117,7 @@ docs/source/building.rst
   s_a5edfbaad73715::t_ae6c5ecd924222 35
   s_089ffe28a67219::t_35a58919369595 326-327
   h_c2741d62aa4e6d 35
+  s_c4d0e4d944c461::t_16883fc8cd1048 35
 src/paimon/common/predicate/literal_converter_test.cpp
   s_a5edfbaad73715::t_5dd94adaeb622a 192-193,196-197
   s_a5edfbaad73715::t_df3e35e93b19d4 194
@@ -127,6 +129,7 @@ cmake_modules/ThirdpartyToolchain.cmake
   s_a5edfbaad73715::t_1c66a391416730 2077,2115
   s_a5edfbaad73715::t_d456af25deb29e 2078,2087
   h_c2741d62aa4e6d 2077-2078,2087,2115
+  s_c4d0e4d944c461::t_fc8da2777ebea1 2077-2078,2087,2115
 src/paimon/common/utils/arrow/arrow_input_stream_adapter.h
   s_a5edfbaad73715::t_51d3d0607c9a1d 45-48
 examples/CMakeLists.txt
@@ -198,6 +201,14 @@ AGENTS.md
         "model": "gpt-6.2-sol"
       },
       "human_author": null
+    },
+    "s_c4d0e4d944c461": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26025-6f4a-7983-8d09-207eb162dd4d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "子懿 <ziyi.jxf@antgroup.com>"
     }
   }
 }
