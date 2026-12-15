@@ -1,6 +1,7 @@
 src/paimon/format/parquet/page_filtered_row_group_reader.h
   s_6bf0b646cfee28::t_0bd229fefd6ef5 81-82
   h_c2741d62aa4e6d 81-82
+  h_f0a0fbe8c9b934 81-82
 src/paimon/format/parquet/file_reader_wrapper_test.cpp
   s_6bf0b646cfee28::t_0fecbd7fc99f79 543,562-563,566-567
   s_6bf0b646cfee28::t_052689e3f8391c 737-751,757-766,770-780
@@ -16,6 +17,7 @@ src/paimon/format/parquet/page_filtered_row_group_reader.cpp
   s_6bf0b646cfee28::t_a055b34edee20b 556-557
   s_6bf0b646cfee28::t_5d8a9139d8f0c9 23,295,520
   h_c2741d62aa4e6d 23,39,110-111,273-465,472-474,490,519-523,527-528,530-544,547,549-559,568-570,572,575-576,578-580
+  h_f0a0fbe8c9b934 23,39,110-111,273-465,472-474,490,519-523,527-528,530-544,547,549-559,568-570,572,575-576,578-580
 src/paimon/format/parquet/page_filtered_row_group_reader_test.cpp
   s_6bf0b646cfee28::t_6d58858a3c69fa 2836-2839
   s_6bf0b646cfee28::t_0fecbd7fc99f79 2741-2742,2744
@@ -26,12 +28,14 @@ src/paimon/format/parquet/page_filtered_row_group_reader_test.cpp
   s_6bf0b646cfee28::t_a055b34edee20b 2894-2895,2903-2906
   s_6bf0b646cfee28::t_2ca0b3a3c8f219 2802-2803,2805-2821,2823-2835,2840-2857,2861-2868,2870
   h_c2741d62aa4e6d 2805-2857,2861-2929
+  h_f0a0fbe8c9b934 2805-2857,2861-2929
 benchmark/parquet_format_benchmark.cpp
   s_6bf0b646cfee28::t_27f7e7591022e0 577-578,603-604,607-608,614,628-633,650,1260,1367-1370,1373-1377,1637-1641
   s_6bf0b646cfee28::t_5d8a9139d8f0c9 1216-1217,1227-1228,1258-1259,1261
   s_6bf0b646cfee28::t_c4e6374d338730 1642-1643
   s_6bf0b646cfee28::t_6d58858a3c69fa 1371-1372
   h_c2741d62aa4e6d 577-578,603-604,607-608,614,628-633,650,1216-1217,1227-1228,1258-1261,1367-1377,1637-1643
+  h_f0a0fbe8c9b934 577-578,603-604,607-608,614,628-633,650,1216-1217,1227-1228,1258-1261,1367-1377,1637-1643
 src/paimon/format/parquet/file_reader_wrapper.cpp
   s_6bf0b646cfee28::t_e3d69e186478cf 520-521
 ---
@@ -43,6 +47,9 @@ src/paimon/format/parquet/file_reader_wrapper.cpp
   "humans": {
     "h_c2741d62aa4e6d": {
       "author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "h_f0a0fbe8c9b934": {
+      "author": "子懿 <ziyi.jxf@antgroup.com>"
     }
   },
   "sessions": {
