@@ -1,24 +1,24 @@
-benchmark/parquet_format_benchmark.cpp
-  h_c2741d62aa4e6d 53,1315-1365,1639-1650
 docs/source/user_guide/read.rst
-  h_c2741d62aa4e6d 44-97
-include/paimon/write_context.h
-  h_c2741d62aa4e6d 305-308
-src/paimon/format/parquet/parquet_file_batch_reader.cpp
-  h_c2741d62aa4e6d 828-830,837-839
-src/paimon/format/parquet/parquet_file_batch_reader_test.cpp
-  h_c2741d62aa4e6d 46,52,56,65-66,85,1146-1298,1300-1304,1316,1329,1339
-src/paimon/format/parquet/parquet_format_defs.h
-  h_c2741d62aa4e6d 62-65
+  s_c4d0e4d944c461::t_7756f5d664c4f1 44-97
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.8",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "e2492e5aa324e07777ed570798a3f054a3d38521",
   "prompts": {},
   "humans": {
     "h_c2741d62aa4e6d": {
       "author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    }
+  },
+  "sessions": {
+    "s_c4d0e4d944c461": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26025-6f4a-7983-8d09-207eb162dd4d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "子懿 <ziyi.jxf@antgroup.com>"
     }
   }
 }
