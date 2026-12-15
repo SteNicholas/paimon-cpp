@@ -213,6 +213,14 @@ src/paimon/format/parquet/parquet_file_batch_reader_test.cpp
       },
       "human_author": null
     },
+    "s_c4d0e4d944c461": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26025-6f4a-7983-8d09-207eb162dd4d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "子懿 <ziyi.jxf@antgroup.com>"
+    },
     "s_e3f360b4028157": {
       "agent_id": {
         "tool": "codex",
