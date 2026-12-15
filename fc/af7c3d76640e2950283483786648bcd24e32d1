@@ -19,12 +19,13 @@ src/paimon/format/parquet/file_reader_wrapper_test.cpp
   s_c86f89b4852b54::t_b97a4346f857e7 37,57,445-449,452-460,462-475
   s_c86f89b4852b54::t_1985c6e5a3a617 450-451,461
   s_c86f89b4852b54::t_dab24acba3270b 476-477
+  s_c86f89b4852b54::t_fd7e2bc95ddcb4 476-477
 src/paimon/format/parquet/column_index_filter_test.cpp
   s_42264307b7cbdd::t_38cb0484082101 355-370,377-379
 src/paimon/format/parquet/page_filtered_row_group_reader_test.cpp
   s_42264307b7cbdd::t_1eb89d93d39a36 83-86,89,121,123-126,132-141,1021,2009,3033,3107,3125
 src/paimon/format/orc/orc_file_batch_reader_test.cpp
-  s_42264307b7cbdd::t_63bb712cca4534 1327,1331,1347-1353,1362-1366,1368-1370,1384-1385,1393-1423
+  s_42264307b7cbdd::t_63bb712cca4534 1327,1331,1347-1353,1362-1366,1368-1370,1384-1385,1393-1423,1393-1425
   s_42264307b7cbdd::t_934904252005a4 1424-1425
 src/paimon/format/parquet/predicate_pushdown_test.cpp
   s_42264307b7cbdd::t_de412bb997dd3f 107-108
