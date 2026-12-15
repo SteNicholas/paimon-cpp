@@ -8,6 +8,7 @@ src/paimon/format/parquet/parquet_format_defs.h
 docs/source/user_guide/read.rst
   s_e68c263f809f07::t_9d322ed92eba08 44-97
   h_c2741d62aa4e6d 44-97
+  s_c4d0e4d944c461::t_7756f5d664c4f1 44-97
 src/paimon/format/parquet/parquet_file_batch_reader_test.cpp
   s_e68c263f809f07::t_fc0f13673c1bb9 1171,1173-1175,1178-1184,1242-1244,1281-1294,1297-1300,1311-1315,1355
   s_e68c263f809f07::t_03d6b035717df3 1176-1177,1295-1296,1303-1310
@@ -41,6 +42,14 @@ include/paimon/write_context.h
     }
   },
   "sessions": {
+    "s_c4d0e4d944c461": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26025-6f4a-7983-8d09-207eb162dd4d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "子懿 <ziyi.jxf@antgroup.com>"
+    },
     "s_e68c263f809f07": {
       "agent_id": {
         "tool": "codex",
