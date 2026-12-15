@@ -48,6 +48,7 @@ docs/source/user_guide/prefetch.rst
   s_f1ccbf52333787::t_621278d2b9abac 83
   s_f1ccbf52333787::t_8ed544a3dee224 74-82,84-94,107-109
   h_c2741d62aa4e6d 74-94,107-110
+  s_c4d0e4d944c461::t_4918c99115b7e0 74-94,107-110
 benchmark/CMakeLists.txt
   s_f1ccbf52333787::t_2a6531057a92d2 47-48,51-53,60-65
   s_f1ccbf52333787::t_ae3e507f263522 49-50
@@ -70,9 +71,20 @@ src/paimon/core/operation/raw_file_split_read.h
   "humans": {
     "h_c2741d62aa4e6d": {
       "author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "h_f0a0fbe8c9b934": {
+      "author": "子懿 <ziyi.jxf@antgroup.com>"
     }
   },
   "sessions": {
+    "s_c4d0e4d944c461": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26025-6f4a-7983-8d09-207eb162dd4d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "子懿 <ziyi.jxf@antgroup.com>"
+    },
     "s_f1ccbf52333787": {
       "agent_id": {
         "tool": "codex",
