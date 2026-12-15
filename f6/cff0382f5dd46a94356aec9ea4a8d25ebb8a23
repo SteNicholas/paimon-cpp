@@ -89,6 +89,7 @@ src/paimon/format/parquet/file_reader_wrapper_test.cpp
   s_c86f89b4852b54::t_b97a4346f857e7 37,57,445-449,452-460,462-475
   s_c86f89b4852b54::t_a839fa0ca3a3f4 476-477
   s_c86f89b4852b54::t_dab24acba3270b 476-477
+  s_c86f89b4852b54::t_96754e684fd77d 476-477
 src/paimon/common/utils/string_utils_test.cpp
   s_42264307b7cbdd::t_013d70c29695f5 213,218-219,226,230-233,240
 src/paimon/format/parquet/variant_parquet_test.cpp
@@ -136,6 +137,7 @@ src/paimon/format/orc/orc_file_batch_reader_test.cpp
   s_42264307b7cbdd::t_63bb712cca4534 1327,1331,1347-1353,1362-1366,1368-1370,1384-1385,1393-1425,1393-1423
   s_42264307b7cbdd::t_ad068886e8e747 1424-1425
   s_42264307b7cbdd::t_934904252005a4 1424-1425
+  s_42264307b7cbdd::t_5b6709ca3167ed 1424-1425
 src/paimon/format/parquet/parquet_writer_builder.cpp
   s_c86f89b4852b54::t_6247fd66ba7ac2 100
   s_42264307b7cbdd::t_d6cd7c4ee11842 21,97-98,122-123
