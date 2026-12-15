@@ -1,20 +1,20 @@
 benchmark/parquet_format_benchmark.cpp
-  h_c2741d62aa4e6d 577-578,603-604,607-608,614,628-633,650,1216-1217,1227-1228,1258-1261,1367-1377,1637-1643
+  h_f0a0fbe8c9b934 577-578,603-604,607-608,614,628-633,650,1216-1217,1227-1228,1258-1261,1367-1377,1637-1643
 src/paimon/format/parquet/page_filtered_row_group_reader.cpp
-  h_c2741d62aa4e6d 23,39,110-111,273-465,472-474,490,519-523,527-528,530-544,547,549-559,568-570,572,575-576,578-580
+  h_f0a0fbe8c9b934 23,39,110-111,273-465,472-474,490,519-523,527-528,530-544,547,549-559,568-570,572,575-576,578-580
 src/paimon/format/parquet/page_filtered_row_group_reader.h
-  h_c2741d62aa4e6d 81-82
+  h_f0a0fbe8c9b934 81-82
 src/paimon/format/parquet/page_filtered_row_group_reader_test.cpp
-  h_c2741d62aa4e6d 2699-2870
+  h_f0a0fbe8c9b934 2699-2870
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.8",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "991289c8d8c9c1823f9c53094f174b8f751c801d",
   "prompts": {},
   "humans": {
-    "h_c2741d62aa4e6d": {
-      "author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    "h_f0a0fbe8c9b934": {
+      "author": "子懿 <ziyi.jxf@antgroup.com>"
     }
   }
 }
