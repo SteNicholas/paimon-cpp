@@ -34,6 +34,7 @@ src/paimon/format/parquet/file_reader_wrapper_test.cpp
   s_c86f89b4852b54::t_fd7e2bc95ddcb4 476-477
   s_c86f89b4852b54::t_a839fa0ca3a3f4 476-477
   s_c86f89b4852b54::t_dab24acba3270b 476-477
+  s_c86f89b4852b54::t_96754e684fd77d 476-477
 src/paimon/common/predicate/literal_converter_test.cpp
   s_42264307b7cbdd::t_649b0fc970ec43 192-194,196-197
 docs/source/build_system.rst
@@ -61,6 +62,7 @@ src/paimon/format/orc/orc_file_batch_reader_test.cpp
   s_42264307b7cbdd::t_63bb712cca4534 1327,1331,1347-1353,1362-1366,1368-1370,1384-1385,1393-1425,1393-1423
   s_42264307b7cbdd::t_ad068886e8e747 1424-1425
   s_42264307b7cbdd::t_934904252005a4 1424-1425
+  s_42264307b7cbdd::t_5b6709ca3167ed 1424-1425
 src/paimon/testing/utils/testharness.h
   s_42264307b7cbdd::t_9585d731b575c4 56
 src/paimon/core/realtime/realtime_primary_key_writer.cpp
