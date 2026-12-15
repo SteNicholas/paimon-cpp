@@ -1,69 +1,85 @@
-src/paimon/core/utils/branch_manager.cpp
-  s_ec219bfa941e77::t_0490712825e563 44-46
-src/paimon/core/table/system/read_optimized_system_table.cpp
-  s_ec219bfa941e77::t_e43477da025c0d 29,31,40-41,43,45-46,61-63,69-70,72-73,76,92-94,100,107,110,128-131,134-137
-src/paimon/core/table/system/audit_log_system_table.cpp
-  s_ec219bfa941e77::t_2bf2d9deb7187d 45,48,362,364-372,377-379,382-383,388,398-400,406-407,410,424-426,430-433,448,452-454,456,463-464,474-479,481-482,485,498-499,511-512,514-517
-src/paimon/core/table/system/global_system_tables.cpp
-  s_ec219bfa941e77::t_ef9f54f0ac08a8 140-144,146-147,149,164,333-336,360,392-393,409,428,454,496,516
+src/paimon/core/operation/write_context.cpp
+  s_ec219bfa941e77::t_85510e85a4e4ad 21,30,268-275,299
+src/paimon/core/utils/branch_manager_test.cpp
+  s_ec219bfa941e77::t_7ae61a65be9efc 104-132
+src/paimon/core/table/system/metadata_system_tables.h
+  s_ec219bfa941e77::t_122222a59c5466 38-39,142-144,161-163
+src/paimon/core/table/primary_key_file_store_table.h
+  s_ec219bfa941e77::t_01b4789a0c7454 1-73
+docs/source/user_guide/system_tables.rst
+  s_ec219bfa941e77::t_a5c732339243f7 77-82
+src/paimon/core/table/system/metadata_system_tables.cpp
+  s_ec219bfa941e77::t_658fef7b435a85 57,59,203-232,551-552,554-555,577-578,636-637,689-690,736-737,772-773,804-805,823-830,879-880,910-917
 src/paimon/core/operation/scan_context.cpp
   s_ec219bfa941e77::t_17d76b1bbc264b 21,281-282,284-294,296-300,309-310
-src/paimon/core/catalog/file_system_catalog.cpp
-  s_ec219bfa941e77::t_9621ec4da52070 37,39,49,340-361,363-382,385,395-403,406-408
 src/paimon/core/utils/context_utils.h
   s_ec219bfa941e77::t_1b892a2c715025 1-51
-src/paimon/core/table/append_only_file_store_table.h
-  s_ec219bfa941e77::t_46612ea961b97a 1-73
+src/paimon/core/table/system/global_system_tables.h
+  s_ec219bfa941e77::t_a41a0d05dd87c0 36-39,115
+src/paimon/core/utils/branch_manager.h
+  s_ec219bfa941e77::t_897847c00f20ee 81-83
+src/paimon/core/table/system/in_memory_system_table.cpp
+  s_ec219bfa941e77::t_becd13ac014b8a 32-33,36,110-123,126-129,133-145
+src/paimon/core/operation/write_context_test.cpp
+  s_ec219bfa941e77::t_4f919ef7335ac8 36-49,127-136,211-212
+src/paimon/core/table/system/binlog_system_table.h
+  s_ec219bfa941e77::t_43afc383c8cdce 39,41,44-46
+src/paimon/core/table/system/read_optimized_system_table.cpp
+  s_ec219bfa941e77::t_e43477da025c0d 29,31,40-41,43,45-46,61-63,69-70,72-73,76,92-94,100,107,110,128-131,134-137
+src/paimon/core/table/system/read_optimized_system_table.h
+  s_ec219bfa941e77::t_b73d46ffa6a126 29,37-39,43-44
+src/paimon/core/table/system/audit_log_system_table.cpp
+  s_ec219bfa941e77::t_2bf2d9deb7187d 45,48,362,364-372,377-379,382-383,388,398-400,406-407,410,424-426,430-433,448,452-454,456,463-464,474-479,481-482,485,498-499,511-512,514-517
 src/paimon/core/operation/scan_context_test.cpp
   s_ec219bfa941e77::t_8cb63251cfb763 133-143,281-296
 src/paimon/core/table/primary_key_file_store_table.cpp
   s_ec219bfa941e77::t_5b15ad5e5e43f0 1-281
-src/paimon/core/table/primary_key_file_store_table.h
-  s_ec219bfa941e77::t_01b4789a0c7454 1-73
-src/paimon/core/table/system/global_system_tables.h
-  s_ec219bfa941e77::t_a41a0d05dd87c0 36-39,115
-src/paimon/core/table/system/binlog_system_table.h
-  s_ec219bfa941e77::t_43afc383c8cdce 39,41,44-46
-src/paimon/core/table/system/metadata_system_tables.h
-  s_ec219bfa941e77::t_122222a59c5466 38-39,142-144,161-163
-src/paimon/core/table/system/system_table_test.cpp
-  s_ec219bfa941e77::t_63cb18a50734ae 80,84,95,222,250-253,270-271,277
-docs/source/user_guide/system_tables.rst
-  s_ec219bfa941e77::t_a5c732339243f7 77-82
-src/paimon/core/table/system/in_memory_system_table.cpp
-  s_ec219bfa941e77::t_becd13ac014b8a 32-33,36,110-123,126-129,133-145
 src/paimon/core/catalog/file_system_catalog.h
   s_ec219bfa941e77::t_ea6ca67cece20f 36,83
-src/paimon/core/table/system/audit_log_system_table.h
-  s_ec219bfa941e77::t_b5e0229abfa813 57,59,63-64,67-71,83-87
+src/paimon/core/catalog/file_system_catalog.cpp
+  s_ec219bfa941e77::t_9621ec4da52070 37,39,49,340-361,363-382,385,395-403,406-408
 src/paimon/core/table/system/binlog_system_table.cpp
   s_ec219bfa941e77::t_3d44d66274deaa 34,76,79,81-82,87,99-102
-src/paimon/core/table/system/read_optimized_system_table.h
-  s_ec219bfa941e77::t_b73d46ffa6a126 29,37-39,43-44
-src/paimon/core/utils/branch_manager_test.cpp
-  s_ec219bfa941e77::t_7ae61a65be9efc 104-132
-src/paimon/core/operation/write_context.cpp
-  s_ec219bfa941e77::t_85510e85a4e4ad 21,30,268-275,299
-src/paimon/core/utils/branch_manager.h
-  s_ec219bfa941e77::t_897847c00f20ee 81-83
-src/paimon/core/table/system/system_table.cpp
-  s_ec219bfa941e77::t_2fdfce1e6620b9 32-33,36-37,41,47,49-51,53,60,85,87-89,94-95,97-98,103-104,106-107,110,112-113,115-116,121-122,129-130,137-138,145-146,153-154,161-162,171-172,214-264,269-287,291-292,297-306,343-352,372-375,382-387,389,392-396
+src/paimon/core/table/system/system_table_test.cpp
+  s_ec219bfa941e77::t_63cb18a50734ae 80,84,95,222,250-253,270-271,277
+src/paimon/core/table/system/global_system_tables.cpp
+  s_ec219bfa941e77::t_ef9f54f0ac08a8 140-144,146-147,149,164,333-336,360,392-393,409,428,454,496,516
+src/paimon/core/operation/commit_context_test.cpp
+  s_ec219bfa941e77::t_c90f1f78e81181 178-186
+src/paimon/core/table/system/system_table.h
+  s_ec219bfa941e77::t_d4a3619217f6cd 28-29,36,40-41,55-58,60-66,68,70-105,115-121,125-127,133-140
 src/paimon/core/table/system/in_memory_system_table.h
   s_ec219bfa941e77::t_21f97d9619e38e 22,24,33-34,41-42,45-46,50-55,57,61
 src/paimon/core/table/table_factory.h
   s_ec219bfa941e77::t_08804247b5eca8 1-40
-src/paimon/core/table/system/system_table.h
-  s_ec219bfa941e77::t_d4a3619217f6cd 28-29,36,40-41,55-58,60-66,68,70-105,115-121,125-127,133-140
-src/paimon/core/operation/write_context_test.cpp
-  s_ec219bfa941e77::t_4f919ef7335ac8 36-49,127-136,211-212
-src/paimon/core/operation/commit_context_test.cpp
-  s_ec219bfa941e77::t_c90f1f78e81181 178-186
-src/paimon/core/table/system/metadata_system_tables.cpp
-  s_ec219bfa941e77::t_658fef7b435a85 57,59,203-232,551-552,554-555,577-578,636-637,689-690,736-737,772-773,804-805,823-830,879-880,910-917
+src/paimon/core/table/system/system_table.cpp
+  s_ec219bfa941e77::t_2fdfce1e6620b9 32-33,36-37,41,47,49-51,53,60,85,87-89,94-95,97-98,103-104,106-107,110,112-113,115-116,121-122,129-130,137-138,145-146,153-154,161-162,171-172,214-264,269-287,291-292,297-306,343-352,372-375,382-387,389,392-396
+src/paimon/core/table/system/audit_log_system_table.h
+  s_ec219bfa941e77::t_b5e0229abfa813 57,59,63-64,67-71,83-87
+src/paimon/core/utils/branch_manager.cpp
+  s_ec219bfa941e77::t_0490712825e563 44-46
+src/paimon/core/table/append_only_file_store_table.h
+  s_ec219bfa941e77::t_46612ea961b97a 1-73
+include/paimon/catalog/table.h
+  s_c4d0e4d944c461::t_94a5ddce2df4c7 36-40,42-43,45-47,50,52,57,62-63,65-66,80-82,86-108,114-115
+src/paimon/CMakeLists.txt
+  s_c4d0e4d944c461::t_a4bf4e867b54f5 463-466
+src/paimon/core/table/append_only_file_store_table.cpp
+  s_c4d0e4d944c461::t_d81684475c8328 1-206
+src/paimon/core/table/file_store.cpp
+  s_c4d0e4d944c461::t_d671f518dd516d 37,50-60
+src/paimon/core/table/file_store.h
+  s_c4d0e4d944c461::t_9a8a0641376b93 46,48,53-65
+src/paimon/core/table/file_store_table.h
+  s_c4d0e4d944c461::t_543faab06732af 1-181
+src/paimon/core/table/format/format_table_test.cpp
+  s_c4d0e4d944c461::t_42bd1177c23a63 59,62,649-682,791-794,2796,5176-5253
+src/paimon/testing/mock/mock_catalog.h
+  s_c4d0e4d944c461::t_d2e5abb16f72d6 37,39,120-132
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.8",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "46ffa1d1cc2d531118f3372a2cc94dab036a444d",
   "prompts": {},
   "humans": {
@@ -72,6 +88,14 @@ src/paimon/core/table/system/metadata_system_tables.cpp
     }
   },
   "sessions": {
+    "s_c4d0e4d944c461": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26025-6f4a-7983-8d09-207eb162dd4d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "子懿 <ziyi.jxf@antgroup.com>"
+    },
     "s_ec219bfa941e77": {
       "agent_id": {
         "tool": "codex",
