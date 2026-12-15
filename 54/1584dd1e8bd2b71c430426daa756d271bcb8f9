@@ -3,7 +3,7 @@ build_support/tsan-suppressions.txt
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.8",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "541584dd1e8bd2b71c430426daa756d271bcb8f9",
   "prompts": {},
   "humans": {
