@@ -239,6 +239,7 @@ src/paimon/common/types/map_type.h
   s_0557cc0628303d::t_cbf9ba8bdff26f 39
 src/paimon/core/global_index/global_index_scan_impl.cpp
   h_f0a0fbe8c9b934 236-237
+  s_c4d0e4d944c461::t_00fb902f56f6fc 236-237
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -246,6 +247,9 @@ src/paimon/core/global_index/global_index_scan_impl.cpp
   "base_commit_sha": "b21753960cdadf6c72e5956770e40ced6425da0d",
   "prompts": {},
   "humans": {
+    "h_c2741d62aa4e6d": {
+      "author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
     "h_f0a0fbe8c9b934": {
       "author": "子懿 <ziyi.jxf@antgroup.com>"
     }
@@ -274,6 +278,14 @@ src/paimon/core/global_index/global_index_scan_impl.cpp
         "model": "gpt-6-astra"
       },
       "human_author": null
+    },
+    "s_3a8090884c1244": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27a22-f106-7180-8bd7-d61a0b96fd40",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "子懿 <ziyi.jxf@antgroup.com>"
     },
     "s_572fa3dfd8faaa": {
       "agent_id": {
