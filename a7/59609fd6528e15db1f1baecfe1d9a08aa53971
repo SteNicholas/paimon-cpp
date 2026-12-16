@@ -237,6 +237,8 @@ src/paimon/format/parquet/parquet_field_id_converter_test.cpp
   s_6364682dfeadc0::t_29dbd752782c0f 29,165-179,183-190
 src/paimon/common/types/data_field.cpp
   s_0557cc0628303d::t_29690529339519 32,46
+src/paimon/core/global_index/global_index_scan_impl.cpp
+  s_c4d0e4d944c461::t_00fb902f56f6fc 236-237
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -267,6 +269,14 @@ src/paimon/common/types/data_field.cpp
         "model": "gpt-6-astra"
       },
       "human_author": null
+    },
+    "s_3a8090884c1244": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27a22-f106-7180-8bd7-d61a0b96fd40",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "子懿 <ziyi.jxf@antgroup.com>"
     },
     "s_572fa3dfd8faaa": {
       "agent_id": {
