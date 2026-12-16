@@ -242,6 +242,7 @@ src/paimon/core/global_index/global_index_scan_impl.cpp
   s_c4d0e4d944c461::t_00fb902f56f6fc 236-237
   s_c4d0e4d944c461::t_00a39c678fca4c 236-237
   s_c4d0e4d944c461::t_f5aedcc816bc2b 236-237
+  s_c4d0e4d944c461::t_69b4529f96d04c 236-237
 ---
 {
   "schema_version": "authorship/3.0.0",
