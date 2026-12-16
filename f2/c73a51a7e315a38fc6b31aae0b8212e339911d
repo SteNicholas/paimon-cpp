@@ -1,12 +1,15 @@
 src/paimon/core/global_index/global_index_scan_impl.cpp
   h_f0a0fbe8c9b934 236-237
+  s_c4d0e4d944c461::t_00a39c678fca4c 236-237
 src/paimon/core/stats/simple_stats_collector.cpp
   s_0557cc0628303d::t_a7f4a590b2c281 149
 src/paimon/core/table/file_store.h
   s_a01e5681fac2d8::t_bfd4394ed2075a 70,70,72,72
   h_c2741d62aa4e6d 70,72
+  s_3a8090884c1244::t_f96a220ebea6ac 70,72
 src/paimon/core/table/file_store.cpp
   h_c2741d62aa4e6d 77,79
+  s_3a8090884c1244::t_02b5ff217a8010 77,79
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -53,6 +56,14 @@ src/paimon/core/table/file_store.cpp
         "model": "gpt-6-astra"
       },
       "human_author": null
+    },
+    "s_3a8090884c1244": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27a22-f106-7180-8bd7-d61a0b96fd40",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "子懿 <ziyi.jxf@antgroup.com>"
     },
     "s_572fa3dfd8faaa": {
       "agent_id": {
