@@ -20,6 +20,7 @@ src/paimon/format/parquet/file_reader_wrapper_test.cpp
   s_c86f89b4852b54::t_a839fa0ca3a3f4 476-477
   s_c86f89b4852b54::t_dab24acba3270b 476-477
   s_c86f89b4852b54::t_96754e684fd77d 476-477
+  s_c86f89b4852b54::t_675768606824d4 476-477
 src/paimon/format/parquet/file_reader_wrapper.cpp
   s_c86f89b4852b54::t_4e76334baf2bf1 124-127,125,125-127,129,133-135
   s_c4f6820bd68b9c::t_a151ade2c658ad 259-261,566-568
@@ -83,6 +84,7 @@ src/paimon/format/orc/orc_file_batch_reader_test.cpp
   s_42264307b7cbdd::t_ad068886e8e747 1424-1425
   s_42264307b7cbdd::t_934904252005a4 1424-1425
   s_42264307b7cbdd::t_5b6709ca3167ed 1424-1425
+  s_42264307b7cbdd::t_7c8441f60e64cd 1424-1425
 src/paimon/testing/utils/testharness.h
   s_42264307b7cbdd::t_9585d731b575c4 56
 ci/scripts/setup_flatc.sh
