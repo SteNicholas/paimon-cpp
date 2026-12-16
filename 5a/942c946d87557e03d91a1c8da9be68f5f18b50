@@ -47,6 +47,7 @@ docs/source/user_guide/prefetch.rst
   h_c2741d62aa4e6d 74-94,107-110
   s_c4d0e4d944c461::t_4918c99115b7e0 74-94,107-110
   s_c4d0e4d944c461::t_5944c071fc54be 74-94,107-110
+  s_c4d0e4d944c461::t_bc5e5ba5620d08 74-94,107-110
 benchmark/CMakeLists.txt
   s_f1ccbf52333787::t_06fda50191c380 54-59
   s_f1ccbf52333787::t_2a6531057a92d2 47-48,51-53,60-65
