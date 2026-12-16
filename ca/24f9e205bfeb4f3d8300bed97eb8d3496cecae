@@ -84,6 +84,7 @@ docs/source/user_guide/prefetch.rst
   s_f1ccbf52333787::t_f777362b7dacdd 110
   h_c2741d62aa4e6d 74-94,107-110
   s_c4d0e4d944c461::t_4918c99115b7e0 74-94,107-110
+  s_c4d0e4d944c461::t_5944c071fc54be 74-94,107-110
 src/paimon/format/parquet/parquet_file_batch_reader_test.cpp
   s_e68c263f809f07::t_5bd2c0865e4f12 1165
   s_e68c263f809f07::t_106175f5f44ace 1140
