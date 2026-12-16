@@ -164,9 +164,11 @@ src/paimon/core/table/file_store.h
   s_a01e5681fac2d8::t_bfd4394ed2075a 70,70,72,72
   h_c2741d62aa4e6d 70,72
   s_3a8090884c1244::t_f96a220ebea6ac 70,72
+  s_3a8090884c1244::t_f5ccd8fe11a816 70,72
 src/paimon/core/table/file_store.cpp
   h_c2741d62aa4e6d 77,79
   s_3a8090884c1244::t_02b5ff217a8010 77,79
+  s_3a8090884c1244::t_c49377a3ced9d7 77,79
 ---
 {
   "schema_version": "authorship/3.0.0",
