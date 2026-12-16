@@ -1,10 +1,11 @@
 src/paimon/format/orc/orc_adapter.cpp
   h_c2741d62aa4e6d 781-782
+  h_f0a0fbe8c9b934 781-782
 src/paimon/format/parquet/file_reader_wrapper.cpp
-  h_c2741d62aa4e6d 139,197-199,514,515,537,576
+  h_c2741d62aa4e6d 139,197-199,514,515,537,568,576
   s_c86f89b4852b54::t_4e76334baf2bf1 122
-  s_6bc5a60d3e0094::t_c39e6056a6c70a 576
-  s_087f52f8d44481::t_41ce97209a30f3 198-199,199
+  s_6bc5a60d3e0094::t_c39e6056a6c70a 568,576
+  s_087f52f8d44481::t_41ce97209a30f3 198-199,198,199
   s_087f52f8d44481::t_c574401abfe7db 197,514,515-516
 src/paimon/format/parquet/file_reader_wrapper_test.cpp
   h_c2741d62aa4e6d 343
@@ -32,6 +33,9 @@ src/paimon/core/stats/simple_stats_collector.cpp
   "humans": {
     "h_c2741d62aa4e6d": {
       "author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "h_f0a0fbe8c9b934": {
+      "author": "子懿 <ziyi.jxf@antgroup.com>"
     }
   },
   "sessions": {
@@ -82,6 +86,14 @@ src/paimon/core/stats/simple_stats_collector.cpp
         "model": "gpt-6-astra"
       },
       "human_author": null
+    },
+    "s_3a8090884c1244": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27a22-f106-7180-8bd7-d61a0b96fd40",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "子懿 <ziyi.jxf@antgroup.com>"
     },
     "s_42264307b7cbdd": {
       "agent_id": {
