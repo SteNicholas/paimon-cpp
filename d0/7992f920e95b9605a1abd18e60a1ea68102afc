@@ -1,31 +1,31 @@
-docs/source/user_guide/global_index.rst
-  s_c4d0e4d944c461::t_c40c6507f312b7 356-368
-include/paimon/global_index/global_index_reader.h
-  s_c4d0e4d944c461::t_fd2092bcd4bd5c 59-65
-include/paimon/global_index/global_index_scan.h
-  s_c4d0e4d944c461::t_9b439cd5530316 53-55,78-80
-src/paimon/common/global_index/offset_global_index_reader.h
-  s_c4d0e4d944c461::t_155d21af7d6129 32-33
-src/paimon/common/global_index/union_global_index_reader.cpp
-  s_c4d0e4d944c461::t_9fdc248047341b 29,305-312
-src/paimon/common/global_index/union_global_index_reader.h
-  s_c4d0e4d944c461::t_df109e3cabbbaf 38-40
-src/paimon/common/global_index/union_global_index_reader_test.cpp
-  s_c4d0e4d944c461::t_d10c5667b27611 22-23,27,91,94-95,97-110,112,116,126,130-134,136-144,150-152,154,366-400
-src/paimon/core/global_index/global_index_scan_impl.h
-  s_c4d0e4d944c461::t_e6bba8a820867b 60-61
-src/paimon/core/global_index/live_row_global_index_reader.h
-  s_c4d0e4d944c461::t_bfbdb5ee5c1cd6 42,46-47,52,59-62
-src/paimon/core/global_index/live_row_global_index_reader_test.cpp
-  s_c4d0e4d944c461::t_9045b384a18549 22,24,35-36,38,50-83,363-444,462-463
-src/paimon/core/table/source/data_evolution_full_text_read.h
-  s_c4d0e4d944c461::t_690de42a183aa1 60-61
 src/paimon/core/table/source/data_evolution_full_text_read_test.cpp
-  s_c4d0e4d944c461::t_5d84ac32336e11 912-916
+  s_c4d0e4d944c461::t_25052a0b5398f6 912-916
+include/paimon/global_index/global_index_scan.h
+  s_c4d0e4d944c461::t_7fbce1da5ce796 53-55,78-80
+src/paimon/core/global_index/live_row_global_index_reader.h
+  s_c4d0e4d944c461::t_896e0e87eccabf 42,46-47,52,59-62
 src/paimon/indexer/lumina/lumina_global_index.h
-  s_c4d0e4d944c461::t_d124f112f187e8 135-136
+  s_c4d0e4d944c461::t_4924367c1d2706 135-136
+src/paimon/common/global_index/union_global_index_reader_test.cpp
+  s_c4d0e4d944c461::t_3fb02b15a0140c 22-23,27,91,94-95,97-110,112,116,126,130-134,136-144,150-152,154,366-400
 test/inte/global_index_test.cpp
-  s_c4d0e4d944c461::t_86094096f3a6b8 22,6432-6547
+  s_c4d0e4d944c461::t_4305cc197ceb1a 22,6432-6547
+src/paimon/common/global_index/offset_global_index_reader.h
+  s_c4d0e4d944c461::t_1c2ed1324ec08a 32-33
+docs/source/user_guide/global_index.rst
+  s_c4d0e4d944c461::t_0f46ed19e26a8f 356-368
+include/paimon/global_index/global_index_reader.h
+  s_c4d0e4d944c461::t_182e892a75e0dd 59-65
+src/paimon/core/global_index/live_row_global_index_reader_test.cpp
+  s_c4d0e4d944c461::t_b98f0318282b90 22,24,35-36,38,50-83,363-444,462-463
+src/paimon/core/table/source/data_evolution_full_text_read.h
+  s_c4d0e4d944c461::t_84d9e243e47480 60-61
+src/paimon/core/global_index/global_index_scan_impl.h
+  s_c4d0e4d944c461::t_14e0b9d0861312 60-61
+src/paimon/common/global_index/union_global_index_reader.cpp
+  s_c4d0e4d944c461::t_d8f8ded5d11dbd 29,305-312
+src/paimon/common/global_index/union_global_index_reader.h
+  s_c4d0e4d944c461::t_7c88237828a54c 38-40
 ---
 {
   "schema_version": "authorship/3.0.0",
