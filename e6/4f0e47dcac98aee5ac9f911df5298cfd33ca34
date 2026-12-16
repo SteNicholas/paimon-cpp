@@ -34,6 +34,7 @@ docs/source/building.rst
   h_c2741d62aa4e6d 35
   s_c4d0e4d944c461::t_16883fc8cd1048 35
   s_c4d0e4d944c461::t_55a321df963f51 35
+  s_c4d0e4d944c461::t_8625e29f9d197d 35
 docs/source/build_system.rst
   s_a5edfbaad73715::t_ae6c5ecd924222 27-30,42-44,52
   h_c2741d62aa4e6d 27-30,42-44,52
@@ -46,6 +47,7 @@ cmake_modules/ThirdpartyToolchain.cmake
   h_c2741d62aa4e6d 2077-2078,2087,2115
   s_c4d0e4d944c461::t_fc8da2777ebea1 2077-2078,2087,2115
   s_c4d0e4d944c461::t_6864e139e21454 2077-2078,2087,2115
+  s_c4d0e4d944c461::t_2b09c6af010879 2077-2078,2087,2115
 CONTRIBUTING.md
   s_a5edfbaad73715::t_ae6c5ecd924222 88-89
   h_c2741d62aa4e6d 88-89
@@ -94,6 +96,7 @@ third_party/versions.txt
   h_c2741d62aa4e6d 67-68
   s_c4d0e4d944c461::t_4ac4a5ac77ca9c 67-68
   s_c4d0e4d944c461::t_26d8726dc2523d 67-68
+  s_c4d0e4d944c461::t_31c03c92d8259f 67-68
 src/paimon/common/utils/arrow/arrow_input_stream_adapter.h
   s_a5edfbaad73715::t_51d3d0607c9a1d 45-48
 src/paimon/format/parquet/parquet_writer_builder_test.cpp
