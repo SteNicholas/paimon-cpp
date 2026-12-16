@@ -41,6 +41,7 @@ src/paimon/format/parquet/file_reader_wrapper_test.cpp
   s_087f52f8d44481::t_597ba6ed84428d 37,57
   s_087f52f8d44481::t_5139982e3d5f55 345
   s_c86f89b4852b54::t_96754e684fd77d 476-477
+  s_c86f89b4852b54::t_675768606824d4 476-477
 src/paimon/common/utils/string_utils_test.cpp
   s_42264307b7cbdd::t_013d70c29695f5 213,218-219,226,230-233,240
 ci/scripts/build_paimon.sh
@@ -97,6 +98,7 @@ src/paimon/format/orc/orc_file_batch_reader_test.cpp
   s_42264307b7cbdd::t_ad068886e8e747 1424-1425
   s_42264307b7cbdd::t_934904252005a4 1424-1425
   s_42264307b7cbdd::t_5b6709ca3167ed 1424-1425
+  s_42264307b7cbdd::t_7c8441f60e64cd 1424-1425
 cmake_modules/ThirdpartyToolchain.cmake
   s_c86f89b4852b54::t_fa5880cf6ed356 1146
   s_056067ed067066::t_05c18f971be1ac 1132
