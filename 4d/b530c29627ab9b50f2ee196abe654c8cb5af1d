@@ -25,6 +25,7 @@ src/paimon/core/table/file_store.h
   s_a01e5681fac2d8::t_bfd4394ed2075a 47,74-76,74,76
   h_c2741d62aa4e6d 47,74,76
   s_3a8090884c1244::t_f96a220ebea6ac 47,74,76
+  s_3a8090884c1244::t_f5ccd8fe11a816 47,74,76
 src/paimon/core/operation/file_store_commit_impl_test.cpp
   s_a01e5681fac2d8::t_00308edca4d400 4545-4593,4545-4573,4545,4546-4573,4586-4593
   h_c2741d62aa4e6d 4545,4546-4572
@@ -36,6 +37,7 @@ src/paimon/rest/rest_catalog.cpp
 src/paimon/core/table/file_store.cpp
   h_c2741d62aa4e6d 83-85,87
   s_3a8090884c1244::t_02b5ff217a8010 83-85,87
+  s_3a8090884c1244::t_c49377a3ced9d7 83-85,87
 src/paimon/testing/mock/mock_catalog.h
   h_c2741d62aa4e6d 78-83,338
   s_3a8090884c1244::t_78d4b2a0fe8e3c 78-83,338
