@@ -20,6 +20,7 @@ src/paimon/common/types/geospatial_type_test.cpp
 src/paimon/core/core_options.h
   s_0557cc0628303d::t_eeb8a5f67a5fd4 239-240
   h_c2741d62aa4e6d 239-240
+  s_c4d0e4d944c461::t_caf8532c239338 239-240
 src/paimon/format/parquet/column_index_filter.cpp
   s_0557cc0628303d::t_41e0b9143e8d3e 88-98,113-114
   h_c2741d62aa4e6d 88-98,113-114
@@ -32,6 +33,7 @@ src/paimon/common/data/shredding/map_shared_shredding_utils.cpp
 cmake_modules/ThirdpartyToolchain.cmake
   s_dc7b46ef5c22fd::t_cdaae72befb3a9 2114,2140
   h_c2741d62aa4e6d 2114,2140
+  s_c4d0e4d944c461::t_efced44eccedf3 2114,2140
 src/paimon/testing/utils/read_result_collector.h
   s_0557cc0628303d::t_1e1ad71f72674b 102,130,248,252-255
   s_0557cc0628303d::t_d9c9c21382fb21 256
@@ -49,6 +51,7 @@ src/paimon/core/schema/schema_validation.cpp
   s_0557cc0628303d::t_a054767f1a3cf8 47,237,241-288,291-307,312,402-408,481
   s_0557cc0628303d::t_a9388c21113184 238-240,289-290
   h_c2741d62aa4e6d 47,237-307,312,402-408,481
+  s_c4d0e4d944c461::t_801368eaf0b75b 47,237-307,312,402-408,481
 src/paimon/core/utils/nested_projection_utils.cpp
   s_0557cc0628303d::t_1e038af5e13326 39,183-185,491-492,494-495,523-524
   h_c2741d62aa4e6d 39,183-185,491-492,494-495,523-524
@@ -92,6 +95,7 @@ src/paimon/core/io/complete_row_tracking_fields_reader.cpp
   s_0557cc0628303d::t_9a34de3280bac2 139-140,154
   s_0557cc0628303d::t_a9388c21113184 158-159
   h_c2741d62aa4e6d 139-140,154,158-159
+  s_c4d0e4d944c461::t_ecfaadf66145da 139-140,154,158-159
 src/paimon/core/stats/simple_stats_collector.cpp
   s_0557cc0628303d::t_a7f4a590b2c281 31,141-142,149,151-152
   h_c2741d62aa4e6d 31,141-142,149,151-152
@@ -116,6 +120,7 @@ src/paimon/core/realtime/arrow_realtime_store.cpp
 LICENSE
   s_0557cc0628303d::t_1b11cead11312f 356
   h_c2741d62aa4e6d 356
+  s_c4d0e4d944c461::t_97212294369663 356
 src/paimon/core/utils/field_mapping.cpp
   s_0557cc0628303d::t_a9388c21113184 333-337
   s_0557cc0628303d::t_669056e6489d78 30,137-140,202-203,214,216,316-324,341-342
@@ -129,6 +134,7 @@ src/paimon/format/parquet/predicate_converter_test.cpp
 src/paimon/CMakeLists.txt
   s_0557cc0628303d::t_979becb8ac4ffa 175,575,588,601-603,777
   h_c2741d62aa4e6d 175,575,588,601-603,777
+  s_c4d0e4d944c461::t_d095bb79526afe 175,575,588,601-603,777
 src/paimon/format/mosaic/mosaic_file_format.cpp
   s_0557cc0628303d::t_f82931eafad07c 24,45,56
   h_c2741d62aa4e6d 24,45,56
@@ -150,6 +156,7 @@ src/paimon/format/orc/orc_file_batch_reader.cpp
 src/paimon/format/vortex/vortex_file_format.cpp
   s_0557cc0628303d::t_f81768f644bcd7 23,59,70
   h_c2741d62aa4e6d 23,59,70
+  s_c4d0e4d944c461::t_f68181fe47eb39 23,59,70
 src/paimon/core/table/system/system_table_schema.cpp
   s_0557cc0628303d::t_4a417c4f837c11 58
   h_c2741d62aa4e6d 58
@@ -168,6 +175,7 @@ src/paimon/common/types/geospatial_type.cpp
 src/paimon/format/vortex/vortex_file_batch_reader.cpp
   s_0557cc0628303d::t_096e0397a25fd5 33,464
   h_c2741d62aa4e6d 33,464
+  s_c4d0e4d944c461::t_dabd529b2f193b 33,464
 src/paimon/format/parquet/predicate_converter.cpp
   s_0557cc0628303d::t_182f4222815e07 190-194
   h_c2741d62aa4e6d 190-194
@@ -211,6 +219,7 @@ src/paimon/core/schema/schema_validation_test.cpp
   s_0557cc0628303d::t_dd492c1de59f49 31,2162-2163,2203-2210
   s_0557cc0628303d::t_3730867e926e90 2168-2170
   h_c2741d62aa4e6d 31,2162-2210
+  s_c4d0e4d944c461::t_fce35cfab9fd37 31,2162-2210
 src/paimon/core/operation/data_evolution_file_store_scan.cpp
   s_0557cc0628303d::t_a43b445cde8d26 28,187-188
   h_c2741d62aa4e6d 28,187-188
@@ -235,6 +244,7 @@ src/paimon/format/lance/lance_file_batch_reader.cpp
 src/paimon/core/core_options.cpp
   s_0557cc0628303d::t_2e68e8e2c52be3 1820-1824,1826
   h_c2741d62aa4e6d 1820-1824,1826
+  s_c4d0e4d944c461::t_b487d267c30764 1820-1824,1826
 src/paimon/core/schema/arrow_schema_validator_test.cpp
   s_6364682dfeadc0::t_4f038422e9073a 138-139
   s_6364682dfeadc0::t_29dbd752782c0f 33,114-137
@@ -250,12 +260,15 @@ src/paimon/common/reader/data_evolution_file_reader.cpp
   s_0557cc0628303d::t_31742b1e1d7b4b 104,116-118
   s_0557cc0628303d::t_a9388c21113184 120-121
   h_c2741d62aa4e6d 104,116-118,120-121
+  s_c4d0e4d944c461::t_ff2a32cb4ea7b8 104,116-118,120-121
 src/paimon/core/schema/schema_validation.h
   s_0557cc0628303d::t_2feefb1573df55 55-63
   h_c2741d62aa4e6d 55-63
+  s_c4d0e4d944c461::t_236468e1fc8785 55-63
 src/paimon/core/io/field_mapping_reader.h
   s_0557cc0628303d::t_a9388c21113184 117
   h_c2741d62aa4e6d 117
+  s_c4d0e4d944c461::t_0ac255e8e4fd24 117
 src/paimon/format/avro/avro_file_format.cpp
   s_0557cc0628303d::t_2b27aa94ee24e8 25,54,60-62
   h_c2741d62aa4e6d 25,54,60-62
@@ -291,15 +304,19 @@ src/paimon/common/utils/arrow/arrow_utils.cpp
 src/paimon/core/io/field_mapping_reader.cpp
   s_0557cc0628303d::t_0edbf8bf858a8e 184,190,201,213,218,342,356-357
   h_c2741d62aa4e6d 184,190,201,213,218,342,356-357
+  s_c4d0e4d944c461::t_d7eec97008afd2 184,190,201,213,218,342,356-357
 src/paimon/common/reader/data_evolution_file_reader_test.cpp
   s_c61830651256f1::t_a367612185c378 31-32,92,94,333-335,337-343
   h_c2741d62aa4e6d 31-32,92,94,333-335,337-343
+  s_c4d0e4d944c461::t_b2eebd3d0a3633 31-32,92,94,333-335,337-343
 include/paimon/defs.h
   s_0557cc0628303d::t_3f25be0cbda04e 58-61
   h_c2741d62aa4e6d 58-61
+  s_c4d0e4d944c461::t_11177079b0b867 58-61
 src/paimon/core/table/file_store_table.cpp
   s_0557cc0628303d::t_2524a500998549 302-303
   h_c2741d62aa4e6d 302-303
+  s_3a8090884c1244::t_3e9bae50f86d78 302-303
 src/paimon/common/types/data_field.cpp
   s_0557cc0628303d::t_29690529339519 32,46
   h_c2741d62aa4e6d 32,46
@@ -367,6 +384,14 @@ src/paimon/format/parquet/parquet_field_id_converter_test.cpp
       },
       "human_author": null
     },
+    "s_3a8090884c1244": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27a22-f106-7180-8bd7-d61a0b96fd40",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "子懿 <ziyi.jxf@antgroup.com>"
+    },
     "s_572fa3dfd8faaa": {
       "agent_id": {
         "tool": "codex",
@@ -390,6 +415,14 @@ src/paimon/format/parquet/parquet_field_id_converter_test.cpp
         "model": "gpt-6-astra"
       },
       "human_author": null
+    },
+    "s_c4d0e4d944c461": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26025-6f4a-7983-8d09-207eb162dd4d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "子懿 <ziyi.jxf@antgroup.com>"
     },
     "s_c61830651256f1": {
       "agent_id": {
