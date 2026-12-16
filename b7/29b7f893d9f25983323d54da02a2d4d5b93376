@@ -2,6 +2,7 @@ include/paimon/write_context.h
   s_e68c263f809f07::t_9d322ed92eba08 305
   s_e68c263f809f07::t_566ed8468456bb 306-307
   h_c2741d62aa4e6d 305
+  s_3a8090884c1244::t_408313b0cfcf15 305
 src/paimon/format/parquet/parquet_file_batch_reader_test.cpp
   s_e68c263f809f07::t_fc0f13673c1bb9 1171,1173-1175,1178-1184,1240-1242,1279-1292,1295-1298,1309-1313,1353
   s_e68c263f809f07::t_5bd2c0865e4f12 1300
@@ -33,6 +34,7 @@ docs/source/user_guide/read.rst
   s_e68c263f809f07::t_9d322ed92eba08 44-97
   h_c2741d62aa4e6d 44-97
   s_c4d0e4d944c461::t_7756f5d664c4f1 44-97
+  s_c4d0e4d944c461::t_8db2b4f672932f 44-97
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -45,6 +47,14 @@ docs/source/user_guide/read.rst
     }
   },
   "sessions": {
+    "s_3a8090884c1244": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27a22-f106-7180-8bd7-d61a0b96fd40",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "子懿 <ziyi.jxf@antgroup.com>"
+    },
     "s_c4d0e4d944c461": {
       "agent_id": {
         "tool": "codex",
