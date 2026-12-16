@@ -240,6 +240,7 @@ src/paimon/format/mosaic/mosaic_file_batch_reader.cpp
 src/paimon/core/global_index/global_index_scan_impl.cpp
   h_f0a0fbe8c9b934 236-237
   s_c4d0e4d944c461::t_00fb902f56f6fc 236-237
+  s_c4d0e4d944c461::t_00a39c678fca4c 236-237
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -259,6 +260,14 @@ src/paimon/core/global_index/global_index_scan_impl.cpp
       "agent_id": {
         "tool": "codex",
         "id": "01a1f07f-8c5f-7322-9713-870f7ce484fc",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
+    "s_1e7c4543bb3934": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f28c-5992-7742-9af8-8e2036ef569b",
         "model": "gpt-6-astra"
       },
       "human_author": null
