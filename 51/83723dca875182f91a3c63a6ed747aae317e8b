@@ -15,6 +15,7 @@ cmake_modules/ThirdpartyToolchain.cmake
   s_a5edfbaad73715::t_d456af25deb29e 2078,2087
   h_c2741d62aa4e6d 2077-2078,2087,2115
   s_c4d0e4d944c461::t_fc8da2777ebea1 2077-2078,2087,2115
+  s_c4d0e4d944c461::t_6864e139e21454 2077-2078,2087,2115
 docs/source/build_system.rst
   s_a5edfbaad73715::t_ae6c5ecd924222 27-30,42-44,52
   h_c2741d62aa4e6d 27-30,42-44,52
@@ -55,6 +56,7 @@ docs/source/building.rst
   s_089ffe28a67219::t_35a58919369595 326-327
   h_c2741d62aa4e6d 35
   s_c4d0e4d944c461::t_16883fc8cd1048 35
+  s_c4d0e4d944c461::t_55a321df963f51 35
 .github/workflows/build_and_test.yaml
   s_a5edfbaad73715::t_e3720c256c6835 67
   h_c2741d62aa4e6d 67
@@ -80,6 +82,7 @@ third_party/versions.txt
   s_a5edfbaad73715::t_e3720c256c6835 67-68
   h_c2741d62aa4e6d 67-68
   s_c4d0e4d944c461::t_4ac4a5ac77ca9c 67-68
+  s_c4d0e4d944c461::t_26d8726dc2523d 67-68
 src/paimon/format/parquet/file_reader_wrapper.cpp
   s_a5edfbaad73715::t_8d819d167d1f6c 257-259,564
   s_a5edfbaad73715::t_4e0a567acb1e10 565-566
