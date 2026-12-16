@@ -26,6 +26,7 @@ cmake_modules/ThirdpartyToolchain.cmake
   s_a5edfbaad73715::t_d456af25deb29e 2078,2087
   h_c2741d62aa4e6d 2077-2078,2087,2115
   s_c4d0e4d944c461::t_fc8da2777ebea1 2077-2078,2087,2115
+  s_c4d0e4d944c461::t_6864e139e21454 2077-2078,2087,2115
 benchmark/benchmark_suite.cpp
   s_089ffe28a67219::t_35a58919369595 299-302,304-305,398-401,403
 src/paimon/common/utils/arrow/arrow_input_stream_adapter.h
@@ -86,6 +87,7 @@ docs/source/building.rst
   s_089ffe28a67219::t_35a58919369595 326-327
   h_c2741d62aa4e6d 35
   s_c4d0e4d944c461::t_16883fc8cd1048 35
+  s_c4d0e4d944c461::t_55a321df963f51 35
 scripts/releasing/install_smoke/main.cpp
   s_a5edfbaad73715::t_6dbbf27c772c4c 21,23,39-55
   s_a5edfbaad73715::t_e3720c256c6835 25-27,31
@@ -135,6 +137,7 @@ third_party/versions.txt
   s_a5edfbaad73715::t_e3720c256c6835 67-68
   h_c2741d62aa4e6d 67-68
   s_c4d0e4d944c461::t_4ac4a5ac77ca9c 67-68
+  s_c4d0e4d944c461::t_26d8726dc2523d 67-68
 AGENTS.md
   s_a5edfbaad73715::t_8d819d167d1f6c 63
   h_c2741d62aa4e6d 63
