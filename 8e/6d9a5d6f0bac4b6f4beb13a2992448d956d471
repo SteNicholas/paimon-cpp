@@ -16,6 +16,7 @@ third_party/versions.txt
   s_a5edfbaad73715::t_e3720c256c6835 67-68
   h_c2741d62aa4e6d 67-68
   s_c4d0e4d944c461::t_4ac4a5ac77ca9c 67-68
+  s_c4d0e4d944c461::t_26d8726dc2523d 67-68
 include/paimon/read_context.h
   s_a5edfbaad73715::t_e3720c256c6835 28
   h_c2741d62aa4e6d 28
@@ -66,6 +67,7 @@ cmake_modules/ThirdpartyToolchain.cmake
   s_a5edfbaad73715::t_1c66a391416730 2077,2115
   h_c2741d62aa4e6d 2077-2078,2087,2115
   s_c4d0e4d944c461::t_fc8da2777ebea1 2077-2078,2087,2115
+  s_c4d0e4d944c461::t_6864e139e21454 2077-2078,2087,2115
 ci/scripts/setup_flatc.sh
   s_0b0aa738e8f92b::t_063ed61c706c09 39
 include/paimon/realtime/realtime_store.h
@@ -134,6 +136,7 @@ docs/source/building.rst
   s_a5edfbaad73715::t_ae6c5ecd924222 35
   h_c2741d62aa4e6d 35
   s_c4d0e4d944c461::t_16883fc8cd1048 35
+  s_c4d0e4d944c461::t_55a321df963f51 35
 src/paimon/testing/arrow_compat/arrow/ipc/json_simple.h
   s_089ffe28a67219::t_a58e918571a51d 29
   s_a5edfbaad73715::t_4542325a4e254d 1-28,30-43
