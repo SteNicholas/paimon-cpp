@@ -28,6 +28,7 @@ cmake_modules/ThirdpartyToolchain.cmake
   h_c2741d62aa4e6d 2077-2078,2087,2115
   s_c4d0e4d944c461::t_fc8da2777ebea1 2077-2078,2087,2115
   s_c4d0e4d944c461::t_6864e139e21454 2077-2078,2087,2115
+  s_c4d0e4d944c461::t_2b09c6af010879 2077-2078,2087,2115
 src/paimon/testing/utils/testharness.h
   s_a5edfbaad73715::t_4542325a4e254d 56
   h_c2741d62aa4e6d 56
@@ -115,6 +116,7 @@ third_party/versions.txt
   h_c2741d62aa4e6d 67-68
   s_c4d0e4d944c461::t_4ac4a5ac77ca9c 67-68
   s_c4d0e4d944c461::t_26d8726dc2523d 67-68
+  s_c4d0e4d944c461::t_31c03c92d8259f 67-68
 src/paimon/format/parquet/predicate_pushdown_test.cpp
   s_a5edfbaad73715::t_694abf36b2ee51 107-108
 src/paimon/format/parquet/variant_parquet_test.cpp
@@ -150,6 +152,7 @@ docs/source/building.rst
   h_c2741d62aa4e6d 35
   s_c4d0e4d944c461::t_16883fc8cd1048 35
   s_c4d0e4d944c461::t_55a321df963f51 35
+  s_c4d0e4d944c461::t_8625e29f9d197d 35
 CMakeLists.txt
   s_a5edfbaad73715::t_e3720c256c6835 20,46
   s_089ffe28a67219::t_2d71d4a179d992 287-288
