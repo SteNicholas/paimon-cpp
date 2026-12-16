@@ -1,9 +1,9 @@
 cmake_modules/ThirdpartyToolchain.cmake
-  s_c4d0e4d944c461::t_6864e139e21454 2077-2078,2087,2115,2432-2434
+  s_c4d0e4d944c461::t_2b09c6af010879 2077-2078,2087,2115,2432-2434
 docs/source/building.rst
-  s_c4d0e4d944c461::t_55a321df963f51 35,326-327
+  s_c4d0e4d944c461::t_8625e29f9d197d 35,326-327
 third_party/versions.txt
-  s_c4d0e4d944c461::t_26d8726dc2523d 67-68
+  s_c4d0e4d944c461::t_31c03c92d8259f 67-68
 ---
 {
   "schema_version": "authorship/3.0.0",
