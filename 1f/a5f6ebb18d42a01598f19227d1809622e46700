@@ -15,6 +15,17 @@ src/paimon/format/parquet/file_reader_wrapper.cpp
   s_087f52f8d44481::t_d80a6023c16798 469-471
   s_c4f6820bd68b9c::t_ad7fdd35bb73c8 509-511
   s_c4f6820bd68b9c::t_b7b39e0819863d 515-517
+  s_6bc5a60d3e0094::t_c39e6056a6c70a 111,215,414,427,505,517
+  s_6bc5a60d3e0094::t_498c5f4a9818db 112-114
+  s_6bc5a60d3e0094::t_39615c2430fcbb 212-214
+  s_6bc5a60d3e0094::t_48abcd920adb74 216-218
+  s_6bc5a60d3e0094::t_74c5c696d52200 415
+  s_6bc5a60d3e0094::t_5d278f32b104aa 424-426
+  s_087f52f8d44481::t_584f540b0abb23 466-467
+  s_087f52f8d44481::t_1e493a532b346d 469-471
+  s_6bc5a60d3e0094::t_75665f873d0393 502-504
+  s_c4f6820bd68b9c::t_74303ee42aab4b 509-511
+  s_6bc5a60d3e0094::t_edf4562e4f0270 518
 src/paimon/format/parquet/file_reader_wrapper_test.cpp
   s_087f52f8d44481::t_ee2fac758a7101 552-554,567,580-582
   s_087f52f8d44481::t_0292b6c557e63b 24,75-79,107-113,118-123,163-164,245-246,498-499,502,594-599,602-604,615-617,620
@@ -31,6 +42,7 @@ src/paimon/format/parquet/file_reader_wrapper_test.cpp
 docs/source/user_guide/prefetch.rst
   s_087f52f8d44481::t_d71d36528fc92f 65-75
   s_c4d0e4d944c461::t_c525768c6e9a31 65-75
+  s_c4d0e4d944c461::t_54faded038949f 65-75
 src/paimon/format/parquet/page_filtered_row_group_reader_test.cpp
   s_087f52f8d44481::t_d71d36528fc92f 1106,2952,2958,3125
   s_087f52f8d44481::t_90421447b83375 1593-1594
@@ -67,6 +79,9 @@ src/paimon/common/utils/arrow/arrow_input_stream_adapter.cpp
   "humans": {
     "h_c2741d62aa4e6d": {
       "author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "h_f0a0fbe8c9b934": {
+      "author": "子懿 <ziyi.jxf@antgroup.com>"
     }
   },
   "sessions": {
@@ -74,6 +89,14 @@ src/paimon/common/utils/arrow/arrow_input_stream_adapter.cpp
       "agent_id": {
         "tool": "codex",
         "id": "01a22be1-603b-7ad0-a072-f278803ed2ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    },
+    "s_6bc5a60d3e0094": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22c68-053e-7ca1-9225-9882388007cb",
         "model": "gpt-6.2-sol"
       },
       "human_author": null
