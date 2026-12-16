@@ -5,6 +5,7 @@ docs/source/user_guide/read.rst
   s_e68c263f809f07::t_95098185a2bcd4 69
   h_c2741d62aa4e6d 44-66,75-98
   s_c4d0e4d944c461::t_7756f5d664c4f1 44-66,75-98
+  s_c4d0e4d944c461::t_8db2b4f672932f 44-66,75-98
 benchmark/parquet_format_benchmark.cpp
   s_e68c263f809f07::t_a4b71772300964 53,1318-1323,1328,1330,1332-1333,1336-1337,1342-1345,1348-1350,1356,1360,1363-1364,1638-1649
   s_e68c263f809f07::t_7905d8050a9612 1338-1340,1346-1347,1357,1359,1361-1362
@@ -23,6 +24,7 @@ include/paimon/write_context.h
   s_e68c263f809f07::t_9d322ed92eba08 305
   s_e68c263f809f07::t_566ed8468456bb 306-307
   h_c2741d62aa4e6d 305
+  s_3a8090884c1244::t_408313b0cfcf15 305
 docs/source/examples/benchmark.rst
   s_e68c263f809f07::t_29c0e4aec47191 111-112,160-161,163-164,215-243
   s_e68c263f809f07::t_95098185a2bcd4 165-167
@@ -53,6 +55,14 @@ src/paimon/format/parquet/parquet_format_defs.h
     }
   },
   "sessions": {
+    "s_3a8090884c1244": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27a22-f106-7180-8bd7-d61a0b96fd40",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "子懿 <ziyi.jxf@antgroup.com>"
+    },
     "s_c4d0e4d944c461": {
       "agent_id": {
         "tool": "codex",
