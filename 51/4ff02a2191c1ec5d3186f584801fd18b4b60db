@@ -1,0 +1,128 @@
+docs/source/api/global_index.rst
+  h_c2741d62aa4e6d 67-86
+docs/source/user_guide/global_index.rst
+  h_c2741d62aa4e6d 443-445,460,547-685
+include/paimon/catalog/table.h
+  h_c2741d62aa4e6d 39-40,104-108
+include/paimon/defs.h
+  h_c2741d62aa4e6d 681-685,687-694,696-701,708
+include/paimon/global_index/global_index_reader.h
+  h_c2741d62aa4e6d 48-57
+include/paimon/global_index/global_indexer.h
+  h_c2741d62aa4e6d 93-99
+include/paimon/global_index/hybrid_search_ranker.h
+  h_c2741d62aa4e6d 1-57
+include/paimon/table/source/hybrid_search_builder.h
+  h_c2741d62aa4e6d 1-89
+include/paimon/table/source/vector_read.h
+  h_c2741d62aa4e6d 1-39
+include/paimon/table/source/vector_scan.h
+  h_c2741d62aa4e6d 1-44
+include/paimon/table/source/vector_search_builder.h
+  h_c2741d62aa4e6d 1-83
+src/paimon/CMakeLists.txt
+  h_c2741d62aa4e6d 90,528-530,718,1114
+src/paimon/common/defs.cpp
+  h_c2741d62aa4e6d 180,182-183
+src/paimon/common/global_index/global_index_utils.h
+  h_c2741d62aa4e6d 39-52,130-143
+src/paimon/common/global_index/global_index_utils_test.cpp
+  h_c2741d62aa4e6d 26-27,33,181-189,191-240
+src/paimon/common/global_index/hybrid_search_ranker.cpp
+  h_c2741d62aa4e6d 1-148
+src/paimon/common/global_index/hybrid_search_ranker_test.cpp
+  h_c2741d62aa4e6d 1-153
+src/paimon/common/global_index/offset_global_index_reader.h
+  h_c2741d62aa4e6d 65-68
+src/paimon/common/global_index/offset_global_index_reader_test.cpp
+  h_c2741d62aa4e6d 273-279,288-293
+src/paimon/common/global_index/scored_global_index_result_utils.cpp
+  h_c2741d62aa4e6d 31-33,58-71
+src/paimon/common/global_index/scored_global_index_result_utils.h
+  h_c2741d62aa4e6d 22,25,38-52
+src/paimon/common/global_index/union_global_index_reader.cpp
+  h_c2741d62aa4e6d 154-157
+src/paimon/common/global_index/union_global_index_reader.h
+  h_c2741d62aa4e6d 73-74
+src/paimon/common/global_index/union_global_index_reader_test.cpp
+  h_c2741d62aa4e6d 813-828
+src/paimon/core/core_options.cpp
+  h_c2741d62aa4e6d 198-206,482,985,987,989-992,2077-2080
+src/paimon/core/core_options.h
+  h_c2741d62aa4e6d 331
+src/paimon/core/core_options_test.cpp
+  h_c2741d62aa4e6d 1300-1301,1325-1345
+src/paimon/core/global_index/global_index_evaluator_impl.cpp
+  h_c2741d62aa4e6d 26,79-100,116-122,128,211-213,219-228,266-278,286-287,291-292,302,314-320,325,335-338,340,349-351,365-367
+src/paimon/core/global_index/global_index_evaluator_impl.h
+  h_c2741d62aa4e6d 34-35,56-61,76-81,94-95,98-99
+src/paimon/core/global_index/global_index_evaluator_impl_test.cpp
+  h_c2741d62aa4e6d 240-241,249,296,310-311,313-348
+src/paimon/core/global_index/global_index_scan_impl.cpp
+  h_c2741d62aa4e6d 223-322,326-327,333-334,341-344,355-366,369-421,432,435,438,446-450,453-459,477-479,486-487,489-494,496-497,500-526,530,534-538,561,567-626,629-634,636,639-641,643-644,656
+src/paimon/core/global_index/global_index_scan_impl.h
+  h_c2741d62aa4e6d 46-47,80-98,103-104,108-110,124-126,168-177,180
+src/paimon/core/global_index/live_row_global_index_reader.h
+  h_c2741d62aa4e6d 105-108
+src/paimon/core/global_index/live_row_global_index_reader_test.cpp
+  h_c2741d62aa4e6d 446-453,466
+src/paimon/core/table/file_store_table.h
+  h_c2741d62aa4e6d 96-98,111
+src/paimon/core/table/format/format_table_test.cpp
+  h_c2741d62aa4e6d 67,71,657-664
+src/paimon/core/table/source/data_evolution_full_text_read.cpp
+  h_c2741d62aa4e6d 110-111,192-198,216-217,260,265-267,277-278,295-312,321,323-325,338-345,347-349,353-361,364,378-382,388-393,470-475,550-552,573-574,576,581-582,589,591,635
+src/paimon/core/table/source/data_evolution_full_text_read.h
+  h_c2741d62aa4e6d 35,73-74,78-80,86-88,114-115,119,124-125
+src/paimon/core/table/source/data_evolution_full_text_read_test.cpp
+  h_c2741d62aa4e6d 785-788
+src/paimon/core/table/source/data_evolution_full_text_scan.cpp
+  h_c2741d62aa4e6d 309
+src/paimon/core/table/source/filtered_row_id_reader.cpp
+  h_c2741d62aa4e6d 32,45,47,50,78-91,139-147,155-156,158-159,162-190,205-206
+src/paimon/core/table/source/filtered_row_id_reader.h
+  h_c2741d62aa4e6d 25,33,62-76,78-83,89,92-94,121
+src/paimon/core/table/source/filtered_row_id_reader_test.cpp
+  h_c2741d62aa4e6d 33,37,39,57-62,77-82,93-94,97,102-129
+src/paimon/core/table/source/full_text_search_builder.cpp
+  h_c2741d62aa4e6d 40,227-230
+src/paimon/core/table/source/hybrid_search_builder.cpp
+  h_c2741d62aa4e6d 1-224
+src/paimon/core/table/source/hybrid_search_builder_test.cpp
+  h_c2741d62aa4e6d 1-2157
+src/paimon/core/table/source/raw_full_text_read_impl.cpp
+  h_c2741d62aa4e6d 203-204,216-218
+src/paimon/core/table/source/raw_full_text_read_impl.h
+  h_c2741d62aa4e6d 24,32,76-78
+src/paimon/core/table/source/table_search_context.cpp
+  h_c2741d62aa4e6d 1-501
+src/paimon/core/table/source/table_search_context.h
+  h_c2741d62aa4e6d 1-138
+src/paimon/core/table/source/vector_search_builder.cpp
+  h_c2741d62aa4e6d 1-618
+src/paimon/core/table/table.cpp
+  h_c2741d62aa4e6d 21-23,33-40
+src/paimon/indexer/lumina/lumina_global_index.cpp
+  h_c2741d62aa4e6d 287-290
+src/paimon/indexer/lumina/lumina_global_index.h
+  h_c2741d62aa4e6d 74-77,144-145
+src/paimon/indexer/lumina/lumina_global_index_test.cpp
+  h_c2741d62aa4e6d 344-385
+src/paimon/indexer/lumina/lumina_index_searcher.cpp
+  h_c2741d62aa4e6d 40-49
+src/paimon/indexer/lumina/lumina_index_searcher.h
+  h_c2741d62aa4e6d 55-56
+test/inte/global_index_test.cpp
+  h_c2741d62aa4e6d 76-77,2500,2510-2513,2533-2572,4572-4674,4731,4755-4760,4820-4838,4841,4858,4862-4863,4867-4873,4881-4884,4887-4892,4901-4902,4914-4922
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "514ff02a2191c1ec5d3186f584801fd18b4b60db",
+  "prompts": {},
+  "humans": {
+    "h_c2741d62aa4e6d": {
+      "author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    }
+  }
+}
