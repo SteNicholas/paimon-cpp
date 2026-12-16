@@ -1,0 +1,35 @@
+src/paimon/core/global_index/global_index_scan_impl.cpp
+  h_f0a0fbe8c9b934 236-237
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9d3e6c6f661d9b65f1a3cd7f6842f90eb2dc7f2d",
+  "prompts": {},
+  "humans": {
+    "h_c2741d62aa4e6d": {
+      "author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "h_f0a0fbe8c9b934": {
+      "author": "子懿 <ziyi.jxf@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_a01e5681fac2d8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24fcd-1804-7050-82ac-4fcb33e89c16",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "s_c4d0e4d944c461": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26025-6f4a-7983-8d09-207eb162dd4d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    }
+  }
+}
