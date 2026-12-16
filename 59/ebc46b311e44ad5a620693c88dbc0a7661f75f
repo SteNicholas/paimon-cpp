@@ -16,12 +16,14 @@ docs/source/building.rst
   h_c2741d62aa4e6d 35
   s_c4d0e4d944c461::t_16883fc8cd1048 35
   s_c4d0e4d944c461::t_55a321df963f51 35
+  s_c4d0e4d944c461::t_8625e29f9d197d 35
 cmake_modules/ThirdpartyToolchain.cmake
   s_a5edfbaad73715::t_d456af25deb29e 2078,2087
   s_a5edfbaad73715::t_1c66a391416730 2077,2115
   h_c2741d62aa4e6d 2077-2078,2087,2115
   s_c4d0e4d944c461::t_fc8da2777ebea1 2077-2078,2087,2115
   s_c4d0e4d944c461::t_6864e139e21454 2077-2078,2087,2115
+  s_c4d0e4d944c461::t_2b09c6af010879 2077-2078,2087,2115
 src/paimon/format/parquet/page_filtered_row_group_reader_test.cpp
   s_a5edfbaad73715::t_4542325a4e254d 83-86,89
   s_a5edfbaad73715::t_4e0a567acb1e10 126
@@ -137,6 +139,7 @@ third_party/versions.txt
   h_c2741d62aa4e6d 67-68
   s_c4d0e4d944c461::t_4ac4a5ac77ca9c 67-68
   s_c4d0e4d944c461::t_26d8726dc2523d 67-68
+  s_c4d0e4d944c461::t_31c03c92d8259f 67-68
 src/paimon/testing/utils/testharness.h
   s_a5edfbaad73715::t_4542325a4e254d 56
   h_c2741d62aa4e6d 56
