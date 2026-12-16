@@ -24,6 +24,7 @@ src/paimon/core/table/file_store.h
   s_a01e5681fac2d8::t_bfd4394ed2075a 47,71-73,71,72,73
   h_c2741d62aa4e6d 47,71,73
   s_3a8090884c1244::t_f96a220ebea6ac 47,71,73
+  s_3a8090884c1244::t_f5ccd8fe11a816 47,71,73
 src/paimon/rest/rest_catalog.h
   s_a01e5681fac2d8::t_84a69a2c567eaf 84-91,119-125,119,125,162,165-168
   h_c2741d62aa4e6d 84-91,125,162,165-166
@@ -41,6 +42,7 @@ src/paimon/core/table/table_factory.cpp
 src/paimon/core/table/file_store.cpp
   h_c2741d62aa4e6d 77,79
   s_3a8090884c1244::t_02b5ff217a8010 77,79
+  s_3a8090884c1244::t_c49377a3ced9d7 77,79
 src/paimon/testing/mock/mock_catalog.h
   h_c2741d62aa4e6d 78-83,338
   s_3a8090884c1244::t_78d4b2a0fe8e3c 78-83,338
