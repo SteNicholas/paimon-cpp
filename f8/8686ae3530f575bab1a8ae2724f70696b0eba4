@@ -49,7 +49,7 @@ src/paimon/format/parquet/file_reader_wrapper.cpp
   s_087f52f8d44481::t_142484e779b3b5 148-150,240-243,486
   s_6bc5a60d3e0094::t_9b3de4b2eb8b07 181,253,255,285,417,463,470-472,475,480-482,514,542,546,552-553,580
   s_6bc5a60d3e0094::t_979509e620d2fe 205
-  s_6bc5a60d3e0094::t_c39e6056a6c70a 551
+  s_6bc5a60d3e0094::t_c39e6056a6c70a 108,214,424,437,524,536,551
   s_c65d6b05e52543::t_dc0073b1844b1f 203,511,544,570,582,584-586
   s_a73bfccd99e87d::t_a0f4a5d54d37ee 220,239,300,302-303,513,519,521,531,533
   s_087f52f8d44481::t_bdd1d7182748cc 76,95,108-117,122-123,165,179-180,182,194,199,210-211,213-214,222-232,234-238,248,262-263,265,273,277,293,295,298,301
@@ -70,6 +70,14 @@ src/paimon/format/parquet/file_reader_wrapper.cpp
   s_087f52f8d44481::t_d80a6023c16798 484-486
   s_c4f6820bd68b9c::t_ad7fdd35bb73c8 530
   s_c4f6820bd68b9c::t_b7b39e0819863d 535-536
+  s_6bc5a60d3e0094::t_498c5f4a9818db 109-111
+  s_6bc5a60d3e0094::t_39615c2430fcbb 211,213
+  s_6bc5a60d3e0094::t_74c5c696d52200 425
+  s_6bc5a60d3e0094::t_5d278f32b104aa 434-436
+  s_087f52f8d44481::t_584f540b0abb23 478-479
+  s_087f52f8d44481::t_1e493a532b346d 484-486
+  s_c4f6820bd68b9c::t_74303ee42aab4b 530
+  s_6bc5a60d3e0094::t_edf4562e4f0270 537
 src/paimon/format/parquet/parquet_file_batch_reader.cpp
   s_087f52f8d44481::t_c9f83e85532189 51
   s_6bc5a60d3e0094::t_979509e620d2fe 309
@@ -108,6 +116,7 @@ docs/source/user_guide/prefetch.rst
   s_087f52f8d44481::t_d71d36528fc92f 54,67-68,76
   s_7558acb5a01666::t_bcfc611a9f137b 63-66,69-75
   s_c4d0e4d944c461::t_c525768c6e9a31 54,67-68,76
+  s_c4d0e4d944c461::t_54faded038949f 54,67-68,76
 src/paimon/format/parquet/page_filtered_row_group_reader.cpp
   s_087f52f8d44481::t_b629603fdc5498 531
 ---
@@ -119,6 +128,9 @@ src/paimon/format/parquet/page_filtered_row_group_reader.cpp
   "humans": {
     "h_c2741d62aa4e6d": {
       "author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "h_f0a0fbe8c9b934": {
+      "author": "子懿 <ziyi.jxf@antgroup.com>"
     }
   },
   "sessions": {
