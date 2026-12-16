@@ -19,6 +19,7 @@ src/paimon/format/parquet/file_reader_wrapper_test.cpp
   s_c86f89b4852b54::t_dab24acba3270b 476-477
   s_c86f89b4852b54::t_96754e684fd77d 476-477
   s_c86f89b4852b54::t_675768606824d4 476-477
+  s_c86f89b4852b54::t_09f4d0dedefba7 476-477
 third_party/versions.txt
   s_42264307b7cbdd::t_49f2322fe81757 67-68
 src/paimon/common/utils/string_utils_test.cpp
@@ -71,6 +72,7 @@ src/paimon/format/orc/orc_file_batch_reader_test.cpp
   s_42264307b7cbdd::t_934904252005a4 1424-1425
   s_42264307b7cbdd::t_5b6709ca3167ed 1424-1425
   s_42264307b7cbdd::t_7c8441f60e64cd 1424-1425
+  s_42264307b7cbdd::t_bdc7f48b85d61b 1424-1425
 include/paimon/read_context.h
   s_c4f6820bd68b9c::t_c951c2e345fc06 36-37,196
 src/paimon/format/parquet/parquet_format_writer_test.cpp
