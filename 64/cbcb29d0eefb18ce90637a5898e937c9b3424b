@@ -35,6 +35,7 @@ docs/source/building.rst
   s_089ffe28a67219::t_35a58919369595 326-327
   h_c2741d62aa4e6d 35
   s_c4d0e4d944c461::t_16883fc8cd1048 35
+  s_c4d0e4d944c461::t_55a321df963f51 35
 src/paimon/format/parquet/parquet_writer_builder.cpp
   s_a5edfbaad73715::t_d4b45b446fd5c8 21,98
   s_a5edfbaad73715::t_ecfd49a691f263 97
@@ -47,6 +48,7 @@ third_party/versions.txt
   s_a5edfbaad73715::t_e3720c256c6835 67-68
   h_c2741d62aa4e6d 67-68
   s_c4d0e4d944c461::t_4ac4a5ac77ca9c 67-68
+  s_c4d0e4d944c461::t_26d8726dc2523d 67-68
 ci/scripts/build_paimon.sh
   s_a5edfbaad73715::t_e3720c256c6835 216
   h_c2741d62aa4e6d 216
@@ -143,6 +145,7 @@ cmake_modules/ThirdpartyToolchain.cmake
   s_a5edfbaad73715::t_d456af25deb29e 2078,2087
   h_c2741d62aa4e6d 2077-2078,2087,2115
   s_c4d0e4d944c461::t_fc8da2777ebea1 2077-2078,2087,2115
+  s_c4d0e4d944c461::t_6864e139e21454 2077-2078,2087,2115
 src/paimon/common/utils/binary_row_partition_computer_test.cpp
   s_a5edfbaad73715::t_89fc78f47a40a3 269
   h_c2741d62aa4e6d 269
