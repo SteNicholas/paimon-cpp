@@ -487,6 +487,14 @@ src/paimon/common/utils/arrow/arrow_stream_adapter_test.cpp
       },
       "human_author": null
     },
+    "s_3a8090884c1244": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27a22-f106-7180-8bd7-d61a0b96fd40",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "子懿 <ziyi.jxf@antgroup.com>"
+    },
     "s_42264307b7cbdd": {
       "agent_id": {
         "tool": "codex",
