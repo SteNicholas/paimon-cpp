@@ -1,0 +1,138 @@
+src/paimon/core/global_index/global_index_scan_impl.cpp
+  h_f0a0fbe8c9b934 262
+  s_c4d0e4d944c461::t_167a6663f1bc75 35,46-50,57,135,140-156,171-186,198-199,208,255-261
+docs/source/user_guide/global_index.rst
+  s_c4d0e4d944c461::t_9ed765af56ed98 199-204,206,355-357
+include/paimon/commit_message.h
+  s_c4d0e4d944c461::t_afb4d26a5c56df 55-58
+include/paimon/defs.h
+  s_c4d0e4d944c461::t_5f2346b62cfa45 558-563
+include/paimon/global_index/global_index_scan.h
+  s_c4d0e4d944c461::t_1396e6352620e9 39-47,147-166
+include/paimon/global_index/global_index_write_task.h
+  s_c4d0e4d944c461::t_7b41f38b56be13 22,27,29,37-39,46-96,115-116,132-133
+src/paimon/CMakeLists.txt
+  s_c4d0e4d944c461::t_7f6c3f7257d332 296-297,301,948
+src/paimon/common/defs.cpp
+  s_c4d0e4d944c461::t_ea555f1ce3a100 142-144
+src/paimon/core/core_options.cpp
+  s_c4d0e4d944c461::t_a2c41dec563b04 507-508,627-631,2009-2016
+src/paimon/core/core_options.h
+  s_c4d0e4d944c461::t_a40b4de5708a58 276-277
+src/paimon/core/core_options_test.cpp
+  s_c4d0e4d944c461::t_ae250b486ac2a9 200-201,339-340,523-524
+src/paimon/core/global_index/centroid_index_meta.h
+  s_c4d0e4d944c461::t_f4681dee2c4b0b 1-141
+src/paimon/core/global_index/centroid_index_scan.cpp
+  s_c4d0e4d944c461::t_042736459939cb 1-205
+src/paimon/core/global_index/centroid_router.cpp
+  s_c4d0e4d944c461::t_350d30b5ab539a 1-175
+src/paimon/core/global_index/centroid_router.h
+  s_c4d0e4d944c461::t_ab36c9a9d5dcda 1-63
+src/paimon/core/global_index/centroid_router_test.cpp
+  s_c4d0e4d944c461::t_552a404a5501ef 1-78
+src/paimon/core/global_index/global_index_scan_impl.h
+  s_c4d0e4d944c461::t_77bc8f64ed1a6c 25,28,33,68-75,98,102-122,131-132,153
+src/paimon/core/global_index/global_index_write_task.cpp
+  s_c4d0e4d944c461::t_56bc2cf67dcd8a 22,39,41,46,58-59,64-73,280-324,338,347-348,361-362,367,369-438,440-523,543-545,598,606-608
+src/paimon/core/index/data_evolution_index_source_meta.cpp
+  s_c4d0e4d944c461::t_00ce3c03943164 1-113
+src/paimon/core/index/data_evolution_index_source_meta.h
+  s_c4d0e4d944c461::t_059269aeb9bcd7 1-63
+src/paimon/core/index/global_index_meta.h
+  s_c4d0e4d944c461::t_5bf86fb68f87df 47-54
+src/paimon/core/index/index_file_handler.cpp
+  s_c4d0e4d944c461::t_2c2f6f68eb77ef 25,37-38
+src/paimon/core/manifest/index_manifest_file_handler.cpp
+  s_c4d0e4d944c461::t_67394633de72ab 30-31,33-34,79-143,166,168-195,197-198
+src/paimon/core/manifest/index_manifest_file_handler_test.cpp
+  s_c4d0e4d944c461::t_3822037159807c 21,35,169-175,177,194-250
+src/paimon/core/operation/commit/commit_scanner.cpp
+  s_c4d0e4d944c461::t_54037da3e69299 32,41-42,110-119
+src/paimon/core/operation/commit/commit_scanner.h
+  s_c4d0e4d944c461::t_cda1d4f0b5ce16 76-77
+src/paimon/core/operation/commit/conflict_detection.cpp
+  s_c4d0e4d944c461::t_1b35623b12bab2 40-41,68,104-106,154,204,397,649-651,681,705-891,911,925
+src/paimon/core/operation/commit/conflict_detection.h
+  s_c4d0e4d944c461::t_fecc9f7930acc5 33,69-70,150-152,170
+src/paimon/core/operation/commit/manifest_entry_changes.h
+  s_c4d0e4d944c461::t_01759726d9da6e 63
+src/paimon/core/schema/schema_validation.cpp
+  s_c4d0e4d944c461::t_15bb921aeac17b 410-422,427
+src/paimon/core/schema/schema_validation.h
+  s_c4d0e4d944c461::t_35d5fc260f8e5e 132
+src/paimon/core/schema/schema_validation_test.cpp
+  s_c4d0e4d944c461::t_8b2c8681148b12 829-830,835-845
+src/paimon/core/table/format/format_table_file_store_commit.h
+  s_c4d0e4d944c461::t_3be9d1aceeedaa 44
+src/paimon/core/table/sink/commit_message.cpp
+  s_c4d0e4d944c461::t_b43488916b8343 65-75
+src/paimon/core/table/sink/commit_message_impl.cpp
+  s_c4d0e4d944c461::t_6fea154483aaaf 30-37,42-43,61-62,72-73
+src/paimon/core/table/sink/commit_message_impl.h
+  s_c4d0e4d944c461::t_0dbdd6b0723d36 39-48,89
+src/paimon/core/table/sink/commit_message_serializer.cpp
+  s_c4d0e4d944c461::t_4a8c47f8d24899 51,104-108,174-180,187-188,227
+src/paimon/core/table/sink/commit_message_test.cpp
+  s_c4d0e4d944c461::t_f2e4421b19ab63 24,41-42,107-213,216-217,228-230,233,264-265
+src/paimon/core/utils/file_store_path_factory.cpp
+  s_c4d0e4d944c461::t_4699c3a12a3f8c 237-246,283-285
+src/paimon/core/utils/file_store_path_factory.h
+  s_c4d0e4d944c461::t_6734c30da46e9d 25,85-87
+src/paimon/indexer/lumina/lumina_dataset.cpp
+  s_c4d0e4d944c461::t_37a2352843a569 28,32,54-55,66,71,94-95
+src/paimon/indexer/lumina/lumina_dataset.h
+  s_c4d0e4d944c461::t_77e057dbd71173 36,50,60,75
+src/paimon/indexer/lumina/lumina_file_index.cpp
+  s_c4d0e4d944c461::t_6b0d87c01967a4 23,106-107,109
+src/paimon/indexer/lumina/lumina_global_index.cpp
+  s_c4d0e4d944c461::t_e74239e16585c1 49-64,86,137-138,179,182-186,197-198
+src/paimon/indexer/lumina/lumina_global_index_test.cpp
+  s_c4d0e4d944c461::t_d56c4690312f6c 1529-1586
+src/paimon/indexer/lumina/lumina_index_accumulator.cpp
+  s_c4d0e4d944c461::t_5831d74d85ff1f 31,34-50,53-55,62-63,66,76,92-93,134,139,145
+src/paimon/indexer/lumina/lumina_index_accumulator.h
+  s_c4d0e4d944c461::t_96266546de0e64 56-58,70-75,78
+test/inte/data_evolution_table_test.cpp
+  s_c4d0e4d944c461::t_1289a5e462cc2c 793-795,797
+test/inte/global_index_test.cpp
+  s_c4d0e4d944c461::t_e1ca4576c6e510 47,1906-1942,1958-2297,2356-2415
+test/test_data/parquet/centroid_vector.db/centroid_vector/README
+  s_c4d0e4d944c461::t_eb8682e148b3c7 1-33
+test/test_data/parquet/centroid_vector.db/centroid_vector/schema/schema-0
+  s_c4d0e4d944c461::t_7fbb083450be9a 1-31
+test/test_data/parquet/centroid_vector.db/centroid_vector/snapshot/EARLIEST
+  s_c4d0e4d944c461::t_f28a616ec59ae3 1
+test/test_data/parquet/centroid_vector.db/centroid_vector/snapshot/LATEST
+  s_c4d0e4d944c461::t_24b972ab33a5b8 1
+test/test_data/parquet/centroid_vector.db/centroid_vector/snapshot/snapshot-1
+  s_c4d0e4d944c461::t_231012761d138e 1-18
+src/paimon/core/operation/file_store_commit_impl.cpp
+  h_f0a0fbe8c9b934 703,913,1066,1745,1748-1773
+src/paimon/core/operation/file_store_commit_impl_test.cpp
+  h_f0a0fbe8c9b934 52,336-350,1873-1889,1891-1933,1953-1955,1962-1964,2006,2008,2016-2018,2021,2023-2024,2030-2031,2034-2039,2045-2116,5235-5240
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "3c7cfaecc368963fef65e506ca93e5ec16a32663",
+  "prompts": {},
+  "humans": {
+    "h_c2741d62aa4e6d": {
+      "author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "h_f0a0fbe8c9b934": {
+      "author": "子懿 <ziyi.jxf@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_c4d0e4d944c461": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26025-6f4a-7983-8d09-207eb162dd4d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "子懿 <ziyi.jxf@antgroup.com>"
+    }
+  }
+}
