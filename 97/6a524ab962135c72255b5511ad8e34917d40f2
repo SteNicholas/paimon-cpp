@@ -60,6 +60,8 @@ src/paimon/core/global_index/global_index_evaluator_impl_test.cpp
   h_c2741d62aa4e6d 240-241,249,296,310-311,313-348
 src/paimon/core/global_index/global_index_scan_impl.cpp
   h_c2741d62aa4e6d 190-289,293-294,300-301,308-311,322-333,336-389,392,395,403-407,410-416,434-436,443-444,446-451,453-454,457-483,487,491-497,511,517-576,579-584,586,589-591,593-594,606
+  s_c4d0e4d944c461::t_d27e3249dc5043 381
+  s_c4d0e4d944c461::t_8f4b41b4c4f3ee 380
 src/paimon/core/global_index/global_index_scan_impl.h
   h_c2741d62aa4e6d 43-44,69-87,92-93,97-99,113-115,136-145,148
 src/paimon/core/global_index/live_row_global_index_reader.h
@@ -123,6 +125,27 @@ test/inte/global_index_test.cpp
   "humans": {
     "h_c2741d62aa4e6d": {
       "author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "h_f0a0fbe8c9b934": {
+      "author": "子懿 <ziyi.jxf@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_b8d6409b94dfb1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27fcd-3286-7510-a779-779b0f03edd2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "子懿 <ziyi.jxf@antgroup.com>"
+    },
+    "s_c4d0e4d944c461": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26025-6f4a-7983-8d09-207eb162dd4d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
     }
   }
 }
