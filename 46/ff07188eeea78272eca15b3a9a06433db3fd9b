@@ -8,6 +8,7 @@ src/paimon/core/global_index/global_index_live_row_filter.h
   s_f5df1fcd28a361::t_9b1694c6ac80c7 25,34,67-75
 cmake_modules/lucene.diff
   s_099ecb25292129::t_1879c40cbf4fef 1-45
+  s_0f4fda9e3323dc::t_8424f5696dbd82 1-18,21-45
 src/paimon/core/table/source/full_text_search_split_test.cpp
   s_f5df1fcd28a361::t_c3a7692f14f2e5 41,277,469,498-500,507,509-520,522,524-525,527-530,534-548,550,552-554,556-580,582-588
   s_7e431df3e06565::t_336f4cc3186934 182-183,472-476
@@ -74,6 +75,7 @@ cmake_modules/ThirdpartyToolchain.cmake
   s_0f4fda9e3323dc::t_95533d5fc0d681 1129
   s_7e431df3e06565::t_e785c6e41e17b9 1508
   s_0f4fda9e3323dc::t_4609b022a1a400 1147-1148
+  s_0f4fda9e3323dc::t_8424f5696dbd82 890
 src/paimon/core/global_index/data_evolution_global_index_coverage.cpp
   s_c9af846603ed62::t_d9041b5ac3dbdf 34,37
   s_c9af846603ed62::t_80f428250741cd 38
@@ -94,7 +96,7 @@ src/paimon/core/table/source/full_text_search_split.cpp
   s_8411e69e750524::t_01b64d8726b014 267-268,343
   s_8411e69e750524::t_75b60c1f7bdbd0 275-276
   s_099ecb25292129::t_be3b795c1d52a6 375-377,379-381,418,426,429,432,473,479,482
-  s_7e431df3e06565::t_47dbb9d424a3f2 347,356,378,404,410,445-447,487,510-512,519
+  s_7e431df3e06565::t_47dbb9d424a3f2 347,356,378,381,404,410,445-447,487,510-512,519
 src/paimon/core/global_index/data_evolution_global_index_coverage_test.cpp
   s_f5df1fcd28a361::t_14f511b3385240 1-24,26-71,75,77,79-80,102-127,132-161
   s_c9af846603ed62::t_056ebf57302d68 72-74
@@ -246,7 +248,7 @@ src/paimon/core/table/source/data_evolution_full_text_read.cpp
   s_782018a0b78c4a::t_5f3855f0a76efd 106,654
 src/paimon/core/table/source/raw_full_text_search_split_impl.h
   s_7e431df3e06565::t_47dbb9d424a3f2 65-67,80-81
-  s_f5df1fcd28a361::t_7fca744c585ed1 1-37,39-41,43-59,61-63,68-74,76-79,82-86,89-91
+  s_f5df1fcd28a361::t_7fca744c585ed1 1-37,1-23,24-37,39-41,43-59,61-63,68-74,76-79,82-86,89-91
   s_099ecb25292129::t_be3b795c1d52a6 38,42,60,64,75,87-88
 include/paimon/table/source/full_text_read.h
   s_24eabbbbccd18c::t_1aa856cfe05a2b 53-54
