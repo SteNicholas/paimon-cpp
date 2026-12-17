@@ -1,19 +1,39 @@
-src/paimon/format/parquet/file_reader_wrapper.cpp
-  s_087f52f8d44481::t_c574401abfe7db 468-472
-  s_c4f6820bd68b9c::t_a151ade2c658ad 260,512,514
-  s_6bc5a60d3e0094::t_c39e6056a6c70a 111,215,414,427,505,517
-  s_6bc5a60d3e0094::t_9a8e61a90f1343 112-114
-  s_6bc5a60d3e0094::t_e1e994d33091f6 212-214
-  s_6bc5a60d3e0094::t_0e2ca5da4a6cf8 216-218
-  s_6bc5a60d3e0094::t_6f2d176300158f 415
-  s_6bc5a60d3e0094::t_c1f990f56ffdfd 424-426
-  s_087f52f8d44481::t_d3079f7bdf7c4d 466-467
-  s_087f52f8d44481::t_73f0afcf0d32b2 473-475
-  s_6bc5a60d3e0094::t_1905f63ad69d13 502-504
-  s_c4f6820bd68b9c::t_2ab6ac28d16a46 509-511
-  s_6bc5a60d3e0094::t_fdb8f6c78ccefa 518
 src/paimon/format/parquet/file_reader_wrapper_test.cpp
   s_087f52f8d44481::t_597ba6ed84428d 39,59
+  h_c2741d62aa4e6d 21,24,75-79,107-113,118-128,163-164,243-246,248-249,257,260,266,329,395-574
+src/paimon/format/parquet/file_reader_wrapper.cpp
+  s_087f52f8d44481::t_c574401abfe7db 471-472
+  s_6bc5a60d3e0094::t_c39e6056a6c70a 111,215,414,427,505,517
+  h_f0a0fbe8c9b934 468
+  s_c4f6820bd68b9c::t_a151ade2c658ad 260,512,514
+  s_6bc5a60d3e0094::t_b88dee72b413b5 112-114
+  s_6bc5a60d3e0094::t_88f4fa9d9dc340 212-214
+  s_6bc5a60d3e0094::t_5d7ffce69016b9 216-218
+  s_6bc5a60d3e0094::t_fc20f9bcb0171d 415
+  s_6bc5a60d3e0094::t_1ed8528a2f121f 424-426
+  s_087f52f8d44481::t_115ec2e7101934 473-475
+  s_6bc5a60d3e0094::t_9dab47966a6c1a 502-504
+  s_c4f6820bd68b9c::t_c8d1d5e390a396 509-511
+  s_6bc5a60d3e0094::t_64ff55819be896 518
+  h_c2741d62aa4e6d 27,76,96,115-120,125-126,131-133,151-153,168,182-185,197,202,205-211,219-231,233-242,246-250,252,257-258,268,271-272,274,282-284,287,289-290,292-295,363-366,374,403,411-412,417-423,429,432-435,438,443-448,454-464,466-467,469-470,476-480,483-486,488-500,507-508,515-516,520-530,532-544,546-552,554-556,567
+cmake_modules/arrow.diff
+  h_c2741d62aa4e6d 63-97,1099,1103-1106,1109-1111,1117,1121,1123-1126,1129-1130,1133,1143,1147-1153
+docs/source/user_guide/prefetch.rst
+  h_c2741d62aa4e6d 65-75
+src/paimon/common/utils/arrow/arrow_input_stream_adapter.cpp
+  h_c2741d62aa4e6d 23,151-161,163-167
+src/paimon/format/parquet/file_reader_wrapper.h
+  h_c2741d62aa4e6d 22,64-65,162,165-182,193,203,215,220-225
+src/paimon/format/parquet/page_filtered_row_group_reader.cpp
+  h_c2741d62aa4e6d 531
+src/paimon/format/parquet/page_filtered_row_group_reader.h
+  h_c2741d62aa4e6d 28,60
+src/paimon/format/parquet/page_filtered_row_group_reader_test.cpp
+  h_c2741d62aa4e6d 1045-1048,1106,1881-1885,2042-2045,2946,2952,3027-3030,3119
+src/paimon/format/parquet/parquet_file_batch_reader.cpp
+  h_c2741d62aa4e6d 51,300-310,337
+src/paimon/format/parquet/parquet_format_defs.h
+  h_c2741d62aa4e6d 75-78
 ---
 {
   "schema_version": "authorship/3.0.0",
