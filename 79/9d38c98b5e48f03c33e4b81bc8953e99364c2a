@@ -33,6 +33,7 @@ cmake_modules/ThirdpartyToolchain.cmake
   s_0f4fda9e3323dc::t_95533d5fc0d681 1129
   s_0f4fda9e3323dc::t_3cad8fcb559b41 934-935,939,1123-1126
   s_8411e69e750524::t_a4a1031ae02e74 924
+  s_0f4fda9e3323dc::t_8424f5696dbd82 890
 include/paimon/table/source/full_text_read.h
   s_f5df1fcd28a361::t_47d5a66f279dfb 43-44,53,60
   s_f5df1fcd28a361::t_75356c73bcecd8 46-47
@@ -93,6 +94,7 @@ src/paimon/core/table/source/index_full_text_search_split_impl.h
   s_0f4fda9e3323dc::t_6a12a6d89795b9 41
 cmake_modules/lucene.diff
   s_099ecb25292129::t_1879c40cbf4fef 1-45
+  s_0f4fda9e3323dc::t_8424f5696dbd82 1-18,21-45
 src/paimon/core/table/source/filtered_row_id_reader.cpp
   s_f5df1fcd28a361::t_cf318c6bfcb1c2 38,40-42,45,72,74-94,96,98-112,114-116,145-150,152-154,165-220,222-226,228-237,240
   s_51cd219b5e5b96::t_017eec7de40195 253,255,257,259-260,262-263,265
@@ -116,7 +118,7 @@ src/paimon/global_index/full_text/full_text_global_index_writer.h
 src/paimon/core/global_index/global_index_live_row_filter.h
   s_f5df1fcd28a361::t_9b1694c6ac80c7 25,34,67-75
 src/paimon/core/table/source/raw_full_text_search_split_impl.h
-  s_f5df1fcd28a361::t_7fca744c585ed1 1-37,39-41,43-59,61-63,68-74,76-79,82-86,89-91
+  s_f5df1fcd28a361::t_7fca744c585ed1 1-37,1-23,24-37,39-41,43-59,61-63,68-74,76-79,82-86,89-91
   s_099ecb25292129::t_be3b795c1d52a6 38,42,60,64,75,87-88
   s_7e431df3e06565::t_47dbb9d424a3f2 65-67,80-81
 src/paimon/core/core_options_test.cpp
@@ -164,7 +166,7 @@ src/paimon/core/table/source/full_text_search_split.cpp
   s_f5df1fcd28a361::t_f574af459cba0c 42,79-128,287,371,373-374,382-403,405-409,411-414,424-425,427-428,430-431,433-434,437-444,448-450,471-472,474-478,480-481,483-486,488-489,502-503,514
   s_8411e69e750524::t_75b60c1f7bdbd0 275-276
   s_7e431df3e06565::t_f02e596c803239 288-289
-  s_7e431df3e06565::t_47dbb9d424a3f2 347,356,378,404,410,445-447,487,510-512,519
+  s_7e431df3e06565::t_47dbb9d424a3f2 347,356,378,381,404,410,445-447,487,510-512,519
   s_782018a0b78c4a::t_5f3855f0a76efd 364-365,369-370,415-417
   s_7e431df3e06565::t_6435ed6f7239b8 285-286,435-436
   s_f5df1fcd28a361::t_85524bac2ed775 372
