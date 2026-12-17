@@ -1,9 +1,9 @@
 src/paimon/format/orc/orc_adapter.cpp
-  h_f0a0fbe8c9b934 781,784-785
+  h_c2741d62aa4e6d 781,784-785
 src/paimon/format/orc/orc_adapter_test.cpp
-  h_f0a0fbe8c9b934 498-517
+  h_c2741d62aa4e6d 498-517
 test/inte/write_and_read_inte_test.cpp
-  h_f0a0fbe8c9b934 379-465
+  h_c2741d62aa4e6d 379-465
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -13,9 +13,6 @@ test/inte/write_and_read_inte_test.cpp
   "humans": {
     "h_c2741d62aa4e6d": {
       "author": "Nicholas Jiang <nicholasjiang@apache.org>"
-    },
-    "h_f0a0fbe8c9b934": {
-      "author": "子懿 <ziyi.jxf@antgroup.com>"
     }
   }
 }
