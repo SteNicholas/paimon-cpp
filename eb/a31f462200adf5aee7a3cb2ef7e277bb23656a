@@ -1,32 +1,32 @@
 src/paimon/core/table/file_store_table.h
   h_c2741d62aa4e6d 106
-  s_b8d6409b94dfb1::t_e9f8042b18b3b9 47,107-118,149-150
+  s_b8d6409b94dfb1::t_dc8a5a2c019fe5 47,107-118,149-150
 docs/source/user_guide/catalog.rst
-  h_f0a0fbe8c9b934 126-130,141,152-155,159,206-220,244-247,265
+  h_c2741d62aa4e6d 126-130,141,152-155,159,206-220,244-247,265
 include/paimon/commit_context.h
-  h_f0a0fbe8c9b934 190-195,214-218
+  h_c2741d62aa4e6d 190-195,214-218
 include/paimon/write_context.h
-  h_f0a0fbe8c9b934 262-266
+  h_c2741d62aa4e6d 262-266
 src/paimon/core/catalog/version_managed_catalog.h
-  h_f0a0fbe8c9b934 26,29-30,34,36,42-93,135-153,164-184
+  h_c2741d62aa4e6d 26,29-30,34,36,42-93,135-153,164-184
 src/paimon/core/operation/file_store_commit_impl_test.cpp
-  h_f0a0fbe8c9b934 4685-4733
+  h_c2741d62aa4e6d 4685-4733
 src/paimon/core/table/file_store.cpp
-  h_f0a0fbe8c9b934 78,82,88-89
+  h_c2741d62aa4e6d 78,82,88-89
 src/paimon/core/table/file_store.h
-  h_f0a0fbe8c9b934 47,72
+  h_c2741d62aa4e6d 47,72
 src/paimon/core/table/file_store_table.cpp
-  h_f0a0fbe8c9b934 160-163,167-170,185-188,396-421,470-475,753-767,769-773,777,779-780,790,803-805,828-830
+  h_c2741d62aa4e6d 160-163,167-170,185-188,396-421,470-475,753-767,769-773,777,779-780,790,803-805,828-830
 src/paimon/core/table/table_factory.cpp
-  h_f0a0fbe8c9b934 91-98,100-104,106-120,126-129,157-167,193-199,201-218,220-221,228-229,255-265
+  h_c2741d62aa4e6d 91-98,100-104,106-120,126-129,157-167,193-199,201-218,220-221,228-229,255-265
 src/paimon/rest/rest_catalog.cpp
-  h_f0a0fbe8c9b934 36,80-91,372,380-382,478,481,487,526-529,536,544-545,547,562-563,581-630,674,685-714,747-781
+  h_c2741d62aa4e6d 36,80-91,372,380-382,478,481,487,526-529,536,544-545,547,562-563,581-630,674,685-714,747-781
 src/paimon/rest/rest_catalog.h
-  h_f0a0fbe8c9b934 84-91,119-125,162,165-175
+  h_c2741d62aa4e6d 84-91,119-125,162,165-175
 src/paimon/rest/rest_catalog_test.cpp
-  h_f0a0fbe8c9b934 115,139,141-142,145,448-452,489,539-547,555,563-570,577,700-780,802,830-831,838-839,858-941,944,968-969,986-987,1010,2094-2975
+  h_c2741d62aa4e6d 115,139,141-142,145,448-452,489,539-547,555,563-570,577,700-780,802,830-831,838-839,858-941,944,968-969,986-987,1010,2094-2975
 src/paimon/testing/mock/mock_catalog.h
-  h_f0a0fbe8c9b934 68-83,338
+  h_c2741d62aa4e6d 68-83,338
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -36,9 +36,6 @@ src/paimon/testing/mock/mock_catalog.h
   "humans": {
     "h_c2741d62aa4e6d": {
       "author": "Nicholas Jiang <nicholasjiang@apache.org>"
-    },
-    "h_f0a0fbe8c9b934": {
-      "author": "子懿 <ziyi.jxf@antgroup.com>"
     }
   },
   "sessions": {
@@ -48,7 +45,7 @@ src/paimon/testing/mock/mock_catalog.h
         "id": "01a27fcd-3286-7510-a779-779b0f03edd2",
         "model": "gpt-6.3-astra"
       },
-      "human_author": "子懿 <ziyi.jxf@antgroup.com>"
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
     }
   }
 }
