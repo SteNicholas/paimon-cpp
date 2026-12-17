@@ -1,5 +1,5 @@
 src/paimon/core/table/format/format_table_test.cpp
-  s_b8d6409b94dfb1::t_8c59bb995bba64 615-617
+  s_b8d6409b94dfb1::t_4b669b3faa866d 615-617
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -21,7 +21,7 @@ src/paimon/core/table/format/format_table_test.cpp
         "id": "01a27fcd-3286-7510-a779-779b0f03edd2",
         "model": "gpt-6.3-astra"
       },
-      "human_author": "子懿 <ziyi.jxf@antgroup.com>"
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
     }
   }
 }
