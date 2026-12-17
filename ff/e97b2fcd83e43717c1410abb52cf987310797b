@@ -30,6 +30,7 @@ src/paimon/format/parquet/parquet_writer_builder.cpp
 docs/source/building.rst
   s_42264307b7cbdd::t_8f70a675181408 35,326-327
   s_a5edfbaad73715::t_ae6c5ecd924222 35
+  s_c4d0e4d944c461::t_8625e29f9d197d 35
 src/paimon/format/parquet/parquet_stats_extractor_test.cpp
   s_42264307b7cbdd::t_d3cdbf6fc7b4fc 147-149,165-167,198-200
 src/paimon/common/utils/string_utils_test.cpp
@@ -56,6 +57,7 @@ cmake_modules/ThirdpartyToolchain.cmake
   s_056067ed067066::t_05c18f971be1ac 1132
   s_a5edfbaad73715::t_1c66a391416730 2077,2115
   s_a5edfbaad73715::t_d456af25deb29e 2078,2087
+  s_c4d0e4d944c461::t_2b09c6af010879 2077-2078,2087,2115
 src/paimon/format/parquet/parquet_format_writer_test.cpp
   s_8e4c685f8ee3af::t_300c91b713220a 602-605,611
   s_42264307b7cbdd::t_c1fefe1aed30ac 61,151-152,276-277,400-402,421-425,427-448,454-459,465-468,547-549,553-559,565-566,572-573,578,581,588-591,594-601,606,608-610,696,769,828,952
@@ -192,6 +194,7 @@ test/inte/pk_compaction_inte_test.cpp
 third_party/versions.txt
   s_42264307b7cbdd::t_49f2322fe81757 67-68
   s_a5edfbaad73715::t_e3720c256c6835 67-68
+  s_c4d0e4d944c461::t_31c03c92d8259f 67-68
 ci/scripts/setup_flatc.sh
   s_42264307b7cbdd::t_8499de68f639d2 39
 docs/source/build_system.rst
@@ -224,6 +227,11 @@ src/paimon/format/parquet/parquet_file_batch_reader_test.cpp
   "git_ai_version": "1.7.7",
   "base_commit_sha": "ffe97b2fcd83e43717c1410abb52cf987310797b",
   "prompts": {},
+  "humans": {
+    "h_c2741d62aa4e6d": {
+      "author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    }
+  },
   "sessions": {
     "s_056067ed067066": {
       "agent_id": {
@@ -280,6 +288,14 @@ src/paimon/format/parquet/parquet_file_batch_reader_test.cpp
         "model": "gpt-6.2-sol"
       },
       "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "s_c4d0e4d944c461": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26025-6f4a-7983-8d09-207eb162dd4d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "子懿 <ziyi.jxf@antgroup.com>"
     },
     "s_c4f6820bd68b9c": {
       "agent_id": {
