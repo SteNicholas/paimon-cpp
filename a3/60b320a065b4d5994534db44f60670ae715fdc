@@ -23,7 +23,7 @@ src/paimon/global_index/full_text/full_text_global_index_writer.cpp
 src/paimon/core/table/source/raw_full_text_search_split_impl.h
   s_7e431df3e06565::t_47dbb9d424a3f2 66-68,81-82
   s_099ecb25292129::t_be3b795c1d52a6 38-39,43,61,65,76,88-89
-  s_f5df1fcd28a361::t_7fca744c585ed1 1-37,40-42,44-60,62-64,69-75,77-80,83-87,90-92
+  s_f5df1fcd28a361::t_7fca744c585ed1 1-37,1-23,24-37,40-42,44-60,62-64,69-75,77-80,83-87,90-92
 include/paimon/table/source/full_text_scan.h
   s_782018a0b78c4a::t_5f3855f0a76efd 72,87-89
   s_c9af846603ed62::t_21d30b2f993a98 84-86
@@ -65,7 +65,7 @@ src/paimon/core/table/source/filtered_row_id_reader.h
   s_f5df1fcd28a361::t_90962e8407a168 23,27,29,33,39,42,50,71-91
   s_f5df1fcd28a361::t_cf318c6bfcb1c2 70
 src/paimon/core/table/source/full_text_search_split.cpp
-  s_7e431df3e06565::t_47dbb9d424a3f2 347,356,378,404,410,445-447,487,510-512,519
+  s_7e431df3e06565::t_47dbb9d424a3f2 347,356,378,381,404,410,445-447,487,510-512,519
   s_7e431df3e06565::t_f02e596c803239 288-289
   s_f5df1fcd28a361::t_85524bac2ed775 372
   s_f5df1fcd28a361::t_f574af459cba0c 42,79-128,287,371,373-374,382-403,405-409,411-414,424-425,427-428,430-431,433-434,437-444,448-450,471-472,474-478,480-481,483-486,488-489,502-503,514
@@ -93,6 +93,7 @@ cmake_modules/ThirdpartyToolchain.cmake
   s_099ecb25292129::t_1879c40cbf4fef 890
   s_8411e69e750524::t_a4a1031ae02e74 924
   s_8411e69e750524::t_d4bec768904092 1537
+  s_0f4fda9e3323dc::t_8424f5696dbd82 890
 include/paimon/table/source/full_text_search_builder.h
   s_7e431df3e06565::t_5f7f68a5e4726e 120
   s_f5df1fcd28a361::t_ecf0c3c8d67c1b 53-54,116-117
@@ -125,6 +126,7 @@ include/paimon/table/source/full_text_read.h
   s_7e431df3e06565::t_a98adbf1667246 58
 src/paimon/global_index/lucene/lucene_api_test.cpp
   s_099ecb25292129::t_1879c40cbf4fef 183-208
+  s_0f4fda9e3323dc::t_ea83fcee1fc53c 183-208
 src/paimon/core/table/source/index_full_text_search_split_impl.h
   s_7e431df3e06565::t_47dbb9d424a3f2 24,42,57,98-101,111-112,119-120,129
   s_0f4fda9e3323dc::t_6a12a6d89795b9 41
@@ -194,6 +196,7 @@ src/paimon/core/table/source/abstract_table_scan.h
   s_f5df1fcd28a361::t_ccf4ed70a096c4 46-54
 cmake_modules/lucene.diff
   s_099ecb25292129::t_1879c40cbf4fef 1-45
+  s_0f4fda9e3323dc::t_8424f5696dbd82 1-18,21-45
 src/paimon/global_index/lucene/CMakeLists.txt
   s_0f4fda9e3323dc::t_198ab03577b029 66
 src/paimon/global_index/lucene/lucene_global_index_writer.cpp
