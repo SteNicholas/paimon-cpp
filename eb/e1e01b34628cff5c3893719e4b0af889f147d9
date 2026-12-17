@@ -215,6 +215,12 @@ src/paimon/core/table/source/full_text_search_builder.cpp
   s_8411e69e750524::t_a2197dd4d20e9a 230
 src/paimon/core/table/source/data_evolution_full_text_read.h
   s_7e431df3e06565::t_87a9905e5835ce 105
+src/paimon/format/parquet/page_filtered_row_group_reader.cpp
+  s_6bf0b646cfee28::t_fac2cc4d274703 541
+src/paimon/format/parquet/page_filtered_row_group_reader_test.cpp
+  s_6bf0b646cfee28::t_5d8a9139d8f0c9 3155
+  s_6bf0b646cfee28::t_2ca0b3a3c8f219 3096,3098,3168,3169-3170
+  s_e27245c431f823::t_e3c40b45b390c0 993
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -227,6 +233,14 @@ src/paimon/core/table/source/data_evolution_full_text_read.h
     }
   },
   "sessions": {
+    "s_044a48f7cbc758": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e9ae-2910-7702-a65d-e1621781ef0f",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
     "s_0557cc0628303d": {
       "agent_id": {
         "tool": "codex",
@@ -267,6 +281,22 @@ src/paimon/core/table/source/data_evolution_full_text_read.h
       },
       "human_author": null
     },
+    "s_175b57aec27acb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1dfe1-851a-7d00-953e-16e25689f22b",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
+    "s_190212ea5c4738": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1dfa1-4e16-78d0-8d6b-9307a6904d3d",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
     "s_1c70f177109547": {
       "agent_id": {
         "tool": "codex",
@@ -291,10 +321,26 @@ src/paimon/core/table/source/data_evolution_full_text_read.h
       },
       "human_author": null
     },
+    "s_26d65d67962c52": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1dfeb-fc9d-7a53-9768-c00eb6d5ac1c",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
     "s_27cc258e664632": {
       "agent_id": {
         "tool": "codex",
         "id": "01a1ea2d-da4a-7461-ac3b-cf2a88278914",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
+    "s_2abf099275bf58": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1dfa9-d9ea-71d3-8cef-4b42d8f9effd",
         "model": "gpt-6-astra"
       },
       "human_author": null
@@ -314,6 +360,14 @@ src/paimon/core/table/source/data_evolution_full_text_read.h
         "model": "gpt-6-astra"
       },
       "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "s_2dfa7fe6b4b5a1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1df83-7030-7392-bf4d-e8ef5e25dd52",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
     },
     "s_350e6129f0b3df": {
       "agent_id": {
@@ -355,6 +409,14 @@ src/paimon/core/table/source/data_evolution_full_text_read.h
       },
       "human_author": null
     },
+    "s_58f2bdb4846980": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1df61-6b0d-7361-9218-7f06945bd659",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
     "s_5ca5c12c87bd98": {
       "agent_id": {
         "tool": "codex",
@@ -368,6 +430,14 @@ src/paimon/core/table/source/data_evolution_full_text_read.h
         "tool": "codex",
         "id": "01a1f1e0-6339-7030-9cb7-1729fb50e844",
         "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
+    "s_6bf0b646cfee28": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1de0f-cbc2-7171-aabe-57a2c82969f5",
+        "model": "gpt-6.1-sol"
       },
       "human_author": null
     },
@@ -424,6 +494,14 @@ src/paimon/core/table/source/data_evolution_full_text_read.h
         "tool": "codex",
         "id": "01a1f713-eaae-7ae2-a197-6320654a231b",
         "model": "gpt-6.2-astra"
+      },
+      "human_author": null
+    },
+    "s_8a5bdeb3a429ef": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1dfd2-ba12-7f50-bbd8-28b181fd3a0d",
+        "model": "gpt-6-astra"
       },
       "human_author": null
     },
@@ -515,6 +593,14 @@ src/paimon/core/table/source/data_evolution_full_text_read.h
       },
       "human_author": null
     },
+    "s_e27245c431f823": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e980-943c-7cc1-b507-b93b1fb2c6f5",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
     "s_e7bf4c6619fd03": {
       "agent_id": {
         "tool": "codex",
@@ -527,6 +613,14 @@ src/paimon/core/table/source/data_evolution_full_text_read.h
       "agent_id": {
         "tool": "codex",
         "id": "01a1d4cc-ffa3-7fb1-8a33-953ff4279779",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    },
+    "s_f7af31fafe2a51": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1df97-ed3c-7981-8781-a1df0a8473c1",
         "model": "gpt-6-astra"
       },
       "human_author": null
