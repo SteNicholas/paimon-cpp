@@ -9,6 +9,7 @@ cmake_modules/ThirdpartyToolchain.cmake
   s_0f4fda9e3323dc::t_95533d5fc0d681 1129
   s_099ecb25292129::t_1879c40cbf4fef 890
   s_0f4fda9e3323dc::t_4816877ab9a6c2 1122,1127-1128,1130-1131
+  s_0f4fda9e3323dc::t_8424f5696dbd82 890
 src/paimon/common/utils/range.cpp
   s_f5df1fcd28a361::t_34e868bfa35558 48,127-128,130,132
 src/paimon/global_index/lucene/lucene_global_index_writer.h
@@ -16,7 +17,7 @@ src/paimon/global_index/lucene/lucene_global_index_writer.h
 src/paimon/core/table/source/raw_full_text_search_split_impl.h
   s_099ecb25292129::t_be3b795c1d52a6 38,42,60,64,75,87-88
   s_7e431df3e06565::t_47dbb9d424a3f2 65-67,80-81
-  s_f5df1fcd28a361::t_7fca744c585ed1 1-37,39-41,43-59,61-63,68-74,76-79,82-86,89-91
+  s_f5df1fcd28a361::t_7fca744c585ed1 1-37,1-23,24-37,39-41,43-59,61-63,68-74,76-79,82-86,89-91
 include/paimon/table/source/full_text_read.h
   s_f5df1fcd28a361::t_75356c73bcecd8 46-47
   s_24eabbbbccd18c::t_1aa856cfe05a2b 53-54
@@ -113,6 +114,7 @@ src/paimon/core/table/source/data_evolution_full_text_scan_test.cpp
   s_8411e69e750524::t_e1da2e4d254fac 78-79,83,90,125-126,136,146-147,154,159,166,220
 cmake_modules/lucene.diff
   s_099ecb25292129::t_1879c40cbf4fef 1-45
+  s_0f4fda9e3323dc::t_8424f5696dbd82 1-18,21-45
 src/paimon/core/global_index/global_index_live_row_filter.h
   s_f5df1fcd28a361::t_9b1694c6ac80c7 25,34,67-75
 src/paimon/core/global_index/data_evolution_global_index_coverage_test.cpp
@@ -232,7 +234,7 @@ src/paimon/core/table/source/full_text_search_split.cpp
   s_8411e69e750524::t_01b64d8726b014 267-268,343
   s_8411e69e750524::t_e868d68fa511cb 274
   s_099ecb25292129::t_be3b795c1d52a6 375-377,379-381,418,426,429,432,473,479,482
-  s_7e431df3e06565::t_47dbb9d424a3f2 347,356,378,404,410,445-447,487,510-512,519
+  s_7e431df3e06565::t_47dbb9d424a3f2 347,356,378,381,404,410,445-447,487,510-512,519
   s_782018a0b78c4a::t_5f3855f0a76efd 364-365,369-370,415-417
   s_f5df1fcd28a361::t_85524bac2ed775 372
   s_7e431df3e06565::t_6435ed6f7239b8 285-286,435-436
