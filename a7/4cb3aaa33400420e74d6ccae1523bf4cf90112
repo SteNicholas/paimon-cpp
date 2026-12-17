@@ -7,12 +7,14 @@ src/paimon/core/table/file_store.h
   s_a01e5681fac2d8::t_bfd4394ed2075a 47
   h_c2741d62aa4e6d 72
   s_3a8090884c1244::t_50ba3cd12edf9a 47,72
+  h_f0a0fbe8c9b934 47,72
 include/paimon/write_context.h
   h_c2741d62aa4e6d 262-264,262-263
   h_f0a0fbe8c9b934 262-263,265-267
 src/paimon/core/table/file_store.cpp
   h_c2741d62aa4e6d 78,82,88-89
   s_3a8090884c1244::t_efc5683442edea 78,82,88-89
+  h_f0a0fbe8c9b934 78,82,88-89
 src/paimon/core/operation/file_store_commit_impl_test.cpp
   h_f0a0fbe8c9b934 4685-4713,4714-4723,4724-4743
   h_c2741d62aa4e6d 4685-4713,4724-4743
@@ -37,6 +39,7 @@ src/paimon/rest/rest_catalog_test.cpp
 src/paimon/core/table/file_store_table.h
   h_c2741d62aa4e6d 47,106-118,106,149-150
   h_f0a0fbe8c9b934 47,107-118,149-150
+  s_b8d6409b94dfb1::t_e9f8042b18b3b9 47,107-118,149-150
 src/paimon/core/table/table_test.cpp
   h_f0a0fbe8c9b934 417-418
 src/paimon/core/catalog/query_auth_catalog.h
@@ -86,6 +89,14 @@ src/paimon/core/operation/file_store_commit_impl.cpp
         "model": "gpt-6.2-sol"
       },
       "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "s_b8d6409b94dfb1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27fcd-3286-7510-a779-779b0f03edd2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "子懿 <ziyi.jxf@antgroup.com>"
     }
   }
 }
