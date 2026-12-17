@@ -1,69 +1,69 @@
 .github/workflows/build_and_test.yaml
-  h_f0a0fbe8c9b934 67
+  h_c2741d62aa4e6d 67
 AGENTS.md
-  h_f0a0fbe8c9b934 63
+  h_c2741d62aa4e6d 63
 CMakeLists.txt
-  h_f0a0fbe8c9b934 20-21,46,393
+  h_c2741d62aa4e6d 20-21,46,393
 CONTRIBUTING.md
-  h_f0a0fbe8c9b934 88-89
+  h_c2741d62aa4e6d 88-89
 README.md
-  h_f0a0fbe8c9b934 49-50
+  h_c2741d62aa4e6d 49-50
 benchmark/benchmark_suite.cpp
-  h_f0a0fbe8c9b934 300-302,401
+  h_c2741d62aa4e6d 300-302,401
 ci/scripts/build_paimon.sh
-  h_f0a0fbe8c9b934 216
+  h_c2741d62aa4e6d 216
 cmake_modules/ThirdpartyToolchain.cmake
-  h_f0a0fbe8c9b934 2077-2078,2087,2115,2432-2434
+  h_c2741d62aa4e6d 2077-2078,2087,2115,2432-2434
 cmake_modules/arrow.diff
-  h_f0a0fbe8c9b934 19,22,25-55,58-74,77-218,220,233,236,248,255-256,293,319,345,388-389,394,401,406,413-414,416-421,425,440,447-449,451,476,504,557,568,580-581,586-588,590,593,603,606,621,637,640,651,654,694,701,710,723-724,732-735,739,750,754,774-776,778-780,789,799,809-810,817-820,826,828,836,839,857-858,880,892,913,916,1031-1032,1034,1046,1073,1097,1100,1119,1122,1130,1136,1138,1144,1146,1160,1164-1169,1175,1177,1185-1186,1190-1194,1196,1202,1204,1210
+  h_c2741d62aa4e6d 19,22,25-55,58-74,77-218,220,233,236,248,255-256,293,319,345,388-389,394,401,406,413-414,416-421,425,440,447-449,451,476,504,557,568,580-581,586-588,590,593,603,606,621,637,640,651,654,694,701,710,723-724,732-735,739,750,754,774-776,778-780,789,799,809-810,817-820,826,828,836,839,857-858,880,892,913,916,1031-1032,1034,1046,1073,1097,1100,1119,1122,1130,1136,1138,1144,1146,1160,1164-1169,1175,1177,1185-1186,1190-1194,1196,1202,1204,1210
 docs/code-style.md
-  h_f0a0fbe8c9b934 28-30
+  h_c2741d62aa4e6d 28-30
 docs/source/build_system.rst
-  h_f0a0fbe8c9b934 27-30,42-44,52
+  h_c2741d62aa4e6d 27-30,42-44,52
 docs/source/building.rst
-  h_f0a0fbe8c9b934 35,326-327
+  h_c2741d62aa4e6d 35,326-327
 examples/CMakeLists.txt
-  h_f0a0fbe8c9b934 21
+  h_c2741d62aa4e6d 21
 include/paimon/read_context.h
-  h_f0a0fbe8c9b934 28
+  h_c2741d62aa4e6d 28
 include/paimon/realtime/realtime_store.h
-  h_f0a0fbe8c9b934 30
+  h_c2741d62aa4e6d 30
 include/paimon/schema/schema.h
-  h_f0a0fbe8c9b934 24,28-29
+  h_c2741d62aa4e6d 24,28-29
 scripts/releasing/install_smoke/CMakeLists.txt
-  h_f0a0fbe8c9b934 22
+  h_c2741d62aa4e6d 22
 scripts/releasing/install_smoke/main.cpp
-  h_f0a0fbe8c9b934 21,23,25-27,31-32,39-55
+  h_c2741d62aa4e6d 21,23,25-27,31-32,39-55
 src/paimon/common/data/binary_string_test.cpp
-  h_f0a0fbe8c9b934 86-90,200-202,236-237
+  h_c2741d62aa4e6d 86-90,200-202,236-237
 src/paimon/common/predicate/literal_converter_test.cpp
-  h_f0a0fbe8c9b934 192-194,196-197
+  h_c2741d62aa4e6d 192-194,196-197
 src/paimon/common/utils/binary_row_partition_computer_test.cpp
-  h_f0a0fbe8c9b934 269
+  h_c2741d62aa4e6d 269
 src/paimon/common/utils/string_utils_test.cpp
-  h_f0a0fbe8c9b934 213,218-219,226,230-233,240
+  h_c2741d62aa4e6d 213,218-219,226,230-233,240
 src/paimon/core/mergetree/compact/aggregate/field_listagg_agg_test.cpp
-  h_f0a0fbe8c9b934 110-112,119,123,161
+  h_c2741d62aa4e6d 110-112,119,123,161
 src/paimon/format/orc/orc_file_batch_reader.cpp
-  h_f0a0fbe8c9b934 152
+  h_c2741d62aa4e6d 152
 src/paimon/format/parquet/column_index_filter_test.cpp
-  h_f0a0fbe8c9b934 355-370,377-379
+  h_c2741d62aa4e6d 355-370,377-379
 src/paimon/format/parquet/file_reader_wrapper.cpp
-  h_f0a0fbe8c9b934 257-259,564-566
+  h_c2741d62aa4e6d 257-259,564-566
 src/paimon/format/parquet/page_filtered_row_group_reader_test.cpp
-  h_f0a0fbe8c9b934 83-86,89,121,123-126,132-141,1021,2009,3033,3107,3125
+  h_c2741d62aa4e6d 83-86,89,121,123-126,132-141,1021,2009,3033,3107,3125
 src/paimon/format/parquet/parquet_file_batch_reader_test.cpp
-  h_f0a0fbe8c9b934 2360-2361,2456-2457
+  h_c2741d62aa4e6d 2360-2361,2456-2457
 src/paimon/format/parquet/parquet_format_writer_test.cpp
-  h_f0a0fbe8c9b934 150-151,275-276,647,720,779,903
+  h_c2741d62aa4e6d 150-151,275-276,647,720,779,903
 src/paimon/format/parquet/variant_parquet_test.cpp
-  h_f0a0fbe8c9b934 552,600-602,721-723
+  h_c2741d62aa4e6d 552,600-602,721-723
 src/paimon/testing/arrow_compat/arrow/ipc/json_simple.h
-  h_f0a0fbe8c9b934 1-43
+  h_c2741d62aa4e6d 1-43
 src/paimon/testing/utils/testharness.h
-  h_f0a0fbe8c9b934 56
+  h_c2741d62aa4e6d 56
 third_party/versions.txt
-  h_f0a0fbe8c9b934 67-68
+  h_c2741d62aa4e6d 67-68
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -73,9 +73,6 @@ third_party/versions.txt
   "humans": {
     "h_c2741d62aa4e6d": {
       "author": "Nicholas Jiang <nicholasjiang@apache.org>"
-    },
-    "h_f0a0fbe8c9b934": {
-      "author": "子懿 <ziyi.jxf@antgroup.com>"
     }
   }
 }
