@@ -108,6 +108,7 @@ src/paimon/format/parquet/file_reader_wrapper.h
   s_c65d6b05e52543::t_55f15bcb7ca079 56
   s_087f52f8d44481::t_9d9881fa03e1db 168,170-171,206-207
   s_087f52f8d44481::t_e12a3166aa1b30 193
+  h_c2741d62aa4e6d 183
 docs/source/user_guide/prefetch.rst
   s_087f52f8d44481::t_d5f7f485dbe5ed 50-52,55-57,65
   s_087f52f8d44481::t_d71d36528fc92f 54,70-71
@@ -127,7 +128,7 @@ src/paimon/format/parquet/page_filtered_row_group_reader_test.cpp
   s_087f52f8d44481::t_5d0fc4db03d2b7 403,1590-1595,1627-1628,1632-1633
 cmake_modules/arrow.diff
   s_087f52f8d44481::t_d569dfd1d151ff 969,1070,1080,1098
-  s_42264307b7cbdd::t_d48c5380d2b3d3 69-71
+  s_42264307b7cbdd::t_d48c5380d2b3d3 69-71,70
   s_087f52f8d44481::t_0a01632486c029 66,72,75,93
   s_087f52f8d44481::t_168dc5e31b49eb 63-65,73-74,76-79,83-85,91-92,94-97,1084-1087,1090-1092,1102,1104-1107,1110-1111,1114,1128-1134
   s_087f52f8d44481::t_d04b0f1adc2bb2 80-81
@@ -135,13 +136,30 @@ cmake_modules/arrow.diff
   s_087f52f8d44481::t_951de12c6e2954 973,1007,1014-1016,1018,1027-1032,1040,1043,1063
   s_087f52f8d44481::t_f7b67b430bb897 67-68
   s_087f52f8d44481::t_defc0d5b76cfd8 1124
+  h_f0a0fbe8c9b934 69,71,442
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.7.9",
   "base_commit_sha": "7fdaa67ade6ff4db14e04dc7cd339d5b6230f883",
   "prompts": {},
+  "humans": {
+    "h_c2741d62aa4e6d": {
+      "author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "h_f0a0fbe8c9b934": {
+      "author": "子懿 <ziyi.jxf@antgroup.com>"
+    }
+  },
   "sessions": {
+    "s_056067ed067066": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22a91-095a-7301-b5ca-a492abe5538a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    },
     "s_087f52f8d44481": {
       "agent_id": {
         "tool": "codex",
@@ -150,6 +168,14 @@ cmake_modules/arrow.diff
       },
       "human_author": null
     },
+    "s_19af7218dfad07": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2358a-cc19-7ce0-9af0-e1ddcd278497",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
     "s_42264307b7cbdd": {
       "agent_id": {
         "tool": "codex",
@@ -157,6 +183,14 @@ cmake_modules/arrow.diff
         "model": "gpt-6.2-sol"
       },
       "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "s_4ad49740514d60": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22b0a-ff54-7440-9d7b-8e9843cceec3",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
     },
     "s_6bc5a60d3e0094": {
       "agent_id": {
@@ -174,6 +208,22 @@ cmake_modules/arrow.diff
       },
       "human_author": null
     },
+    "s_8e4c685f8ee3af": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22a74-7334-7003-b125-e28791a0f954",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    },
+    "s_a407dda5fcc927": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20d43-83da-77a1-ae27-0130099a843f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
     "s_a73bfccd99e87d": {
       "agent_id": {
         "tool": "codex",
@@ -190,6 +240,14 @@ cmake_modules/arrow.diff
       },
       "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
     },
+    "s_c4f6820bd68b9c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22a56-f6ab-7d03-845b-edd3ca7dfc9b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    },
     "s_c65d6b05e52543": {
       "agent_id": {
         "tool": "codex",
@@ -202,6 +260,14 @@ cmake_modules/arrow.diff
       "agent_id": {
         "tool": "codex",
         "id": "01a21316-8850-7e53-9f75-d31ebb9df05f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    },
+    "s_cb096934a68d25": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21369-877e-73a3-9b2a-d696c0f45460",
         "model": "gpt-6.2-sol"
       },
       "human_author": null
