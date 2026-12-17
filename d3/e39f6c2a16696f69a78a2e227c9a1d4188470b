@@ -16,11 +16,13 @@ src/paimon/CMakeLists.txt
   h_c2741d62aa4e6d 175,575,588,601-603,777
   s_c4d0e4d944c461::t_d095bb79526afe 175,575,588,601-603,777
   s_c4d0e4d944c461::t_b6ef87c2f15085 175,575,588,601-603,777
+  s_b8d6409b94dfb1::t_615101b440d6d2 175,575,588,601-603,777
 include/paimon/defs.h
   s_0557cc0628303d::t_3f25be0cbda04e 58-61
   h_c2741d62aa4e6d 58-61
   s_c4d0e4d944c461::t_11177079b0b867 58-61
   s_c4d0e4d944c461::t_07db6fedfdbaef 58-61
+  s_b8d6409b94dfb1::t_944c73407592b6 58-61
 src/paimon/format/orc/orc_file_batch_reader.cpp
   s_0557cc0628303d::t_374f405459a2f8 35,186
   h_c2741d62aa4e6d 35,186
@@ -33,6 +35,7 @@ src/paimon/common/reader/data_evolution_file_reader_test.cpp
   h_c2741d62aa4e6d 31-32,92,94,333-335,337-343
   s_c4d0e4d944c461::t_b2eebd3d0a3633 31-32,92,94,333-335,337-343
   s_c4d0e4d944c461::t_b3341649b24914 31-32,92,94,333-335,337-343
+  s_c4d0e4d944c461::t_c2d8ef6c269719 31-32,92,94,333-335,337-343
 src/paimon/common/table/special_fields.h
   s_0557cc0628303d::t_e36e8493ee9a8d 113
   s_0557cc0628303d::t_41b18d27933f4f 99-108,99-107,111-112
@@ -83,6 +86,7 @@ src/paimon/core/io/complete_row_tracking_fields_reader.cpp
   h_c2741d62aa4e6d 139-140,154,158-159
   s_c4d0e4d944c461::t_ecfaadf66145da 139-140,154,158-159
   s_c4d0e4d944c461::t_539698c6bd53e3 139-140,154,158-159
+  s_c4d0e4d944c461::t_fea82d2cb5a387 139-140,154,158-159
 src/paimon/core/operation/data_evolution_file_store_scan.cpp
   s_0557cc0628303d::t_a43b445cde8d26 28,187-188
   h_c2741d62aa4e6d 28,187-188
@@ -156,6 +160,7 @@ src/paimon/core/core_options.h
   h_c2741d62aa4e6d 239-240
   s_c4d0e4d944c461::t_caf8532c239338 239-240
   s_c4d0e4d944c461::t_d2f55232b2d037 239-240
+  s_b8d6409b94dfb1::t_cd19d67d938055 239-240
 src/paimon/testing/utils/read_result_collector.h
   s_0557cc0628303d::t_1e1ad71f72674b 102,130,248,252-255
   s_0557cc0628303d::t_d9c9c21382fb21 256
@@ -310,6 +315,7 @@ src/paimon/core/core_options.cpp
   h_c2741d62aa4e6d 1820-1824,1826
   s_c4d0e4d944c461::t_b487d267c30764 1820-1824,1826
   s_c4d0e4d944c461::t_65329034591eea 1820-1824,1826
+  s_b8d6409b94dfb1::t_855496fc879aa5 1820-1824,1826
 src/paimon/common/utils/arrow/arrow_utils_test.cpp
   s_572fa3dfd8faaa::t_835509ce5f1af2 1046-1050
   s_572fa3dfd8faaa::t_5af642bc302a9c 35,1031-1045,1051-1062
@@ -320,6 +326,7 @@ src/paimon/common/reader/data_evolution_file_reader.cpp
   h_c2741d62aa4e6d 104,116-118,120-121
   s_c4d0e4d944c461::t_ff2a32cb4ea7b8 104,116-118,120-121
   s_c4d0e4d944c461::t_3dba293c4d916d 104,116-118,120-121
+  s_c4d0e4d944c461::t_437e2952b037f0 104,116-118,120-121
 src/paimon/core/operation/file_store_scan.cpp
   s_0557cc0628303d::t_d1692c5af0941c 40,94-97
   h_c2741d62aa4e6d 40,94-97
@@ -423,6 +430,14 @@ src/paimon/core/schema/schema_validation.cpp
         "model": "gpt-6.2-sol"
       },
       "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "s_b8d6409b94dfb1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27fcd-3286-7510-a779-779b0f03edd2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "子懿 <ziyi.jxf@antgroup.com>"
     },
     "s_c4d0e4d944c461": {
       "agent_id": {
