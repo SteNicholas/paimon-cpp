@@ -29,6 +29,7 @@ src/paimon/format/parquet/file_reader_wrapper_test.cpp
   s_c86f89b4852b54::t_675768606824d4 476-477
   s_c86f89b4852b54::t_09f4d0dedefba7 476-477
   s_c86f89b4852b54::t_785416d35b4d3d 476-477
+  s_c86f89b4852b54::t_a73343f19962f9 476-477
 cmake_modules/ThirdpartyToolchain.cmake
   s_c86f89b4852b54::t_fa5880cf6ed356 1146
   s_056067ed067066::t_05c18f971be1ac 1132
@@ -99,6 +100,7 @@ src/paimon/format/orc/orc_file_batch_reader_test.cpp
   s_42264307b7cbdd::t_7c8441f60e64cd 1424-1425
   s_42264307b7cbdd::t_bdc7f48b85d61b 1424-1425
   s_42264307b7cbdd::t_54d32b29e2b8e9 1424-1425
+  s_42264307b7cbdd::t_ab3490dca3fa7e 1424-1425
 CONTRIBUTING.md
   s_42264307b7cbdd::t_c142bcaccb2175 88-89
 src/paimon/format/parquet/parquet_writer_builder.cpp
