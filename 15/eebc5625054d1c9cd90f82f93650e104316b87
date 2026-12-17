@@ -1,35 +1,17 @@
-LICENSE
-  s_c4d0e4d944c461::t_3a1392504dda9c 356
-cmake_modules/ThirdpartyToolchain.cmake
-  s_c4d0e4d944c461::t_f8a528bb4e090f 2114,2140
 include/paimon/defs.h
-  s_c4d0e4d944c461::t_07db6fedfdbaef 58-61
+  s_b8d6409b94dfb1::t_944c73407592b6 58-61
 src/paimon/CMakeLists.txt
-  s_c4d0e4d944c461::t_b6ef87c2f15085 175,575,588,601-603,777
+  s_b8d6409b94dfb1::t_615101b440d6d2 175,575,588,601-603,777
 src/paimon/common/reader/data_evolution_file_reader.cpp
-  s_c4d0e4d944c461::t_3dba293c4d916d 104,116-118,120-121
+  s_c4d0e4d944c461::t_437e2952b037f0 104,116-118,120-121
 src/paimon/common/reader/data_evolution_file_reader_test.cpp
-  s_c4d0e4d944c461::t_b3341649b24914 31-32,92,94,333-335,337-343
+  s_c4d0e4d944c461::t_c2d8ef6c269719 31-32,92,94,333-335,337-343
 src/paimon/core/core_options.cpp
-  s_c4d0e4d944c461::t_65329034591eea 1820-1824,1826
+  s_b8d6409b94dfb1::t_855496fc879aa5 1820-1824,1826
 src/paimon/core/core_options.h
-  s_c4d0e4d944c461::t_d2f55232b2d037 239-240
+  s_b8d6409b94dfb1::t_cd19d67d938055 239-240
 src/paimon/core/io/complete_row_tracking_fields_reader.cpp
-  s_c4d0e4d944c461::t_539698c6bd53e3 139-140,154,158-159
-src/paimon/core/io/field_mapping_reader.cpp
-  s_c4d0e4d944c461::t_88a11624d75625 184,190,201,213,218,342,356-357
-src/paimon/core/io/field_mapping_reader.h
-  s_c4d0e4d944c461::t_e4f9cd9fd02d33 117
-src/paimon/core/schema/schema_validation.cpp
-  s_c4d0e4d944c461::t_13465f48d5c5ca 47,237-307,312,402-408,481
-src/paimon/core/schema/schema_validation.h
-  s_c4d0e4d944c461::t_b4adcc0ba43415 55-63
-src/paimon/core/schema/schema_validation_test.cpp
-  s_c4d0e4d944c461::t_9a6273032def34 31,2162-2210
-src/paimon/format/vortex/vortex_file_batch_reader.cpp
-  s_c4d0e4d944c461::t_dcbed887dce92d 33,464
-src/paimon/format/vortex/vortex_file_format.cpp
-  s_c4d0e4d944c461::t_831c1514113803 23,59,70
+  s_c4d0e4d944c461::t_fea82d2cb5a387 139-140,154,158-159
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -42,6 +24,14 @@ src/paimon/format/vortex/vortex_file_format.cpp
     }
   },
   "sessions": {
+    "s_b8d6409b94dfb1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27fcd-3286-7510-a779-779b0f03edd2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "子懿 <ziyi.jxf@antgroup.com>"
+    },
     "s_c4d0e4d944c461": {
       "agent_id": {
         "tool": "codex",
