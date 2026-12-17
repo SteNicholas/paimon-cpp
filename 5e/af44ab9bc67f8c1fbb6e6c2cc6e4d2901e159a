@@ -1,13 +1,35 @@
 CMakeLists.txt
   s_42264307b7cbdd::t_19ec86d30c6401 20-21,46,286,288-289,390
+  s_a5edfbaad73715::t_defbfe67c00d5d 21
+  s_a5edfbaad73715::t_e3720c256c6835 20,46
+  s_2005b6a64ff085::t_3515e7b8a6839e 286
+  s_a5edfbaad73715::t_4542325a4e254d 390
+  s_089ffe28a67219::t_2d71d4a179d992 288-289
+  h_c2741d62aa4e6d 20,46,390
+  h_f0a0fbe8c9b934 20,46,390
 src/paimon/testing/arrow_compat/arrow/ipc/json_simple.h
   s_42264307b7cbdd::t_2e815d895b2557 1-43
+  s_a5edfbaad73715::t_4542325a4e254d 1-28,30-43
+  s_089ffe28a67219::t_a58e918571a51d 29
+  h_c2741d62aa4e6d 1-28,30-43
+  h_f0a0fbe8c9b934 1-28,30-43
 examples/CMakeLists.txt
   s_42264307b7cbdd::t_68690db4adab96 21-22
+  s_a5edfbaad73715::t_ae6c5ecd924222 21
+  s_a5edfbaad73715::t_7b7ce3e3db27cd 22
+  h_c2741d62aa4e6d 21
+  h_f0a0fbe8c9b934 21
 src/paimon/core/mergetree/compact/aggregate/field_listagg_agg_test.cpp
   s_42264307b7cbdd::t_79091b553ee5f8 110-112,119,123,161
+  s_a5edfbaad73715::t_89fc78f47a40a3 110-112,119,123,161
+  h_c2741d62aa4e6d 110-112,119,123,161
+  h_f0a0fbe8c9b934 110-112,119,123,161
 src/paimon/format/orc/orc_file_batch_reader.cpp
   s_42264307b7cbdd::t_3361ad7c4f6541 131-135,137,155
+  s_0b0aa738e8f92b::t_f96c34b9cb8bd0 131-135,137
+  s_a5edfbaad73715::t_d456af25deb29e 155
+  h_c2741d62aa4e6d 155
+  h_f0a0fbe8c9b934 155
 src/paimon/format/parquet/file_reader_wrapper_test.cpp
   s_c86f89b4852b54::t_1985c6e5a3a617 450-451,461
   s_c86f89b4852b54::t_b97a4346f857e7 37,57,445-449,452-460,462-475
@@ -15,86 +37,253 @@ src/paimon/format/parquet/file_reader_wrapper_test.cpp
 src/paimon/format/parquet/parquet_format_writer_test.cpp
   s_42264307b7cbdd::t_c1fefe1aed30ac 61,151-152,276-277,400-429,432-443,522-532,538-539,545-546,551,554,561-564,567-577,579-582,667,740,799,923
   s_c86f89b4852b54::t_f36b72e3357b24 430-431
+  s_0b0aa738e8f92b::t_af59b869364e00 442-443
+  s_a5edfbaad73715::t_7ccc7102ed48b4 567-577
+  s_0b0aa738e8f92b::t_d8ce8700301a1d 414-419
+  s_0b0aa738e8f92b::t_9137b15389ab83 61,400-413,420-429,432-441
+  s_a5edfbaad73715::t_a83135cfd63572 667,740,799,923
+  s_a5edfbaad73715::t_86e3d57b41f40a 522-532,538-539,545-546,551,554,561-564,578-582,579-582
+  s_a5edfbaad73715::t_4e0a567acb1e10 151-152,276-277
+  h_c2741d62aa4e6d 151-152,276-277,667,740,799,923
+  h_f0a0fbe8c9b934 151-152,276-277,667,740,799,923
 README.md
   s_42264307b7cbdd::t_094421159ea8a4 49-50
+  s_a5edfbaad73715::t_ae6c5ecd924222 49-50
+  h_c2741d62aa4e6d 49-50
+  h_f0a0fbe8c9b934 49-50
 third_party/versions.txt
   s_42264307b7cbdd::t_49f2322fe81757 67-68
+  s_a5edfbaad73715::t_e3720c256c6835 67-68
+  h_c2741d62aa4e6d 67-68
+  s_c4d0e4d944c461::t_4ac4a5ac77ca9c 67-68
+  s_c4d0e4d944c461::t_26d8726dc2523d 67-68
+  s_c4d0e4d944c461::t_31c03c92d8259f 67-68
+  h_f0a0fbe8c9b934 67-68
 docs/source/build_system.rst
   s_42264307b7cbdd::t_b79440f6fe99b1 27-30,42-45,53
+  s_a5edfbaad73715::t_ae6c5ecd924222 27-30,42-43,53
+  s_2005b6a64ff085::t_b8ffb6368d22b7 44-45
+  h_c2741d62aa4e6d 27-30,42-43,53
+  h_f0a0fbe8c9b934 27-30,42-43,53
 src/paimon/format/parquet/column_index_filter_test.cpp
   s_42264307b7cbdd::t_38cb0484082101 355-370,377-379
+  s_a5edfbaad73715::t_4542325a4e254d 355-370,377-379
+  h_c2741d62aa4e6d 355-370,377-379
+  h_f0a0fbe8c9b934 355-370,377-379
 src/paimon/format/orc/orc_file_batch_reader_test.cpp
   s_42264307b7cbdd::t_63bb712cca4534 1327,1331,1347-1353,1362-1366,1368-1370,1384-1385,1393-1425
+  s_a5edfbaad73715::t_00b1fa4a0c9677 1347-1348,1352-1353
+  s_a5edfbaad73715::t_e09274f13fd2ce 1327,1331,1349-1351,1362-1366,1368-1370,1384-1385
+  s_2005b6a64ff085::t_89ce520921cb60 1398-1412,1414-1423
+  s_a5edfbaad73715::t_694abf36b2ee51 1393-1397,1413,1424-1425
 src/paimon/format/parquet/parquet_file_batch_reader_test.cpp
   s_42264307b7cbdd::t_a9f72c43171f2c 2360-2361,2456-2457
+  s_a5edfbaad73715::t_4e0a567acb1e10 2360-2361,2456-2457
+  h_c2741d62aa4e6d 2360-2361,2456-2457
+  h_f0a0fbe8c9b934 2360-2361,2456-2457
 src/paimon/common/utils/binary_row_partition_computer_test.cpp
   s_42264307b7cbdd::t_d2528312342e80 269
+  s_a5edfbaad73715::t_89fc78f47a40a3 269
+  h_c2741d62aa4e6d 269
+  h_f0a0fbe8c9b934 269
 ci/scripts/build_paimon.sh
   s_42264307b7cbdd::t_96b74698366cd6 216
+  s_a5edfbaad73715::t_e3720c256c6835 216
+  h_c2741d62aa4e6d 216
+  h_f0a0fbe8c9b934 216
 AGENTS.md
   s_42264307b7cbdd::t_a2530cf5edddf6 63
+  s_a5edfbaad73715::t_8d819d167d1f6c 63
+  h_c2741d62aa4e6d 63
+  h_f0a0fbe8c9b934 63
 benchmark/benchmark_suite.cpp
   s_42264307b7cbdd::t_acce98f394b486 299-303,305-307,400-403,405
+  s_2005b6a64ff085::t_d716fef976b443 299-300
+  s_2005b6a64ff085::t_b8ffb6368d22b7 301,303,305-307
+  s_089ffe28a67219::t_35a58919369595 302,400-403,405
 docs/source/building.rst
   s_42264307b7cbdd::t_8f70a675181408 35,326-327
+  s_a5edfbaad73715::t_ae6c5ecd924222 35
+  s_089ffe28a67219::t_35a58919369595 326-327
+  h_c2741d62aa4e6d 35
+  s_c4d0e4d944c461::t_16883fc8cd1048 35
+  s_c4d0e4d944c461::t_55a321df963f51 35
+  s_c4d0e4d944c461::t_8625e29f9d197d 35
+  h_f0a0fbe8c9b934 35
 scripts/releasing/install_smoke/CMakeLists.txt
   s_42264307b7cbdd::t_5614ef25aefcd1 22
+  s_a5edfbaad73715::t_e3720c256c6835 22
+  h_c2741d62aa4e6d 22
+  h_f0a0fbe8c9b934 22
 src/paimon/common/data/binary_string_test.cpp
   s_42264307b7cbdd::t_b9972d2cd78c60 86-89,199-201,235-236
+  s_a5edfbaad73715::t_defbfe67c00d5d 86-89
+  s_a5edfbaad73715::t_89fc78f47a40a3 199-201,235-236
+  h_c2741d62aa4e6d 199-201,235-236
+  h_f0a0fbe8c9b934 199-201,235-236
 src/paimon/common/predicate/literal_converter_test.cpp
   s_42264307b7cbdd::t_649b0fc970ec43 192-194,196-197
+  s_a5edfbaad73715::t_5dd94adaeb622a 192-193,196-197
+  s_a5edfbaad73715::t_df3e35e93b19d4 194
+  h_c2741d62aa4e6d 192-194,196-197
+  h_f0a0fbe8c9b934 192-194,196-197
 ci/scripts/setup_flatc.sh
   s_42264307b7cbdd::t_8499de68f639d2 39
+  s_0b0aa738e8f92b::t_063ed61c706c09 39
 src/paimon/format/parquet/variant_parquet_test.cpp
   s_42264307b7cbdd::t_8d9a6ae0d622a2 552,600-602,721-723
+  s_a5edfbaad73715::t_a83135cfd63572 552
+  s_a5edfbaad73715::t_4e0a567acb1e10 600-602,721-723
+  h_c2741d62aa4e6d 552,600-602,721-723
+  h_f0a0fbe8c9b934 552,600-602,721-723
 src/paimon/common/utils/arrow/arrow_stream_adapter_test.cpp
   s_42264307b7cbdd::t_d5e9f0d87eab15 160-176,185,219,222-223
+  s_2005b6a64ff085::t_89ce520921cb60 163,171-173
+  s_089ffe28a67219::t_871ac074c66ab4 161-162,174-175,185
+  s_a5edfbaad73715::t_694abf36b2ee51 160,164-170,176,219,222-223
 src/paimon/common/utils/arrow/arrow_input_stream_adapter.h
   s_42264307b7cbdd::t_1b9d9f0debe140 45-48
+  s_a5edfbaad73715::t_51d3d0607c9a1d 45-48
 src/paimon/common/utils/arrow/arrow_input_stream_adapter.cpp
   s_42264307b7cbdd::t_565eeeec39e415 22,129-133,136,140-154,158,160,162-164,166-171,173-174,176
+  s_a5edfbaad73715::t_7b7ce3e3db27cd 143-144,150-151
+  s_2005b6a64ff085::t_b8ffb6368d22b7 163,166-169,171,173-174
+  s_2005b6a64ff085::t_3515e7b8a6839e 147
+  s_a5edfbaad73715::t_51d3d0607c9a1d 22,129-133,136,140-142,145-146,148-149,152-154,158,160,162,164,170,176
 src/paimon/format/parquet/parquet_stats_extractor_test.cpp
   s_42264307b7cbdd::t_d3cdbf6fc7b4fc 147-149,165-167,198-200
+  s_a5edfbaad73715::t_66b6f6e70ea1ac 147-149,165-167,198-200
 .github/workflows/build_and_test.yaml
   s_42264307b7cbdd::t_1e8998ab71d682 67
+  s_a5edfbaad73715::t_e3720c256c6835 67
+  h_c2741d62aa4e6d 67
+  h_f0a0fbe8c9b934 67
 src/paimon/format/parquet/parquet_writer_builder.cpp
   s_c86f89b4852b54::t_cae963420e5a44 99
   s_c86f89b4852b54::t_6247fd66ba7ac2 100
   s_42264307b7cbdd::t_d6cd7c4ee11842 21,97-98,122-123
+  s_a5edfbaad73715::t_51d3d0607c9a1d 122-123
+  s_a5edfbaad73715::t_d4b45b446fd5c8 21,98
+  s_a5edfbaad73715::t_ecfd49a691f263 97
 cmake_modules/arrow.diff
   s_42264307b7cbdd::t_d48c5380d2b3d3 19,22,25-55,58-74,77-148,150,163,166,178,185-186,223,249,275,318-319,324,331,336,343-344,346-351,355,370,377-379,381,406,434,487,498,510-511,516-518,520,523,533,536,551,567,570,581,584,624,631,640,653-654,662-665,669,680,684,704-706,708-710,719,729,739-740,747-750,756,758,766,769,787-788,810,822,843,846,850,922-923,946-947,949,959,968,985,1009,1012,1031,1034,1042,1048,1050,1056,1058,1072,1076-1081,1087,1089,1097-1098,1102-1106,1108,1114,1116,1122
+  s_a5edfbaad73715::t_09098564d31db4 30-55,58-74,77-80,82-83,85,85-91,87-91,93,94-95,100-102,100-101,102-104,104,106-110,112,114,116,118-119,118,119-148,121-148
+  s_a5edfbaad73715::t_0b3c06354054a0 163,318,324,331,336,343-344,346-351,581,624,653-654,669,684,710,719,729,739,747-750,756,758
+  s_a5edfbaad73715::t_d4fa9d508a564b 19,22,25-29,150,166,178,185-186,223,249,275,319,355,370,377-379,381,406,434,487,498,510-511,516-518,520,523,533,536,551,567,570,584,631,640,662-665,680,704-706,708-709,740,766,769,787-788,810,822,843,946-947,1009,1012,1031,1034,1042,1048,1050,1056,1058,1072,1076-1081,1087,1089,1097-1098,1102-1106,1108,1114,1116,1122
+  s_a5edfbaad73715::t_defbfe67c00d5d 846,850,922-923,949,959,968,985
+  s_a5edfbaad73715::t_db4103f759502b 81,84,92,96-99,105,111,113,115,117
+  s_a5edfbaad73715::t_fcb03391f52bea 86,93,103,120
+  h_c2741d62aa4e6d 19,22,25-55,58-74,77-80,82-83,85-91,93,94-95,100-101,102-104,106-110,112,114,116,118,119-148,150,163,166,178,185-186,223,249,275,318-319,324,331,336,343-344,346-351,355,370,377-379,381,406,434,487,498,510-511,516-518,520,523,533,536,551,567,570,581,584,624,631,640,653-654,662-665,669,680,684,704-706,708-710,719,729,739-740,747-750,756,758,766,769,787-788,810,822,843,946-947,1009,1012,1031,1034,1042,1048,1050,1056,1058,1072,1076-1081,1087,1089,1097-1098,1102-1106,1108,1114,1116,1122
+  h_f0a0fbe8c9b934 19,22,25-55,58-74,77-80,82-83,85-91,93,94-95,100-101,102-104,106-110,112,114,116,118,119-148,150,163,166,178,185-186,223,249,275,318-319,324,331,336,343-344,346-351,355,370,377-379,381,406,434,487,498,510-511,516-518,520,523,533,536,551,567,570,581,584,624,631,640,653-654,662-665,669,680,684,704-706,708-710,719,729,739-740,747-750,756,758,766,769,787-788,810,822,843,946-947,1009,1012,1031,1034,1042,1048,1050,1056,1058,1072,1076-1081,1087,1089,1097-1098,1102-1106,1108,1114,1116,1122
 src/paimon/common/utils/string_utils_test.cpp
   s_42264307b7cbdd::t_013d70c29695f5 213,218-219,226,230-233,240
+  s_a5edfbaad73715::t_89fc78f47a40a3 213,219,226,230-233,240
+  s_a5edfbaad73715::t_df3e35e93b19d4 218
+  h_c2741d62aa4e6d 213,218-219,226,230-233,240
+  h_f0a0fbe8c9b934 213,218-219,226,230-233,240
 src/paimon/format/parquet/file_reader_wrapper.cpp
   s_c86f89b4852b54::t_5c88e9ca942aa2 132
   s_c86f89b4852b54::t_4e76334baf2bf1 123-127,129,133-135,138,144
+  s_a5edfbaad73715::t_4e0a567acb1e10 566-567
+  s_a5edfbaad73715::t_8d819d167d1f6c 258-260,565
+  h_c2741d62aa4e6d 258-260,565-567
+  h_f0a0fbe8c9b934 258-260,565-567
 include/paimon/read_context.h
   s_42264307b7cbdd::t_871b247828bd29 28
+  s_a5edfbaad73715::t_e3720c256c6835 28
+  h_c2741d62aa4e6d 28
+  h_f0a0fbe8c9b934 28
 CONTRIBUTING.md
   s_42264307b7cbdd::t_c142bcaccb2175 88-89
+  s_a5edfbaad73715::t_ae6c5ecd924222 88-89
+  h_c2741d62aa4e6d 88-89
+  h_f0a0fbe8c9b934 88-89
 src/paimon/format/parquet/predicate_pushdown_test.cpp
   s_42264307b7cbdd::t_de412bb997dd3f 107-108
+  s_a5edfbaad73715::t_694abf36b2ee51 107-108
 src/paimon/format/parquet/page_filtered_row_group_reader_test.cpp
   s_42264307b7cbdd::t_1eb89d93d39a36 83-86,89,121,123-126,132-141,1021,2009,3033,3107,3125
+  s_a5edfbaad73715::t_8d819d167d1f6c 121,123-125,132-141
+  s_a5edfbaad73715::t_a83135cfd63572 1021,2009,3033,3107,3125
+  s_a5edfbaad73715::t_4542325a4e254d 83-86,89
+  s_a5edfbaad73715::t_4e0a567acb1e10 126
+  h_c2741d62aa4e6d 83-86,89,121,123-126,132-141,1021,2009,3033,3107,3125
+  h_f0a0fbe8c9b934 83-86,89,121,123-126,132-141,1021,2009,3033,3107,3125
 include/paimon/realtime/realtime_store.h
   s_42264307b7cbdd::t_5050b004a458fd 30
+  s_a5edfbaad73715::t_e3720c256c6835 30
+  h_c2741d62aa4e6d 30
+  h_f0a0fbe8c9b934 30
 scripts/releasing/install_smoke/main.cpp
   s_42264307b7cbdd::t_9607dda2b3767e 21,23,25-27,31-32,39-55
+  s_a5edfbaad73715::t_6dbbf27c772c4c 21,23,39-55
+  s_a5edfbaad73715::t_03fbd36ef77625 32
+  s_a5edfbaad73715::t_e3720c256c6835 25-27,31
+  h_c2741d62aa4e6d 21,23,25-27,31-32,39-55
+  h_f0a0fbe8c9b934 21,23,25-27,31-32,39-55
 docs/code-style.md
   s_42264307b7cbdd::t_0a5294fdfc3b35 28-30
+  s_a5edfbaad73715::t_ae6c5ecd924222 28-30
+  h_c2741d62aa4e6d 28-30
+  h_f0a0fbe8c9b934 28-30
 include/paimon/schema/schema.h
   s_42264307b7cbdd::t_b4fab6d7b73e9b 24,28-29
+  s_a5edfbaad73715::t_e3720c256c6835 24,28-29
+  h_c2741d62aa4e6d 24,28-29
+  h_f0a0fbe8c9b934 24,28-29
 src/paimon/testing/utils/testharness.h
   s_42264307b7cbdd::t_9585d731b575c4 56
+  s_a5edfbaad73715::t_4542325a4e254d 56
+  h_c2741d62aa4e6d 56
+  h_f0a0fbe8c9b934 56
 cmake_modules/ThirdpartyToolchain.cmake
   s_42264307b7cbdd::t_e25e02a099a896 2077-2078,2087,2115
+  s_a5edfbaad73715::t_1c66a391416730 2077,2115
+  s_a5edfbaad73715::t_d456af25deb29e 2078,2087
+  h_c2741d62aa4e6d 2077-2078,2087,2115
+  s_c4d0e4d944c461::t_fc8da2777ebea1 2077-2078,2087,2115
+  s_c4d0e4d944c461::t_6864e139e21454 2077-2078,2087,2115
+  s_c4d0e4d944c461::t_2b09c6af010879 2077-2078,2087,2115
+  h_f0a0fbe8c9b934 2077-2078,2087,2115
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.7.4",
   "base_commit_sha": "5eaf44ab9bc67f8c1fbb6e6c2cc6e4d2901e159a",
   "prompts": {},
+  "humans": {
+    "h_c2741d62aa4e6d": {
+      "author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "h_f0a0fbe8c9b934": {
+      "author": "子懿 <ziyi.jxf@antgroup.com>"
+    }
+  },
   "sessions": {
+    "s_089ffe28a67219": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a210b6-ca78-7e63-8e44-62f6510abdc0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    },
+    "s_0b0aa738e8f92b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a210c8-5476-7173-b975-67996ed523cb",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    },
+    "s_2005b6a64ff085": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a210d8-1e69-74f0-a472-51d981911d68",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    },
     "s_42264307b7cbdd": {
       "agent_id": {
         "tool": "codex",
@@ -102,6 +291,22 @@ cmake_modules/ThirdpartyToolchain.cmake
         "model": "gpt-6.2-sol"
       },
       "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "s_a5edfbaad73715": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20e58-89e9-7d53-9235-45f3fc28c3ff",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    },
+    "s_c4d0e4d944c461": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26025-6f4a-7983-8d09-207eb162dd4d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "子懿 <ziyi.jxf@antgroup.com>"
     },
     "s_c86f89b4852b54": {
       "agent_id": {
