@@ -2,12 +2,14 @@ include/paimon/table/source/vector_search_builder.h
   h_c2741d62aa4e6d 47-48
   h_f0a0fbe8c9b934 1-46,49-78
   s_b8d6409b94dfb1::t_b0847084af07ec 1-46,49-50,52-78
+  s_b8d6409b94dfb1::t_c00f1cc2b4b1fe 1-46,49-50,52-78
 src/paimon/common/global_index/scored_global_index_result_utils.cpp
   h_c2741d62aa4e6d 62-67
   h_f0a0fbe8c9b934 31-33,58-61,68-71
   s_c4d0e4d944c461::t_4652b68a5b20a0 31-33,58-60,67-71
   s_c4d0e4d944c461::t_0250ce7e248b10 31-33,58-60,67-71
   s_b8d6409b94dfb1::t_1739d065401dc4 31-33,58-60,67-71
+  s_b8d6409b94dfb1::t_de8126b9557511 31-33,58-60,67-71
 src/paimon/core/table/source/table_search_context.cpp
   h_c2741d62aa4e6d 28,178,217-220,222,381-394
   h_f0a0fbe8c9b934 1-27,29-59,61-140,61-92,96,101-113,114-140,145-177,145-147,148-158,161-165,167-177,167-175,179-216,182-216,221,223-318,223-228,231-241,231-240,246-307,310-322,355-370,359-368,370,372-380,372,375-380,395-474
@@ -18,10 +20,12 @@ src/paimon/common/global_index/global_index_utils_test.cpp
   s_c4d0e4d944c461::t_8bb723dcac96d3 26-27,33,181-189,191-240
   s_c4d0e4d944c461::t_fa6f81951124ee 26-27,33,181-189,191-240
   s_b8d6409b94dfb1::t_fb7aedb68ad3de 26-27,33,181-189,191-240
+  s_b8d6409b94dfb1::t_21d9bf8c6ea2df 26-27,33,181-189,191-240
 src/paimon/core/table/file_store_table.h
   h_f0a0fbe8c9b934 93-95,108
   s_3a8090884c1244::t_bbd26867c8ec80 93-95,108
   s_b8d6409b94dfb1::t_97ca7cfe544c95 93-95,108
+  s_b8d6409b94dfb1::t_f3638a55d0f6ac 93-95,108
 src/paimon/common/global_index/offset_global_index_reader_test.cpp
   h_c2741d62aa4e6d 273-279,288-293
 src/paimon/core/table/source/data_evolution_full_text_read.h
@@ -40,9 +44,11 @@ docs/source/api/global_index.rst
   s_c4d0e4d944c461::t_72e403d16ed3dc 67-86
   s_c4d0e4d944c461::t_077ca51b9a8914 67-86
   s_b8d6409b94dfb1::t_52d8c5c7d4b78a 67-86
+  s_b8d6409b94dfb1::t_769a9a46438509 67-86
 include/paimon/global_index/hybrid_search_ranker.h
   h_f0a0fbe8c9b934 1-54
   s_b8d6409b94dfb1::t_b86721759c9ab6 1-54
+  s_b8d6409b94dfb1::t_6e471cdff5d6c0 1-54
 src/paimon/core/global_index/global_index_scan_impl.cpp
   h_f0a0fbe8c9b934 219-230,233-273,276,279,287-291,294-300,314-317,329-330,332-333,336-362,366,370-376,396-421,427-428,430-431,436-441
   h_c2741d62aa4e6d 193,199,206-208,390,422-423,426,429,433
@@ -53,6 +59,7 @@ src/paimon/core/table/source/data_evolution_full_text_read_test.cpp
   s_c4d0e4d944c461::t_0d883dd89b1cb6 785-788
   s_c4d0e4d944c461::t_70afe7256046a7 785-788
   s_b8d6409b94dfb1::t_eb6175a3627fa0 785-788
+  s_b8d6409b94dfb1::t_c872bf91a587a1 785-788
 src/paimon/core/table/source/data_evolution_full_text_scan.cpp
   h_f0a0fbe8c9b934 309
   s_c4d0e4d944c461::t_d06f81d748c0bb 309
@@ -64,6 +71,7 @@ src/paimon/core/table/source/filtered_row_id_reader.cpp
   s_c4d0e4d944c461::t_f00466de18b95a 45,47,81-91,146-147,155-156,178-179,184,192-196,209-210
   s_c4d0e4d944c461::t_51eac1dc068f1a 45,47,81-91,146-147,155-156,178-179,184,192-196,209-210
   s_b8d6409b94dfb1::t_f8d52f79b462fc 45,47,81-91,146-147,155-156,178-179,184,192-196,209-210
+  s_b8d6409b94dfb1::t_f5526a732aab79 45,47,81-91,146-147,155-156,178-179,184,192-196,209-210
 src/paimon/core/table/source/table_search_context.h
   h_f0a0fbe8c9b934 1-28,30-43,57-74,77-98,102-121,102-103,105-115,117-121
   h_c2741d62aa4e6d 29,44-56,75-76,99-101
@@ -73,6 +81,7 @@ src/paimon/common/global_index/scored_global_index_result_utils.h
   s_c4d0e4d944c461::t_03aea4fd6763d3 25,38-41,46-48,50-52
   s_c4d0e4d944c461::t_659ad71baa2154 25,38-41,46-48,50-52
   s_b8d6409b94dfb1::t_094b3853a1d7bb 25,38-41,46-48,50-52
+  s_b8d6409b94dfb1::t_e67972ac59304c 25,38-41,46-48,50-52
 include/paimon/global_index/global_indexer.h
   h_f0a0fbe8c9b934 93-99
   s_c4d0e4d944c461::t_f7df64ccce21ce 93,97-99
@@ -86,6 +95,7 @@ src/paimon/core/table/source/raw_full_text_read_impl.cpp
   s_c4d0e4d944c461::t_f38e3bb220274e 203-204,216-218
   s_c4d0e4d944c461::t_70bc78efde367a 203-204,216-218
   s_b8d6409b94dfb1::t_55e1b15d17131c 203-204,216-218
+  s_b8d6409b94dfb1::t_e935e1881e08fb 203-204,216-218
 include/paimon/defs.h
   h_f0a0fbe8c9b934 668-672,672,680-681,683-684,688,695
   h_c2741d62aa4e6d 685-687
@@ -93,30 +103,36 @@ include/paimon/defs.h
   s_c4d0e4d944c461::t_783c70f9121232 672,680-681,688,695
   s_c4d0e4d944c461::t_c922488b317e50 672,680-681,688,695
   s_b8d6409b94dfb1::t_1649b7cb105fee 672,680-681,688,695
+  s_b8d6409b94dfb1::t_891177bde28602 672,680-681,688,695
 src/paimon/common/defs.cpp
   h_f0a0fbe8c9b934 177-178
   h_c2741d62aa4e6d 175
   s_c4d0e4d944c461::t_2fe358b3435a3a 177-178
   s_c4d0e4d944c461::t_c043411d5bd47e 177-178
   s_b8d6409b94dfb1::t_e2c431f3dfd24f 177-178
+  s_b8d6409b94dfb1::t_23efe092fbae0d 177-178
 src/paimon/common/global_index/hybrid_search_ranker.cpp
   h_c2741d62aa4e6d 54-56,83,86
   h_f0a0fbe8c9b934 1-53,57-82,84-85,87-134
   s_b8d6409b94dfb1::t_e16bb2f6b4a46d 1-53,57-80,84,88-93,97-134
+  s_b8d6409b94dfb1::t_4ef4b679c34a29 1-53,57-80,84,88-93,97-134
 src/paimon/core/table/source/raw_full_text_read_impl.h
   h_f0a0fbe8c9b934 24,32,76-78
   s_c4d0e4d944c461::t_d86827fc8d5d35 24,32,76-78
   s_c4d0e4d944c461::t_2a3d9ff98cb4a2 24,32,76-78
   s_b8d6409b94dfb1::t_0a1810ec93bd74 24,32,76-78
+  s_b8d6409b94dfb1::t_a51aa0c2201167 24,32,76-78
 src/paimon/common/global_index/hybrid_search_ranker_test.cpp
   h_f0a0fbe8c9b934 1-20,22-74,98-110,113-135,137-144
   h_c2741d62aa4e6d 21,75-97,75,76-85,86-97,111-112,136
   s_b8d6409b94dfb1::t_e057f77ab4670f 1-20,22-74,98-135,137-144
+  s_b8d6409b94dfb1::t_10d87427a0ead7 1-20,22-74,98-135,137-144
 include/paimon/catalog/table.h
   h_f0a0fbe8c9b934 39-40,104-108
   s_c4d0e4d944c461::t_d00c2dacabc748 39-40,104-108
   s_c4d0e4d944c461::t_aacc1e3a99befa 39-40,104-108
   s_b8d6409b94dfb1::t_c496923c52edfd 39-40,104-108
+  s_b8d6409b94dfb1::t_d96096b55b89f8 39-40,104-108
 src/paimon/indexer/lumina/lumina_index_searcher.h
   h_f0a0fbe8c9b934 55-56
   s_c4d0e4d944c461::t_e83bc247d6e943 55-56
@@ -127,6 +143,7 @@ src/paimon/indexer/lumina/lumina_global_index_test.cpp
   s_c4d0e4d944c461::t_397643bcbf9edb 344-372,383-385
   s_c4d0e4d944c461::t_b900b6bb620585 344-372,383-385
   s_b8d6409b94dfb1::t_b00824ab17487e 344-372,383-385
+  s_b8d6409b94dfb1::t_a985fb0b4ebaa6 344-372,383-385
 src/paimon/core/global_index/global_index_scan_impl.h
   h_f0a0fbe8c9b934 43-44,69-82,87,92-93,107-109,130-137,140
   h_c2741d62aa4e6d 91
@@ -137,9 +154,11 @@ src/paimon/core/table/format/format_table_test.cpp
   s_c4d0e4d944c461::t_73816951775aaf 67,71,657-664
   s_c4d0e4d944c461::t_f81d2ff2fadc74 67,71,657-664
   s_b8d6409b94dfb1::t_5b9032344a9046 67,71,657-664
+  s_b8d6409b94dfb1::t_80c3bf8a97f0fa 67,71,657-664
 include/paimon/table/source/vector_scan.h
   h_f0a0fbe8c9b934 1-44
   s_b8d6409b94dfb1::t_6cc32cba61504c 1-44
+  s_b8d6409b94dfb1::t_195a0bcafc52dd 1-44
 include/paimon/global_index/global_index_reader.h
   h_c2741d62aa4e6d 48-51,48-50,54-57
   h_c2741d62aa4e6d 52-53
@@ -167,19 +186,23 @@ include/paimon/table/source/hybrid_search_builder.h
   h_f0a0fbe8c9b934 1-28,30-53,30-51,53,59-62,64-89
   h_c2741d62aa4e6d 29,54-58,54,56-57,63
   s_b8d6409b94dfb1::t_000a5c05376606 1-28,30-50,65,67-68,71-89
+  s_b8d6409b94dfb1::t_66cc29e43e00ab 1-28,30-50,65,67-68,71-89
 src/paimon/common/global_index/global_index_utils.h
   h_f0a0fbe8c9b934 39-52,130-143
   s_c4d0e4d944c461::t_e5fa1990ed7ee3 39-52,130-143
   s_c4d0e4d944c461::t_0adf179f432f8f 39-52,130-143
   s_b8d6409b94dfb1::t_c2df8e479471ec 39-52,130-143
+  s_b8d6409b94dfb1::t_26270ad30116b5 39-52,130-143
 include/paimon/table/source/vector_read.h
   h_f0a0fbe8c9b934 1-39
   s_b8d6409b94dfb1::t_8e5f911c2b1bb3 1-39
+  s_b8d6409b94dfb1::t_4065bfbafe003c 1-39
 test/inte/global_index_test.cpp
   h_f0a0fbe8c9b934 74-75,2116,2126-2129,2149-2188,4188-4290,4347,4371-4376,4436-4454,4457,4474,4478-4479,4483-4489,4497-4500,4503-4508,4517-4518,4530-4538
   s_c4d0e4d944c461::t_450b90eda3c0fa 74-75,2116,2126-2129,2149-2188,4188-4236,4241-4263,4265-4281,4286-4290,4347,4371-4376,4436-4454,4457,4474,4478-4479,4483-4489,4497-4500,4503-4508,4517-4518,4530-4538
   s_c4d0e4d944c461::t_6f2a684b9010bb 74-75,2116,2126-2129,2149-2188,4188-4236,4241-4263,4265-4281,4286-4290,4347,4371-4376,4436-4454,4457,4474,4478-4479,4483-4489,4497-4500,4503-4508,4517-4518,4530-4538
   s_b8d6409b94dfb1::t_89c516523583d9 74-75,2116,2126-2129,2149-2188,4188-4236,4241-4263,4265-4281,4286-4290,4347,4371-4376,4436-4454,4457,4474,4478-4479,4483-4489,4497-4500,4503-4508,4517-4518,4530-4538
+  s_b8d6409b94dfb1::t_947eeccd1addfa 74-75,2116,2126-2129,2149-2188,4188-4236,4241-4263,4265-4281,4286-4290,4347,4371-4376,4436-4454,4457,4474,4478-4479,4483-4489,4497-4500,4503-4508,4517-4518,4530-4538
 src/paimon/core/table/source/vector_search_builder.cpp
   h_c2741d62aa4e6d 38,171-182,171,174-182,187-192,205-207,281-286,282-284,286,350-352,470-474
   h_f0a0fbe8c9b934 1-37,39-80,39-79,83-170,85-99,101-102,104-170,193-204,193,194-201,202-204,208-280,208-246,248-280,287-349,287,290-291,297-349,353-395,397-469,475-506,475-486,488,491-506,508-519,521,523-527,525-527
@@ -190,6 +213,7 @@ src/paimon/core/table/table.cpp
   s_c4d0e4d944c461::t_e78ef1f101c01d 21-23,33-40
   s_c4d0e4d944c461::t_e529959d1d6c70 21-23,33-40
   s_b8d6409b94dfb1::t_1d7743249b9825 21-23,33-40
+  s_b8d6409b94dfb1::t_56a15ef7824def 21-23,33-40
 src/paimon/core/table/source/filtered_row_id_reader.h
   h_f0a0fbe8c9b934 25,54,68-69,82-85,90,94-95,122
   h_c2741d62aa4e6d 62-67,93
@@ -197,17 +221,20 @@ src/paimon/core/table/source/filtered_row_id_reader.h
   s_c4d0e4d944c461::t_3fa0c8401dacfb 25,54,68,82-85,90,122
   s_c4d0e4d944c461::t_70faddcf57692b 25,54,68,82-85,90,122
   s_b8d6409b94dfb1::t_aa29763fc5956b 25,54,68,82-85,90,122
+  s_b8d6409b94dfb1::t_27dbd04abe5da6 25,54,68,82-85,90,122
 src/paimon/indexer/lumina/lumina_global_index.h
   h_c2741d62aa4e6d 144-145
   h_f0a0fbe8c9b934 74-77
   s_c4d0e4d944c461::t_b39df5a83823df 74-77
   s_c4d0e4d944c461::t_82c683b1516a73 74-77
   s_b8d6409b94dfb1::t_0b35f2da9ab4b8 74-77
+  s_b8d6409b94dfb1::t_405937b63315d6 74-77
 src/paimon/CMakeLists.txt
   h_f0a0fbe8c9b934 89,524-526,714,1109
   s_c4d0e4d944c461::t_b895b7fa8b5806 89,524-526,714,1109
   s_c4d0e4d944c461::t_4a6b87bff43e9a 89,524-526,714,1109
   s_b8d6409b94dfb1::t_074e3727b52f94 89,524-526,714,1109
+  s_b8d6409b94dfb1::t_44dc9ac6bc6259 89,524-526,714,1109
 src/paimon/core/global_index/live_row_global_index_reader_test.cpp
   h_c2741d62aa4e6d 446-453,466
 docs/source/user_guide/global_index.rst
