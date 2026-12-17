@@ -4,9 +4,11 @@ src/paimon/format/parquet/file_reader_wrapper.cpp
   s_6bc5a60d3e0094::t_c39e6056a6c70a 568,576
   s_087f52f8d44481::t_41ce97209a30f3 198,199
   s_087f52f8d44481::t_c574401abfe7db 197,514,515-516
+  h_f0a0fbe8c9b934 197-199,514,576
 src/paimon/format/parquet/file_reader_wrapper_test.cpp
   h_c2741d62aa4e6d 343
   s_087f52f8d44481::t_5139982e3d5f55 343
+  h_f0a0fbe8c9b934 343
 cmake_modules/arrow.diff
   s_087f52f8d44481::t_168dc5e31b49eb 1128
 src/paimon/common/utils/arrow/arrow_input_stream_adapter.cpp
