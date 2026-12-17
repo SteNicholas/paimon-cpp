@@ -45,6 +45,7 @@ src/paimon/format/orc/orc_file_batch_reader_test.cpp
   s_42264307b7cbdd::t_7c8441f60e64cd 1424-1425
   s_42264307b7cbdd::t_bdc7f48b85d61b 1424-1425
   s_42264307b7cbdd::t_54d32b29e2b8e9 1424-1425
+  s_42264307b7cbdd::t_ab3490dca3fa7e 1424-1425
 scripts/releasing/install_smoke/CMakeLists.txt
   s_42264307b7cbdd::t_5614ef25aefcd1 22
 src/paimon/common/utils/binary_row_partition_computer_test.cpp
@@ -79,6 +80,7 @@ src/paimon/format/parquet/file_reader_wrapper_test.cpp
   s_c86f89b4852b54::t_675768606824d4 476-477
   s_c86f89b4852b54::t_09f4d0dedefba7 476-477
   s_c86f89b4852b54::t_785416d35b4d3d 476-477
+  s_c86f89b4852b54::t_a73343f19962f9 476-477
 src/paimon/testing/arrow_compat/arrow/ipc/json_simple.h
   s_42264307b7cbdd::t_2e815d895b2557 1-43
 src/paimon/core/io/key_value_in_memory_record_reader.cpp
