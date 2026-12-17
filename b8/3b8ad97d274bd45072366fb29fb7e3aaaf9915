@@ -106,6 +106,14 @@ src/paimon/format/parquet/file_reader_wrapper.cpp
       },
       "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
     },
+    "s_b8d6409b94dfb1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27fcd-3286-7510-a779-779b0f03edd2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "子懿 <ziyi.jxf@antgroup.com>"
+    },
     "s_c4d0e4d944c461": {
       "agent_id": {
         "tool": "codex",
