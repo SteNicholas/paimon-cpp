@@ -1,10 +1,6 @@
 src/paimon/core/table/file_store_table.h
   h_c2741d62aa4e6d 106
-  h_f0a0fbe8c9b934 47,107-118,149-150
-src/paimon/core/table/file_store.cpp
-  s_3a8090884c1244::t_efc5683442edea 78,82,88-89
-src/paimon/core/table/file_store.h
-  s_3a8090884c1244::t_50ba3cd12edf9a 47,72
+  s_b8d6409b94dfb1::t_e9f8042b18b3b9 47,107-118,149-150
 docs/source/user_guide/catalog.rst
   h_f0a0fbe8c9b934 126-130,141,152-155,159,206-220,244-247,265
 include/paimon/commit_context.h
@@ -15,6 +11,10 @@ src/paimon/core/catalog/version_managed_catalog.h
   h_f0a0fbe8c9b934 26,29-30,34,36,42-93,135-153,164-184
 src/paimon/core/operation/file_store_commit_impl_test.cpp
   h_f0a0fbe8c9b934 4685-4733
+src/paimon/core/table/file_store.cpp
+  h_f0a0fbe8c9b934 78,82,88-89
+src/paimon/core/table/file_store.h
+  h_f0a0fbe8c9b934 47,72
 src/paimon/core/table/file_store_table.cpp
   h_f0a0fbe8c9b934 160-163,167-170,185-188,396-421,470-475,753-767,769-773,777,779-780,790,803-805,828-830
 src/paimon/core/table/table_factory.cpp
@@ -42,10 +42,10 @@ src/paimon/testing/mock/mock_catalog.h
     }
   },
   "sessions": {
-    "s_3a8090884c1244": {
+    "s_b8d6409b94dfb1": {
       "agent_id": {
         "tool": "codex",
-        "id": "01a27a22-f106-7180-8bd7-d61a0b96fd40",
+        "id": "01a27fcd-3286-7510-a779-779b0f03edd2",
         "model": "gpt-6.3-astra"
       },
       "human_author": "子懿 <ziyi.jxf@antgroup.com>"
