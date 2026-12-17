@@ -1,6 +1,7 @@
 src/paimon/core/global_index/global_index_scan_impl.cpp
   s_c4d0e4d944c461::t_d27e3249dc5043 262
-  s_c4d0e4d944c461::t_8f4b41b4c4f3ee 259-261
+  s_c4d0e4d944c461::t_8f4b41b4c4f3ee 259-261,261
+  h_c2741d62aa4e6d 261-262
 include/paimon/defs.h
   s_b8d6409b94dfb1::t_56d6a99c233447 558-563
 src/paimon/CMakeLists.txt
@@ -17,6 +18,8 @@ src/paimon/indexer/lumina/lumina_global_index_test.cpp
   s_b8d6409b94dfb1::t_b9d9488a2bbe5f 1529-1586
 test/inte/global_index_test.cpp
   s_b8d6409b94dfb1::t_e121cc83dbc959 47,1906-1942,1958-2297,2356-2415
+src/paimon/core/global_index/global_index_scan_impl.h
+  h_c2741d62aa4e6d 77
 ---
 {
   "schema_version": "authorship/3.0.0",
