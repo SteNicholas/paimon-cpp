@@ -1,7 +1,21 @@
+src/paimon/core/catalog/version_managed_catalog.h
+  h_f0a0fbe8c9b934 78-87,98-116
+src/paimon/core/operation/file_store_commit_impl_test.cpp
+  h_f0a0fbe8c9b934 4545-4575
 src/paimon/core/table/file_store.cpp
-  s_3a8090884c1244::t_c49377a3ced9d7 80-87,90
+  h_f0a0fbe8c9b934 80-87,90
 src/paimon/core/table/file_store.h
-  s_3a8090884c1244::t_f5ccd8fe11a816 47,74-76
+  h_f0a0fbe8c9b934 47,74-76
+src/paimon/core/table/file_store_table.cpp
+  h_f0a0fbe8c9b934 158-161,165-168,183-184,743-744,746,759-761,784-786
+src/paimon/rest/rest_catalog.cpp
+  h_f0a0fbe8c9b934 359,367-369,447-452,454-455,469,472,478,517-520,527,535-536,538,552-556,574-592,680-686
+src/paimon/rest/rest_catalog.h
+  h_f0a0fbe8c9b934 84-91,119-120,157,160-163
+src/paimon/rest/rest_catalog_test.cpp
+  h_f0a0fbe8c9b934 63,83,138,140-141,144,491,541-549,557,565-572,579,702-712,734,762-763,770-771,790-847,850,874-875,892-893,916,1939-2181
+src/paimon/testing/mock/mock_catalog.h
+  h_f0a0fbe8c9b934 68-75,330
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -14,16 +28,6 @@ src/paimon/core/table/file_store.h
     },
     "h_f0a0fbe8c9b934": {
       "author": "子懿 <ziyi.jxf@antgroup.com>"
-    }
-  },
-  "sessions": {
-    "s_3a8090884c1244": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a27a22-f106-7180-8bd7-d61a0b96fd40",
-        "model": "gpt-6.3-astra"
-      },
-      "human_author": "子懿 <ziyi.jxf@antgroup.com>"
     }
   }
 }
