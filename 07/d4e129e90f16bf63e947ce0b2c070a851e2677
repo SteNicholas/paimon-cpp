@@ -149,7 +149,7 @@ src/paimon/core/global_index/data_evolution_global_index_coverage.cpp
 src/paimon/core/table/source/raw_full_text_search_split_impl.h
   s_7e431df3e06565::t_47dbb9d424a3f2 65-67,80-81
   s_099ecb25292129::t_be3b795c1d52a6 38,42,60,64,75,87-88
-  s_f5df1fcd28a361::t_7fca744c585ed1 1-37,39-41,43-59,61-63,68-74,76-79,82-86,89-91
+  s_f5df1fcd28a361::t_7fca744c585ed1 1-37,1-23,24-37,39-41,43-59,61-63,68-74,76-79,82-86,89-91
 src/paimon/core/table/source/full_text_search_split_test.cpp
   s_f5df1fcd28a361::t_c3a7692f14f2e5 41,276,468,497-499,506,508-519,521,523-524,526-529,533-547,549,551-553,555-579,581-587
   s_099ecb25292129::t_f04a9cb965aaac 112-116,186-189,237-239,283-285,443-448,450-453,457-460,491-492,494-495
@@ -199,7 +199,7 @@ src/paimon/core/table/source/full_text_search_split.cpp
   s_099ecb25292129::t_be3b795c1d52a6 384-386,388-390,427,435,438,441,482,488,491
   s_99b67603e24b24::t_c7658c7cc2a177 347-349
   s_f5df1fcd28a361::t_f574af459cba0c 43,80-129,288,380,382-383,391-412,414-418,420-423,433-434,436-437,439-440,442-443,446-453,457-459,480-481,483-487,489-490,492-495,497-498,511-512,523
-  s_7e431df3e06565::t_47dbb9d424a3f2 365,387,413,419,454-456,496,519-521
+  s_7e431df3e06565::t_47dbb9d424a3f2 365,387,390,413,419,454-456,496,519-521
   s_99b67603e24b24::t_a21be3834cd3ae 22,286,343,346,350-352,356,528
   s_8411e69e750524::t_75b60c1f7bdbd0 276-277
   s_7e431df3e06565::t_f02e596c803239 289-290
@@ -216,12 +216,14 @@ cmake_modules/ThirdpartyToolchain.cmake
   s_0f4fda9e3323dc::t_2e3429ec3201f2 936-938
   s_0f4fda9e3323dc::t_4609b022a1a400 1147-1148
   s_8411e69e750524::t_d4bec768904092 1537
+  s_0f4fda9e3323dc::t_8424f5696dbd82 890
 include/paimon/table/source/full_text_search_split.h
   s_f5df1fcd28a361::t_33f098e456237f 84-97
 src/paimon/core/table/source/abstract_table_scan.h
   s_f5df1fcd28a361::t_ccf4ed70a096c4 46-54
 cmake_modules/lucene.diff
   s_099ecb25292129::t_1879c40cbf4fef 1-45
+  s_0f4fda9e3323dc::t_8424f5696dbd82 1-18,21-45
 src/paimon/core/global_index/global_index_live_row_filter.h
   s_f5df1fcd28a361::t_9b1694c6ac80c7 25,34,67-75
 src/paimon/global_index/lucene/CMakeLists.txt
