@@ -1,7 +1,7 @@
 src/paimon/fs/s3/s3_file_system.cpp
-  h_f0a0fbe8c9b934 503,808-809,814-815
+  h_c2741d62aa4e6d 503,808-809,814-815
 src/paimon/fs/s3/s3_file_system_test.cpp
-  h_f0a0fbe8c9b934 161-165,168-241
+  h_c2741d62aa4e6d 161-165,168-241
 ---
 {
   "schema_version": "authorship/3.0.0",
