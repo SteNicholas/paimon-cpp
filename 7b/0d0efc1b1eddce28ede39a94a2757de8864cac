@@ -65,6 +65,15 @@ src/paimon/format/parquet/file_reader_wrapper.cpp
   s_6bc5a60d3e0094::t_1d13b276f1f1d8 517
   s_c4f6820bd68b9c::t_6db75e1d71c4bd 526
   s_6bc5a60d3e0094::t_aaf95c412ff97e 533
+  s_6bc5a60d3e0094::t_9a8e61a90f1343 112-114
+  s_6bc5a60d3e0094::t_e1e994d33091f6 214,216
+  s_6bc5a60d3e0094::t_6f2d176300158f 426
+  s_6bc5a60d3e0094::t_c1f990f56ffdfd 435-437
+  s_087f52f8d44481::t_d3079f7bdf7c4d 477-478
+  s_087f52f8d44481::t_73f0afcf0d32b2 484-486
+  s_6bc5a60d3e0094::t_1905f63ad69d13 517
+  s_c4f6820bd68b9c::t_2ab6ac28d16a46 526
+  s_6bc5a60d3e0094::t_fdb8f6c78ccefa 533
 src/paimon/format/parquet/page_filtered_row_group_reader.h
   s_087f52f8d44481::t_3ad575ba8dcd03 28
   s_087f52f8d44481::t_bc9043ef4d9bdd 60
