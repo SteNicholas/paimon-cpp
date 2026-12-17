@@ -240,6 +240,7 @@ src/paimon/format/parquet/file_reader_wrapper_test.cpp
   s_6bf0b646cfee28::t_80b262cdabf8bb 565
   h_c2741d62aa4e6d 342
   s_087f52f8d44481::t_5139982e3d5f55 342
+  h_f0a0fbe8c9b934 342
 src/paimon/format/parquet/page_filtered_row_group_reader_test.cpp
   s_58f2bdb4846980::t_a993eb2d5b02cc 2663
   s_6bf0b646cfee28::t_3740310406cb13 2688
@@ -270,6 +271,7 @@ src/paimon/format/parquet/file_reader_wrapper.cpp
   s_6bc5a60d3e0094::t_c39e6056a6c70a 566,574
   s_087f52f8d44481::t_41ce97209a30f3 198-199,198,199
   s_087f52f8d44481::t_c574401abfe7db 197,514,515-516
+  h_f0a0fbe8c9b934 197-199,514,574
 cmake_modules/arrow.diff
   s_087f52f8d44481::t_168dc5e31b49eb 1111
   s_42264307b7cbdd::t_d48c5380d2b3d3 390
