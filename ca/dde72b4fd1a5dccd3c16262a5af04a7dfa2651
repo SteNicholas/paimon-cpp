@@ -14,6 +14,7 @@ src/paimon/format/parquet/file_reader_wrapper.cpp
   s_6bc5a60d3e0094::t_c39e6056a6c70a 571,579
   s_087f52f8d44481::t_41ce97209a30f3 200,201
   s_087f52f8d44481::t_c574401abfe7db 199,516,517-518
+  h_f0a0fbe8c9b934 199-201,516,579
 src/paimon/common/utils/arrow/arrow_stream_adapter_test.cpp
   s_056067ed067066::t_277c379795ddeb 76-78,94,109,231
   s_42264307b7cbdd::t_d5e9f0d87eab15 167-169,171-182,189-190,200,238-239
@@ -44,6 +45,7 @@ src/paimon/format/parquet/file_reader_wrapper_test.cpp
   s_c86f89b4852b54::t_675768606824d4 476-477
   s_c86f89b4852b54::t_09f4d0dedefba7 476-477
   s_c86f89b4852b54::t_785416d35b4d3d 476-477
+  h_f0a0fbe8c9b934 345
 src/paimon/common/utils/string_utils_test.cpp
   s_42264307b7cbdd::t_013d70c29695f5 213,218-219,226,230-233,240
 ci/scripts/build_paimon.sh
