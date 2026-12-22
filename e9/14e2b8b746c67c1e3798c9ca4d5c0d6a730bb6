@@ -1,0 +1,207 @@
+.codespell_ignore
+  h_f0a0fbe8c9b934 14
+docs/source/user_guide/data_types.rst
+  h_f0a0fbe8c9b934 100-107,492-527
+include/paimon/defs.h
+  h_f0a0fbe8c9b934 58-61
+src/paimon/CMakeLists.txt
+  h_f0a0fbe8c9b934 177,584,597,610-615,790
+src/paimon/common/data/shredding/map_shared_shredding_read_plan_factory.cpp
+  h_f0a0fbe8c9b934 229,269
+src/paimon/common/data/shredding/map_shared_shredding_schema_utils.cpp
+  h_f0a0fbe8c9b934 102-103
+src/paimon/common/data/shredding/map_shared_shredding_utils.cpp
+  h_f0a0fbe8c9b934 86-87,89,93,96,101-102,108-109,112-113,134
+src/paimon/common/data/shredding/map_shared_shredding_utils.h
+  h_f0a0fbe8c9b934 89,93-94,142,145,148,152-153
+src/paimon/common/data/shredding/map_shared_shredding_utils_test.cpp
+  h_f0a0fbe8c9b934 27,188-199,204
+src/paimon/common/predicate/predicate_validator.h
+  h_f0a0fbe8c9b934 160-174
+src/paimon/common/predicate/predicate_validator_test.cpp
+  h_f0a0fbe8c9b934 21,25-26,28,31,35,43-118
+src/paimon/common/reader/blob_view_resolving_batch_reader.cpp
+  h_f0a0fbe8c9b934 87
+src/paimon/common/reader/blob_view_resolving_batch_reader_test.cpp
+  h_f0a0fbe8c9b934 39,178-188,210-212,214-215
+src/paimon/common/reader/data_evolution_file_reader.cpp
+  h_f0a0fbe8c9b934 115,154-156,158-159
+src/paimon/common/reader/data_evolution_file_reader_test.cpp
+  h_f0a0fbe8c9b934 31-32,92,94,355-357,359-365
+src/paimon/common/types/data_field.cpp
+  h_f0a0fbe8c9b934 32,46
+src/paimon/common/types/data_type.cpp
+  h_f0a0fbe8c9b934 30,134-140
+src/paimon/common/types/data_type_json_parser.cpp
+  h_f0a0fbe8c9b934 38,95,156-157,208-209,265-267,499-501,679-710,817-819
+src/paimon/common/types/geospatial_type.cpp
+  h_f0a0fbe8c9b934 1-300
+src/paimon/common/types/geospatial_type.h
+  h_f0a0fbe8c9b934 1-94
+src/paimon/common/types/geospatial_type_test.cpp
+  h_f0a0fbe8c9b934 1-219
+src/paimon/common/utils/arrow/arrow_utils.cpp
+  h_f0a0fbe8c9b934 41,678-681
+src/paimon/common/utils/arrow/arrow_utils_test.cpp
+  h_f0a0fbe8c9b934 35,1031-1062
+src/paimon/common/utils/field_type_utils.h
+  h_f0a0fbe8c9b934 30,57-60,113-116
+src/paimon/core/casting/cast_executor_factory.cpp
+  h_f0a0fbe8c9b934 86
+src/paimon/core/core_options.cpp
+  h_f0a0fbe8c9b934 1888-1892,1894
+src/paimon/core/core_options.h
+  h_f0a0fbe8c9b934 255-256
+src/paimon/core/io/complete_row_tracking_fields_reader.cpp
+  h_f0a0fbe8c9b934 145-146,160,170-171
+src/paimon/core/io/complete_row_tracking_fields_reader_test.cpp
+  h_f0a0fbe8c9b934 35-36,69,71,413-435
+src/paimon/core/io/field_mapping_reader.cpp
+  h_f0a0fbe8c9b934 193,199,210,222,227,352,366-367
+src/paimon/core/io/field_mapping_reader.h
+  h_f0a0fbe8c9b934 123
+src/paimon/core/operation/data_evolution_file_store_scan.cpp
+  h_f0a0fbe8c9b934 28,187-188
+src/paimon/core/operation/file_store_scan.cpp
+  h_f0a0fbe8c9b934 40,94-97
+src/paimon/core/operation/internal_read_context.cpp
+  h_f0a0fbe8c9b934 39,142-143,209-210,216
+src/paimon/core/realtime/arrow_realtime_store.cpp
+  h_f0a0fbe8c9b934 39,61-62,76-77,921-922,924
+src/paimon/core/realtime/arrow_realtime_store_test.cpp
+  h_f0a0fbe8c9b934 32,643-674
+src/paimon/core/schema/arrow_schema_validator.cpp
+  h_f0a0fbe8c9b934 32,203-205
+src/paimon/core/schema/arrow_schema_validator_test.cpp
+  h_f0a0fbe8c9b934 33,114-139
+src/paimon/core/schema/schema_validation.cpp
+  h_f0a0fbe8c9b934 48,238-308,313,419-425,502
+src/paimon/core/schema/schema_validation.h
+  h_f0a0fbe8c9b934 55-63
+src/paimon/core/schema/schema_validation_test.cpp
+  h_f0a0fbe8c9b934 31,2175-2223
+src/paimon/core/schema/table_schema.cpp
+  h_f0a0fbe8c9b934 42,152-153,224-225
+src/paimon/core/schema/table_schema_test.cpp
+  h_f0a0fbe8c9b934 29,33,146-148,150-151,153-165
+src/paimon/core/table/file_store_table.cpp
+  h_f0a0fbe8c9b934 302-303,324-325
+src/paimon/core/table/system/audit_log_system_table.cpp
+  h_f0a0fbe8c9b934 63,115,120,132-134,137,142
+src/paimon/core/table/system/audit_log_system_table.h
+  h_f0a0fbe8c9b934 39-41
+src/paimon/core/table/system/binlog_system_table.cpp
+  h_f0a0fbe8c9b934 32,46-48,59-63,66,99-100
+src/paimon/core/table/system/system_table_schema.cpp
+  h_f0a0fbe8c9b934 58
+src/paimon/core/table/system/system_table_test.cpp
+  h_f0a0fbe8c9b934 35,108-156
+src/paimon/core/utils/field_mapping.cpp
+  h_f0a0fbe8c9b934 29,137-140,202-203,214,216,316-324,333-337,341-342
+src/paimon/core/utils/field_mapping_test.cpp
+  h_f0a0fbe8c9b934 35,37,783-823
+src/paimon/core/utils/nested_projection_utils.cpp
+  h_f0a0fbe8c9b934 40,195-197,506-507,509-510,538-539
+src/paimon/core/utils/nested_projection_utils_test.cpp
+  h_f0a0fbe8c9b934 36,889-901
+src/paimon/format/avro/avro_file_batch_reader.cpp
+  h_f0a0fbe8c9b934 29,262
+src/paimon/format/avro/avro_file_format.cpp
+  h_f0a0fbe8c9b934 25,54,60-65
+src/paimon/format/avro/avro_file_format_test.cpp
+  h_f0a0fbe8c9b934 30,113-127
+src/paimon/format/blob/blob_file_batch_reader.cpp
+  h_f0a0fbe8c9b934 41,406
+src/paimon/format/blob/blob_file_format.h
+  h_f0a0fbe8c9b934 26,60,69
+src/paimon/format/blob/blob_file_format_factory_test.cpp
+  h_f0a0fbe8c9b934 29,52-65
+src/paimon/format/lance/lance_file_batch_reader.cpp
+  h_f0a0fbe8c9b934 29,195-198
+src/paimon/format/lance/lance_file_format.cpp
+  h_f0a0fbe8c9b934 23,44,55
+src/paimon/format/lance/lance_file_format_test.cpp
+  h_f0a0fbe8c9b934 33,458-469
+src/paimon/format/mosaic/mosaic_file_batch_reader.cpp
+  h_f0a0fbe8c9b934 32,222
+src/paimon/format/mosaic/mosaic_file_format.cpp
+  h_f0a0fbe8c9b934 24,45,56
+src/paimon/format/mosaic/mosaic_file_format_test.cpp
+  h_f0a0fbe8c9b934 34,41,605-616
+src/paimon/format/orc/orc_file_batch_reader.cpp
+  h_f0a0fbe8c9b934 35,186
+src/paimon/format/orc/orc_file_format.h
+  h_f0a0fbe8c9b934 27,53,61
+src/paimon/format/orc/orc_format_writer_test.cpp
+  h_f0a0fbe8c9b934 43,45,328-340
+src/paimon/format/parquet/CMakeLists.txt
+  h_f0a0fbe8c9b934 68
+src/paimon/format/parquet/column_index_filter.cpp
+  h_f0a0fbe8c9b934 28,97-106,120-121
+src/paimon/format/parquet/column_index_filter_test.cpp
+  h_f0a0fbe8c9b934 29,402-441
+src/paimon/format/parquet/file_reader_wrapper.cpp
+  h_f0a0fbe8c9b934 37,185-189
+src/paimon/format/parquet/file_reader_wrapper.h
+  h_f0a0fbe8c9b934 110-113
+src/paimon/format/parquet/geospatial_parquet_test.cpp
+  h_f0a0fbe8c9b934 1-410
+src/paimon/format/parquet/parquet_field_id_converter.cpp
+  h_f0a0fbe8c9b934 71,97-98,105,111,117,119,121-122
+src/paimon/format/parquet/parquet_field_id_converter_test.cpp
+  h_f0a0fbe8c9b934 29,78-84,165-190
+src/paimon/format/parquet/parquet_file_batch_reader.cpp
+  h_f0a0fbe8c9b934 47,798-804,912-913,916-921,932-933,948,958-959,969,971,1018-1019
+src/paimon/format/parquet/parquet_file_batch_reader.h
+  h_f0a0fbe8c9b934 202-204,212
+src/paimon/format/parquet/parquet_format_writer.cpp
+  h_f0a0fbe8c9b934 35,43,46,70-88
+src/paimon/format/parquet/parquet_read_type_adapter.cpp
+  h_f0a0fbe8c9b934 28,67-69,98-100,133,135,138,140,146,148,151,175-176,199-210,212-213,225-229,238-240
+src/paimon/format/parquet/parquet_read_type_adapter_test.cpp
+  h_f0a0fbe8c9b934 27,29,176-178,194-257
+src/paimon/format/parquet/parquet_schema_util.cpp
+  h_f0a0fbe8c9b934 24-25,27,31-32,35-36,137-138,238-609
+src/paimon/format/parquet/parquet_schema_util.h
+  h_f0a0fbe8c9b934 25,29,33-36,38-39,42,44-45,66-77
+src/paimon/format/parquet/parquet_stats_extractor.cpp
+  h_f0a0fbe8c9b934 25,48,293-294,302-332,360-366
+src/paimon/format/parquet/predicate_converter.cpp
+  h_f0a0fbe8c9b934 32,219-222
+src/paimon/format/parquet/predicate_converter_test.cpp
+  h_f0a0fbe8c9b934 60-61,65-67,220-228
+src/paimon/format/vortex/vortex_file_batch_reader.cpp
+  h_f0a0fbe8c9b934 33,377
+src/paimon/format/vortex/vortex_file_format.cpp
+  h_f0a0fbe8c9b934 23,44,55
+src/paimon/format/vortex/vortex_file_format_test.cpp
+  h_f0a0fbe8c9b934 48,2615-2626
+src/paimon/testing/utils/read_result_collector.h
+  h_f0a0fbe8c9b934 102,130,248,252-256
+test/inte/write_and_read_inte_test.cpp
+  h_f0a0fbe8c9b934 42,467-1079
+test/test_data/parquet/append_geospatial_java.db/append_geospatial_java/README.md
+  h_f0a0fbe8c9b934 1-18
+test/test_data/parquet/append_geospatial_java.db/append_geospatial_java/schema/schema-0
+  h_f0a0fbe8c9b934 1-47
+test/test_data/parquet/append_geospatial_java.db/append_geospatial_java/snapshot/EARLIEST
+  h_f0a0fbe8c9b934 1
+test/test_data/parquet/append_geospatial_java.db/append_geospatial_java/snapshot/LATEST
+  h_f0a0fbe8c9b934 1
+test/test_data/parquet/append_geospatial_java.db/append_geospatial_java/snapshot/snapshot-1
+  h_f0a0fbe8c9b934 1-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "e914e2b8b746c67c1e3798c9ca4d5c0d6a730bb6",
+  "prompts": {},
+  "humans": {
+    "h_c2741d62aa4e6d": {
+      "author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "h_f0a0fbe8c9b934": {
+      "author": "子懿 <ziyi.jxf@antgroup.com>"
+    }
+  }
+}
