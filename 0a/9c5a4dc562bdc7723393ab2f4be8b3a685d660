@@ -1,0 +1,256 @@
+src/paimon/core/index/bucket_assigner.h
+  s_5ef79065bc0326::t_4e427acbd31869 1-59
+src/paimon/core/index/index_file_handler.h
+  s_5ef79065bc0326::t_bbbd37b2f485ec 73-75
+  s_5ef79065bc0326::t_800ec2abeb1137 103-104
+  s_5ef79065bc0326::t_acf688bb921112 32,72,76-81,98-102
+src/paimon/core/index/dynamic_bucket_index_maintainer.cpp
+  s_5ef79065bc0326::t_7372ba4a12b0f2 70-74
+  s_5ef79065bc0326::t_3a577db68c217e 1-69,75-94
+src/paimon/core/operation/key_value_file_store_write.cpp
+  s_5ef79065bc0326::t_3a577db68c217e 67-68,83-85
+src/paimon/core/bucket/binary_row_key_hasher_test.cpp
+  s_5ef79065bc0326::t_a951d6f42e9065 34,64,82,152
+  s_5ef79065bc0326::t_8c41b4731dfcdb 26
+  s_5ef79065bc0326::t_a55eab4f58679b 119,131-143
+  s_5ef79065bc0326::t_3a577db68c217e 1-25,27-33,35-63,65-81,83-118,120-130,144-151,153-173
+src/paimon/core/operation/key_value_file_store_write.h
+  s_5ef79065bc0326::t_3a577db68c217e 63-65
+src/paimon/core/table/sink/commit_message.cpp
+  s_5ef79065bc0326::t_2f5c5e97039371 71,74-77
+src/paimon/core/operation/abstract_file_store_write.cpp
+  s_5ef79065bc0326::t_68a1a2b936d0f4 315-317,1008-1010
+  s_5ef79065bc0326::t_3a577db68c217e 27-30,34-38,74-75,83,95-96,129,132-133,141,149-156,176-180,185-308,314,318-327,341-342,344-346,349,361,394,415,453,463-467,471-472,474-478,486-488,491-492,495,497,507-508,510-525,527-529,532-534,565,587-588,591-592,607-608,610,626-628,631-633,859-876,933-939,953-954,975-980,987-988,1006-1007,1011,1040,1044-1046,1050
+  s_5ef79065bc0326::t_7175848c4e9317 328-340,343,348,356,398-406,454-462,468-470,473,489-490,498-506,509,530-531,559-560,567-569,589-590,609,629-630
+  s_5ef79065bc0326::t_e109cb49ece189 357-359
+  s_5ef79065bc0326::t_e3e1e7b37e8d79 310-313,360
+  s_5ef79065bc0326::t_3f2978a61370e7 309
+src/paimon/core/operation/commit/manifest_entry_changes.h
+  s_5ef79065bc0326::t_18e67e818f7c3c 64
+src/paimon/core/operation/file_system_write_restore.h
+  s_5ef79065bc0326::t_bbbd37b2f485ec 69
+  s_5ef79065bc0326::t_9060feec20ee94 45-46,49-50,63-64,67-68,70-72,84-97,100-103,122-123,130
+src/paimon/core/operation/file_system_write_restore_test.cpp
+  s_5ef79065bc0326::t_9ffcb5a210d32e 143,159
+  s_5ef79065bc0326::t_35e1e351c51502 205-206
+  s_5ef79065bc0326::t_55ee97a51d0675 51-53,87,102,170-204
+src/paimon/core/table/sink/commit_message_impl.h
+  s_5ef79065bc0326::t_6e413a63207eff 98-99
+  s_5ef79065bc0326::t_5b5c5557efa79d 49-56
+src/paimon/core/operation/file_store_commit_impl.h
+  s_5ef79065bc0326::t_3a577db68c217e 290-291,300
+  s_5ef79065bc0326::t_cd969c0e6f90fc 292-296
+  s_5ef79065bc0326::t_68a1a2b936d0f4 297-299
+src/paimon/core/operation/abstract_file_store_write.h
+  s_5ef79065bc0326::t_3a577db68c217e 39-40,54,93-95,128,133,139,193,205-206,219-246,268-269
+src/paimon/core/operation/file_store_commit_impl_test.cpp
+  s_5ef79065bc0326::t_7f4dac22d86586 5336-5338,5340-5343,5358-5359,5372
+  s_5ef79065bc0326::t_a24d21915abe04 5390-5393
+  s_5ef79065bc0326::t_9a5bbc7c6e2426 5388-5389,5394-5408
+  s_5ef79065bc0326::t_9dab17863803f3 5339,5344-5345
+  s_5ef79065bc0326::t_82401cc0eed884 5386-5387
+  s_5ef79065bc0326::t_0d95d31ff45bd1 55,5311-5317,5323-5324,5330-5335,5346-5357,5360-5365,5368-5371,5373-5385
+  s_5ef79065bc0326::t_aa7da38ecce1d0 5409-5410
+  s_5ef79065bc0326::t_e109cb49ece189 5318-5322,5325-5329,5366-5367
+include/paimon/record_batch.h
+  s_5ef79065bc0326::t_0df410485cf6f4 136-141
+src/paimon/core/index/hash_bucket_assigner.cpp
+  s_5ef79065bc0326::t_3a577db68c217e 1-55,58-63,67-89,93-172
+  s_5ef79065bc0326::t_68a1a2b936d0f4 56-57,64-66,90-92
+src/paimon/core/table/file_store_table.cpp
+  s_5ef79065bc0326::t_947d33d2fc56d1 573-576,578-579
+include/paimon/write_context.h
+  s_5ef79065bc0326::t_3a577db68c217e 212-214
+src/paimon/common/defs.cpp
+  s_5ef79065bc0326::t_385eb05a8057eb 234-237
+src/paimon/core/index/dynamic_bucket_assigner_test.cpp
+  s_5ef79065bc0326::t_3a577db68c217e 1-152,154-484,489-492
+  s_5ef79065bc0326::t_a84f1e5ec17a2d 153
+  s_5ef79065bc0326::t_dfa1741061e277 485-488
+src/paimon/core/index/index_file_handler_test.cpp
+  s_5ef79065bc0326::t_a2417c7bf68171 352-387
+src/paimon/core/operation/file_store_commit_impl.cpp
+  s_5ef79065bc0326::t_d0836cc9eef717 49,708,1249-1253,1261-1268,1270-1283,1301,1305,1341-1350,1353-1375,1377-1412,1414,1421-1428
+  s_5ef79065bc0326::t_a0e3b331a4d6c3 1260,1269,1351-1352,1376
+  s_5ef79065bc0326::t_14ee83c8bb3112 86
+  s_5ef79065bc0326::t_74cbd47927147d 939-946,1254-1259,1284-1300,1302-1304,1306-1340,1575-1582,1596-1607,1632-1636,2001-2014
+  s_5ef79065bc0326::t_ed4a6762f8f974 1413,1415-1420
+  s_5ef79065bc0326::t_eead33f8d2cad5 1523,1528
+src/paimon/CMakeLists.txt
+  s_5ef79065bc0326::t_6d5efe815e4432 254,309-311,315-316
+  s_5ef79065bc0326::t_ddb7b3ab041776 912
+  s_5ef79065bc0326::t_aad34c10a33f96 944-945
+src/paimon/core/postpone/postpone_bucket_file_store_write.h
+  s_5ef79065bc0326::t_747ff0e19037e2 116-117
+include/paimon/defs.h
+  s_5ef79065bc0326::t_63ea4d51fe96e6 413-414
+  s_5ef79065bc0326::t_3a577db68c217e 114-117,403-412,415-420
+test/inte/dynamic_bucket_inte_test.cpp
+  s_5ef79065bc0326::t_c4516cd8b13e74 66,78-100,102-113,150,155-160,167-168,170-175,225,227,625-627,630,638-642,645,647-648,659,666-697,702-710,713,716-725,727,732-735,739-741,743,746-751,754-756,1006,1010-1021,1026-1039,1041-1046,1181,1233
+  s_5ef79065bc0326::t_e109cb49ece189 149,628-629,700-701,714-715,744-745,752-753,1040
+  s_5ef79065bc0326::t_68a1a2b936d0f4 862-864
+  s_5ef79065bc0326::t_51ee21fc9f25ed 41,414-415,1298-1299
+  s_5ef79065bc0326::t_50b9ed1ddf1128 389-393,408,411,417-422,426-427
+  s_5ef79065bc0326::t_f40fbe21f5faa9 728-731
+  s_5ef79065bc0326::t_4ba6a19ce0359d 736-737
+  s_5ef79065bc0326::t_ac63de8cc6fc63 101
+  s_5ef79065bc0326::t_3a577db68c217e 1-40,42-65,67-77,114-148,151-154,161-166,169,176-224,226,228-388,394-407,409-410,412-413,416,423-425,428-624,631-637,643-644,646,649-658,660-665,698-699,711-712,726,742,757-861,865-1005,1007-1009,1022-1025,1047-1180,1182-1232,1234-1297,1300-1352
+  s_5ef79065bc0326::t_178988982d88da 738
+src/paimon/core/table/primary_key_file_store_table.cpp
+  s_5ef79065bc0326::t_3a577db68c217e 37-39,43,127-128,135-143,192-223,259-260
+src/paimon/core/index/hash_index_file.cpp
+  s_5ef79065bc0326::t_3a577db68c217e 1-89,92-222
+  s_5ef79065bc0326::t_68a1a2b936d0f4 90-91
+src/paimon/core/index/partition_index.cpp
+  s_5ef79065bc0326::t_3a577db68c217e 1-139,150,152-180
+  s_5ef79065bc0326::t_68a1a2b936d0f4 140-149,151
+src/paimon/core/core_options_test.cpp
+  s_5ef79065bc0326::t_c4c4c63eef49c6 893-894,897-898,903
+  s_5ef79065bc0326::t_c83825ba2aed8e 870-892,895-896,899-900,904-905,908-909
+  s_5ef79065bc0326::t_bbbd37b2f485ec 906-907
+  s_5ef79065bc0326::t_d35a30c9f52b13 901-902
+src/paimon/core/index/simple_hash_bucket_assigner.h
+  s_5ef79065bc0326::t_3a577db68c217e 1-91
+src/paimon/core/index/hash_bucket_assigner.h
+  s_5ef79065bc0326::t_3a577db68c217e 1-89
+src/paimon/core/operation/file_store_write_test.cpp
+  s_5ef79065bc0326::t_fa8bb391c954b3 490
+src/paimon/core/index/partition_index.h
+  s_5ef79065bc0326::t_3a577db68c217e 1-92
+src/paimon/core/index/dynamic_bucket_index_maintainer.h
+  s_5ef79065bc0326::t_3a577db68c217e 1-52,59-94,97-101
+  s_5ef79065bc0326::t_821eb9617bd54e 53-58,95-96
+src/paimon/core/index/hash_index_file.h
+  s_5ef79065bc0326::t_3a577db68c217e 1-58
+src/paimon/core/manifest/index_manifest_file_handler.cpp
+  s_5ef79065bc0326::t_09d75dc15c1de5 31,359-360
+test/inte/scan_inte_test.cpp
+  s_5ef79065bc0326::t_009a8f8289bebb 1759-1768,1771-1777
+  s_5ef79065bc0326::t_bbbd37b2f485ec 1769-1770
+src/paimon/core/index/simple_hash_bucket_assigner.cpp
+  s_5ef79065bc0326::t_3a577db68c217e 1-157
+src/paimon/core/core_options.cpp
+  s_5ef79065bc0326::t_f2a881409a6eeb 445-448,551-584,1290-1304
+  s_5adc9e3ce721d7::t_1212708cd64fd7 1305
+test/inte/CMakeLists.txt
+  s_5ef79065bc0326::t_3273d607f3d149 39-45
+src/paimon/core/index/index_file_handler.cpp
+  s_5ef79065bc0326::t_f05289d885c458 25,88-111
+  s_5adc9e3ce721d7::t_c94df03d10d1e6 112
+src/paimon/core/bucket/bucket_id_calculator.cpp
+  s_5ef79065bc0326::t_3a577db68c217e 36,79-80,87-88,115,119-120
+src/paimon/core/bucket/binary_row_key_hasher.cpp
+  s_5ef79065bc0326::t_3a577db68c217e 1-262
+src/paimon/core/index/hash_index_file_test.cpp
+  s_5ef79065bc0326::t_c4846154098665 32,196
+  s_5ef79065bc0326::t_68a1a2b936d0f4 141-143,168-173
+  s_5ef79065bc0326::t_3a577db68c217e 1-31,33-140,144-153,162-167,174-195,197-215
+  s_5ef79065bc0326::t_481b67bf1eef87 154-161
+src/paimon/core/operation/write_restore.h
+  s_5ef79065bc0326::t_3922d7033794f3 46-47
+src/paimon/core/operation/append_only_file_store_write.cpp
+  s_5ef79065bc0326::t_6bac53bd48b113 111-112
+src/paimon/core/core_options.h
+  s_5ef79065bc0326::t_2182d6403979c6 89-90,92-95
+src/paimon/core/bucket/binary_row_key_hasher.h
+  s_5ef79065bc0326::t_3a577db68c217e 1-55
+docs/source/user_guide/write.rst
+  s_5ef79065bc0326::t_344495222fa01c 22-24,67-68,72-86,91-92,97-102,105-113,116,118-122,146-151,159-160,174-178
+  s_5ef79065bc0326::t_6dc6e161229e8c 87-90,132-145
+  s_5ef79065bc0326::t_844856042e935b 93-96,103-104,114-115,117,123-131,152-158
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "0a9c5a4dc562bdc7723393ab2f4be8b3a685d660",
+  "prompts": {},
+  "sessions": {
+    "s_5adc9e3ce721d7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a901-249b-7833-8445-867fa4bd0e66",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "s_5ef79065bc0326": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "add22ab2-0bb1-4d81-a84a-ad09ed2d6ba2",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": null
+    }
+  },
+  "trace_turns": {
+    "t_009a8f8289bebb": 1,
+    "t_09d75dc15c1de5": 1,
+    "t_0d95d31ff45bd1": 11,
+    "t_0df410485cf6f4": 1,
+    "t_14ee83c8bb3112": 7,
+    "t_178988982d88da": 11,
+    "t_18e67e818f7c3c": 11,
+    "t_2182d6403979c6": 1,
+    "t_2f5c5e97039371": 11,
+    "t_3273d607f3d149": 1,
+    "t_344495222fa01c": 1,
+    "t_385eb05a8057eb": 1,
+    "t_3922d7033794f3": 1,
+    "t_3a577db68c217e": 7,
+    "t_3f2978a61370e7": 9,
+    "t_481b67bf1eef87": 9,
+    "t_4ba6a19ce0359d": 11,
+    "t_4e427acbd31869": 1,
+    "t_50b9ed1ddf1128": 9,
+    "t_51ee21fc9f25ed": 8,
+    "t_55ee97a51d0675": 1,
+    "t_5b5c5557efa79d": 11,
+    "t_63ea4d51fe96e6": 11,
+    "t_68a1a2b936d0f4": 7,
+    "t_6bac53bd48b113": 1,
+    "t_6d5efe815e4432": 1,
+    "t_6dc6e161229e8c": 11,
+    "t_6e413a63207eff": 11,
+    "t_7175848c4e9317": 11,
+    "t_7372ba4a12b0f2": 11,
+    "t_747ff0e19037e2": 1,
+    "t_74cbd47927147d": 11,
+    "t_7f4dac22d86586": 11,
+    "t_821eb9617bd54e": 11,
+    "t_82401cc0eed884": 12,
+    "t_844856042e935b": 7,
+    "t_8c41b4731dfcdb": 8,
+    "t_9060feec20ee94": 1,
+    "t_947d33d2fc56d1": 1,
+    "t_9a5bbc7c6e2426": 12,
+    "t_9dab17863803f3": 11,
+    "t_9ffcb5a210d32e": 1,
+    "t_a0e3b331a4d6c3": 7,
+    "t_a2417c7bf68171": 1,
+    "t_a24d21915abe04": 12,
+    "t_a55eab4f58679b": 8,
+    "t_a84f1e5ec17a2d": 8,
+    "t_a951d6f42e9065": 8,
+    "t_aad34c10a33f96": 1,
+    "t_ac63de8cc6fc63": 11,
+    "t_acf688bb921112": 1,
+    "t_bbbd37b2f485ec": 1,
+    "t_c4516cd8b13e74": 11,
+    "t_c4846154098665": 8,
+    "t_c4c4c63eef49c6": 4,
+    "t_c83825ba2aed8e": 1,
+    "t_cd969c0e6f90fc": 11,
+    "t_d0836cc9eef717": 7,
+    "t_d35a30c9f52b13": 4,
+    "t_ddb7b3ab041776": 4,
+    "t_dfa1741061e277": 12,
+    "t_e109cb49ece189": 11,
+    "t_e3e1e7b37e8d79": 9,
+    "t_ed4a6762f8f974": 8,
+    "t_eead33f8d2cad5": 11,
+    "t_f05289d885c458": 1,
+    "t_f2a881409a6eeb": 1,
+    "t_f40fbe21f5faa9": 11,
+    "t_fa8bb391c954b3": 1
+  }
+}
