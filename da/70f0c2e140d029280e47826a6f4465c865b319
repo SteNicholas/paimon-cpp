@@ -1,0 +1,74 @@
+src/paimon/core/append/append_only_writer.cpp
+  s_f88172745a03a7::t_88b1fc3cd12c53 304,544-546
+  s_f88172745a03a7::t_e6bf6ad4bef49a 309-327,543,548-549
+  s_f88172745a03a7::t_8cfb4b75f5064d 288
+src/paimon/core/operation/append_only_file_store_write_test.cpp
+  s_f88172745a03a7::t_65727cacaab0f1 1583
+  s_f88172745a03a7::t_10ffae46c5710c 39,63,1496,1516-1518,1520,1533,1554,1569,1572-1574,1587-1608,1612-1641
+  s_f88172745a03a7::t_9aee665fadf3c1 1642-1644
+  s_f88172745a03a7::t_47727353754792 1497-1498
+  s_f88172745a03a7::t_a1b31d91b9308a 1525-1526,1551-1553
+  s_f88172745a03a7::t_4b19dc652003b4 1495,1499-1515,1519,1521-1524,1527-1532,1534-1550,1555-1568,1570-1571,1575-1582,1584-1586,1609-1611
+src/paimon/common/utils/linked_hash_map_test.cpp
+  s_f88172745a03a7::t_6f2b3717505e22 114-117
+  s_f88172745a03a7::t_e0fd4f0974694e 51,111,118
+  s_f88172745a03a7::t_9d47e388b01069 107-110,112-113
+src/paimon/core/append/append_only_writer.h
+  s_f88172745a03a7::t_2e6cd10b8f1e49 31,163,180-181
+docs/source/user_guide/commit.rst
+  s_f88172745a03a7::t_3ff952d6d258fc 29-31
+docs/source/user_guide/compaction.rst
+  s_f88172745a03a7::t_5a5af5edb42ca7 98-102
+src/paimon/core/append/append_only_writer_test.cpp
+  s_f88172745a03a7::t_93c866b407db4b 328-342,677-679,681-684,787-791,813-814,818-819,822-823,827-828,830-832
+  s_f88172745a03a7::t_47727353754792 668-669
+  s_f88172745a03a7::t_499c9dbf0e21dd 777-778
+  s_f88172745a03a7::t_527b4d69553663 667,680,688,706-707,709-715,721,724-726,738,741,745,747,772
+  s_f88172745a03a7::t_24e7f6fb33341e 730-731,737,739,771,773,785-786,792,800-802,812,815-817,820-821,824,826,829
+  s_f88172745a03a7::t_e4f3eb4aadc3b7 60-61,63-64,66,666,670-676,685-687,689-705,708,716-720,722-723,727-729,732-736,740,742-744,746,748-758,761-770,774-776
+  s_f88172745a03a7::t_a1b31d91b9308a 793-797
+  s_f88172745a03a7::t_80388aee407b45 759-760
+src/paimon/common/utils/linked_hash_map.h
+  s_f88172745a03a7::t_cff6cac81ce54d 150-158
+  s_f88172745a03a7::t_307ea0cef2d2be 75-79
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "da70f0c2e140d029280e47826a6f4465c865b319",
+  "prompts": {},
+  "sessions": {
+    "s_f88172745a03a7": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "b2e4b8a2-aaa7-4b6a-a377-73d8c35f7ecd",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": null
+    }
+  },
+  "trace_turns": {
+    "t_10ffae46c5710c": 20,
+    "t_24e7f6fb33341e": 4,
+    "t_2e6cd10b8f1e49": 2,
+    "t_307ea0cef2d2be": 2,
+    "t_3ff952d6d258fc": 20,
+    "t_47727353754792": 20,
+    "t_4b19dc652003b4": 4,
+    "t_527b4d69553663": 20,
+    "t_5a5af5edb42ca7": 20,
+    "t_65727cacaab0f1": 5,
+    "t_6f2b3717505e22": 4,
+    "t_80388aee407b45": 3,
+    "t_88b1fc3cd12c53": 4,
+    "t_8cfb4b75f5064d": 20,
+    "t_93c866b407db4b": 7,
+    "t_9aee665fadf3c1": 2,
+    "t_9d47e388b01069": 2,
+    "t_a1b31d91b9308a": 4,
+    "t_cff6cac81ce54d": 20,
+    "t_e0fd4f0974694e": 20,
+    "t_e4f3eb4aadc3b7": 2,
+    "t_e6bf6ad4bef49a": 2
+  }
+}

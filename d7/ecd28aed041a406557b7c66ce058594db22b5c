@@ -1,0 +1,40 @@
+src/paimon/core/operation/append_only_file_store_write_test.cpp
+  s_f88172745a03a7::t_9aee665fadf3c1 1493-1568
+src/paimon/core/append/append_only_writer_test.cpp
+  s_f88172745a03a7::t_80388aee407b45 752-753
+  s_f88172745a03a7::t_e4f3eb4aadc3b7 60-61,63-64,66,651-751,754-768
+  s_f88172745a03a7::t_499c9dbf0e21dd 769-770
+src/paimon/core/append/append_only_writer.h
+  s_f88172745a03a7::t_2e6cd10b8f1e49 31,163,180-181
+src/paimon/common/utils/linked_hash_map_test.cpp
+  s_f88172745a03a7::t_9d47e388b01069 106-111
+src/paimon/common/utils/linked_hash_map.h
+  s_f88172745a03a7::t_307ea0cef2d2be 75-79
+src/paimon/core/append/append_only_writer.cpp
+  s_f88172745a03a7::t_e6bf6ad4bef49a 288-298,314,319-337,554,561-562
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "d7ecd28aed041a406557b7c66ce058594db22b5c",
+  "prompts": {},
+  "sessions": {
+    "s_f88172745a03a7": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "b2e4b8a2-aaa7-4b6a-a377-73d8c35f7ecd",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    }
+  },
+  "trace_turns": {
+    "t_2e6cd10b8f1e49": 2,
+    "t_307ea0cef2d2be": 2,
+    "t_80388aee407b45": 3,
+    "t_9aee665fadf3c1": 2,
+    "t_9d47e388b01069": 2,
+    "t_e4f3eb4aadc3b7": 2,
+    "t_e6bf6ad4bef49a": 2
+  }
+}

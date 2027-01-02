@@ -1,0 +1,172 @@
+src/paimon/core/operation/file_store_commit_impl_test.cpp
+  s_5ef79065bc0326::t_3de869a768effc 5366,5408,5412,5419-5428
+  s_5ef79065bc0326::t_ca87d7aa75af03 55,5311-5365,5367-5407,5409-5411,5413-5418,5429-5430
+src/paimon/core/operation/commit/manifest_entry_changes.h
+  s_5ef79065bc0326::t_e09772d81f2b3d 77
+  s_5ef79065bc0326::t_f4d668a194bb44 26
+  s_5ef79065bc0326::t_21d6148d2f1cec 64-73,75-76,78
+src/paimon/core/operation/commit/manifest_entry_changes.cpp
+  s_5ef79065bc0326::t_302b5a8f93d626 43,47,58,60-62,66-71
+  s_5ef79065bc0326::t_d531e06820e352 27,72-75
+src/paimon/core/operation/file_store_commit_impl.cpp
+  s_5ef79065bc0326::t_5b15ca123fa12c 947,963-964,1121-1124,1129-1130,1139-1142,1184-1185,1260-1549,1644,1647-1650,1652,1712-1717,1742-1746,2111-2118,2126,2128-2129
+  s_5ef79065bc0326::t_a2fd1d8aae04cd 944-946
+  s_5ef79065bc0326::t_d08724b37aba86 962
+  s_5ef79065bc0326::t_32aa6532a0e756 2119-2121,2123-2125
+  s_5ef79065bc0326::t_075fd5b2f41cf6 2127
+test/inte/dynamic_bucket_inte_test.cpp
+  s_5ef79065bc0326::t_631d1a2ef5b423 679,683,1193-1195,1198-1202,1213-1215,1221-1222,1245-1246,1254-1256,1406,1458,1473,1520
+  s_5ef79065bc0326::t_d1973f8bdf64f0 96,104,135,159,174,192,195,209,234,245-246,257,261-277,312,329,616,1369,1421,1452,1488
+  s_5ef79065bc0326::t_e156c12916e6de 81,85,90,98,106,122,144,162,177,197,259,314,321,331,343,378-615,617,625,680-682,684-1192,1196-1197,1203-1212,1216-1220,1223-1244,1247-1253,1257-1261,1335,1381,1383,1433,1494,1534
+  s_abc589c36407be::t_4c649d8837c92b 1-80,82-84,86-89,91-95,97,99-103,105,107-121,123-134,136-143,145-158,160-161,163-173,175-176,178-191,193-194,196,198-208,210-233,235-244,247-256,258,260,278-311,313,315-320,322-328,330,332-342,344-377,618-624,626-678,1262-1334,1336-1368,1370-1380,1382,1384-1405,1407-1420,1422-1432,1434-1451,1453-1457,1459-1472,1474-1487,1489-1493,1495-1519,1521-1533,1535-1537
+docs/source/user_guide/write.rst
+  s_5ef79065bc0326::t_d093a8c32018f1 134-136
+  s_5ef79065bc0326::t_e3ff5de862e719 128-133,137-154
+  s_abc589c36407be::t_0a83fe5c5dc791 22-24,67-68,72-127,155-179,193-197
+include/paimon/write_context.h
+  s_5ef79065bc0326::t_2b10e982ee4dbe 214-217
+  s_5ef79065bc0326::t_c370d487555582 212-213
+src/paimon/core/operation/file_store_commit_impl.h
+  s_5ef79065bc0326::t_5b216f95ebac97 213-215,223-226,238-247,297-309
+  s_5ef79065bc0326::t_68f143effa8af4 212,310-311
+include/paimon/defs.h
+  s_5ef79065bc0326::t_0d7ec58c4653d3 114-117,403-420
+src/paimon/common/defs.cpp
+  s_5adc9e3ce721d7::t_7ebb769a3b61c0 234-237
+src/paimon/core/bucket/binary_row_key_hasher.cpp
+  s_5ef79065bc0326::t_af06518151bfd4 1-262
+src/paimon/core/bucket/binary_row_key_hasher.h
+  s_5ef79065bc0326::t_ce4dc0e281c619 1-55
+src/paimon/core/bucket/binary_row_key_hasher_test.cpp
+  s_b885673fe1173e::t_70fac7fcac9040 1-173
+src/paimon/core/bucket/bucket_id_calculator.cpp
+  s_5ef79065bc0326::t_6efcb45ae9206a 36,79-80,87-88,115,119-120
+src/paimon/core/core_options.cpp
+  s_5adc9e3ce721d7::t_3d364ec083d25a 445-448,551-584,1290-1305
+src/paimon/core/core_options.h
+  s_5adc9e3ce721d7::t_718452e15512c4 89-90,92-95
+src/paimon/core/core_options_test.cpp
+  s_5ef79065bc0326::t_9dd2a8f305c445 870-909
+src/paimon/core/index/bucket_assigner.h
+  s_b885673fe1173e::t_64aa1df69b3c74 1-59
+src/paimon/core/index/dynamic_bucket_index_maintainer.cpp
+  s_5ef79065bc0326::t_3ace03a8851ea1 1-94
+src/paimon/core/index/dynamic_bucket_index_maintainer.h
+  s_5ef79065bc0326::t_6c4908fe061313 1-101
+src/paimon/core/index/hash_bucket_assigner.cpp
+  s_5ef79065bc0326::t_f09be88dc6c605 1-170
+src/paimon/core/index/hash_bucket_assigner.h
+  s_5ef79065bc0326::t_4339c5d0da41ad 1-89
+src/paimon/core/index/hash_index_file.cpp
+  s_5ef79065bc0326::t_8337a8e14f589d 1-222
+src/paimon/core/index/hash_index_file.h
+  s_5ef79065bc0326::t_7e37b56106e197 1-58
+src/paimon/core/index/hash_index_file_test.cpp
+  s_abc589c36407be::t_031f31f51f6cc9 1-215
+src/paimon/core/index/index_file_handler.cpp
+  s_5adc9e3ce721d7::t_49f389abb8825f 25,88-112
+src/paimon/core/index/index_file_handler.h
+  s_5ef79065bc0326::t_2bd76f428e6487 32,72-81,98-104
+src/paimon/core/index/partition_index.cpp
+  s_5ef79065bc0326::t_37eb9ac1f10326 1-180
+src/paimon/core/index/partition_index.h
+  s_5ef79065bc0326::t_e49b5e19182b5f 1-92
+src/paimon/core/index/simple_hash_bucket_assigner.cpp
+  s_5ef79065bc0326::t_f38fddac98e2b1 1-157
+src/paimon/core/index/simple_hash_bucket_assigner.h
+  s_5ef79065bc0326::t_062106bd373615 1-91
+src/paimon/core/manifest/index_manifest_file_handler.cpp
+  s_5adc9e3ce721d7::t_a1ea079ad05f7c 31,359-360
+src/paimon/core/operation/abstract_file_store_write.cpp
+  s_5ef79065bc0326::t_8bbc0617c230f9 27-30,34-38,74-75,83,95-96,129,132-133,141,149-156,176-180,185-346,348-349,356-361,394,398-406,415,453-478,486-492,495,497-525,527-534,559-560,565,567-571,589-594,609-612,628-635,861-881,938-944,958-959,980-985,992-993,1011-1016,1045,1049-1051,1055
+src/paimon/core/operation/abstract_file_store_write.h
+  s_5ef79065bc0326::t_685de0aa038ca6 39-40,54,93-95,128,133,139,193,205-206,219-246,268-269
+src/paimon/core/operation/append_only_file_store_write.cpp
+  s_abc589c36407be::t_87cf814bb2a5c8 111-112
+src/paimon/core/operation/file_store_write_test.cpp
+  s_5adc9e3ce721d7::t_0bac86bb6c3bc3 490
+src/paimon/core/operation/file_system_write_restore.h
+  s_5ef79065bc0326::t_1d9e2d9d37d22f 45-46,49-50,63-64,67-72,84-97,100-103,122-123,130
+src/paimon/core/operation/key_value_file_store_write.cpp
+  s_5ef79065bc0326::t_afafb82ce1f480 67-68,83-85
+src/paimon/core/operation/key_value_file_store_write.h
+  s_5ef79065bc0326::t_06791e5468b3ba 63-65
+src/paimon/core/operation/write_restore.h
+  s_b885673fe1173e::t_68b31fb5d2c0c8 46-47
+src/paimon/core/table/file_store_table.cpp
+  s_5adc9e3ce721d7::t_a1a0283a731513 573-576,578-579
+src/paimon/core/table/primary_key_file_store_table.cpp
+  s_5ef79065bc0326::t_efd01bc4cc066b 37-39,43,127-128,135-143,192-223,259-260
+src/paimon/core/table/sink/commit_message.cpp
+  s_5ef79065bc0326::t_856a1981981607 71,74-75
+src/paimon/core/table/sink/commit_message_impl.h
+  s_5ef79065bc0326::t_a46e043352c3b6 34-42,58-65,107-108
+test/inte/CMakeLists.txt
+  s_22a09df2b0b1d7::t_1955e4024b75e5 39-45
+test/inte/scan_inte_test.cpp
+  s_5ef79065bc0326::t_9080e356930df9 1759-1777
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "8bd50204fe681b0a96f676fab983e33783a019bb",
+  "prompts": {},
+  "sessions": {
+    "s_22a09df2b0b1d7": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "c90d8d3f-96dc-43a9-8ee6-d60cd6fd0709",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "s_5adc9e3ce721d7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a901-249b-7833-8445-867fa4bd0e66",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "s_5ef79065bc0326": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "add22ab2-0bb1-4d81-a84a-ad09ed2d6ba2",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "s_abc589c36407be": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "240e7127-a529-42ef-996d-51efa187c74a",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "s_b885673fe1173e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a201-69ef-7e43-8581-97b18ca1f24a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    }
+  },
+  "trace_turns": {
+    "t_2b10e982ee4dbe": 18,
+    "t_302b5a8f93d626": 18,
+    "t_351adbab04a4af": 18,
+    "t_3de869a768effc": 18,
+    "t_430899f3e6b1c0": 18,
+    "t_5b15ca123fa12c": 18,
+    "t_5b216f95ebac97": 18,
+    "t_631d1a2ef5b423": 18,
+    "t_d093a8c32018f1": 18,
+    "t_d1973f8bdf64f0": 18,
+    "t_e09772d81f2b3d": 18,
+    "t_e156c12916e6de": 18,
+    "t_e3ff5de862e719": 18,
+    "t_f4d668a194bb44": 18
+  }
+}

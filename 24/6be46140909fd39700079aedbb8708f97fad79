@@ -1,0 +1,116 @@
+docs/source/user_guide/write.rst
+  h_c2741d62aa4e6d 22-24,67-68,72-183,197-201
+include/paimon/defs.h
+  h_c2741d62aa4e6d 114-117,403-422
+include/paimon/record_batch.h
+  h_c2741d62aa4e6d 136-144
+include/paimon/write_context.h
+  h_c2741d62aa4e6d 212-217
+src/paimon/CMakeLists.txt
+  h_c2741d62aa4e6d 254,309-311,315-316,912,944-945
+src/paimon/common/defs.cpp
+  h_c2741d62aa4e6d 236-239
+src/paimon/core/bucket/binary_row_key_hasher.cpp
+  h_c2741d62aa4e6d 1-262
+src/paimon/core/bucket/binary_row_key_hasher.h
+  h_c2741d62aa4e6d 1-55
+src/paimon/core/bucket/binary_row_key_hasher_test.cpp
+  h_c2741d62aa4e6d 1-173
+src/paimon/core/bucket/bucket_id_calculator.cpp
+  h_c2741d62aa4e6d 36,79-80,87-88,115,119-120
+src/paimon/core/core_options.cpp
+  h_c2741d62aa4e6d 445-448,552-585,1294-1309
+src/paimon/core/core_options.h
+  h_c2741d62aa4e6d 89-90,92-95
+src/paimon/core/core_options_test.cpp
+  h_c2741d62aa4e6d 873-912
+src/paimon/core/index/bucket_assigner.h
+  h_c2741d62aa4e6d 1-59
+src/paimon/core/index/dynamic_bucket_assigner_test.cpp
+  h_c2741d62aa4e6d 1-492
+src/paimon/core/index/dynamic_bucket_index_maintainer.cpp
+  h_c2741d62aa4e6d 1-94
+src/paimon/core/index/dynamic_bucket_index_maintainer.h
+  h_c2741d62aa4e6d 1-101
+src/paimon/core/index/hash_bucket_assigner.cpp
+  h_c2741d62aa4e6d 1-170
+src/paimon/core/index/hash_bucket_assigner.h
+  h_c2741d62aa4e6d 1-89
+src/paimon/core/index/hash_index_file.cpp
+  h_c2741d62aa4e6d 1-222
+src/paimon/core/index/hash_index_file.h
+  h_c2741d62aa4e6d 1-58
+src/paimon/core/index/hash_index_file_test.cpp
+  h_c2741d62aa4e6d 1-215
+src/paimon/core/index/index_file_handler.cpp
+  h_c2741d62aa4e6d 25,88-112
+src/paimon/core/index/index_file_handler.h
+  h_c2741d62aa4e6d 32,72-81,98-104
+src/paimon/core/index/index_file_handler_test.cpp
+  h_c2741d62aa4e6d 352-387
+src/paimon/core/index/partition_index.cpp
+  h_c2741d62aa4e6d 1-180
+src/paimon/core/index/partition_index.h
+  h_c2741d62aa4e6d 1-92
+src/paimon/core/index/simple_hash_bucket_assigner.cpp
+  h_c2741d62aa4e6d 1-157
+src/paimon/core/index/simple_hash_bucket_assigner.h
+  h_c2741d62aa4e6d 1-91
+src/paimon/core/manifest/index_manifest_file_handler.cpp
+  h_c2741d62aa4e6d 31,359-360
+src/paimon/core/operation/abstract_file_store_write.cpp
+  h_c2741d62aa4e6d 27-30,34-38,74-75,83,95-96,129,132-133,141,149-156,176-180,185-358,360-361,368-374,407-410,414-422,431,469-494,502-508,511,513-541,543-550,575-576,581,583-587,605-610,625-628,644-651,877-897,954-960,974-975,996-1001,1008-1009,1027-1032,1061,1065-1067,1071
+src/paimon/core/operation/abstract_file_store_write.h
+  h_c2741d62aa4e6d 39-40,54,93-95,128,133,139,193,205-206,219-248,270-271
+src/paimon/core/operation/append_only_file_store_write.cpp
+  h_c2741d62aa4e6d 111-112
+src/paimon/core/operation/commit/manifest_entry_changes.cpp
+  h_c2741d62aa4e6d 27,43,47,58,60-62,66-75
+src/paimon/core/operation/commit/manifest_entry_changes.h
+  h_c2741d62aa4e6d 26,64-73,75-81
+src/paimon/core/operation/file_store_commit_impl.cpp
+  h_c2741d62aa4e6d 49,86,708,939-947,962-964,1121-1124,1129-1130,1139-1142,1184-1185,1260-1550,1645,1648-1651,1653,1713-1718,1743-1747,2112-2130
+src/paimon/core/operation/file_store_commit_impl.h
+  h_c2741d62aa4e6d 212-215,223-226,238-247,297-311
+src/paimon/core/operation/file_store_commit_impl_test.cpp
+  h_c2741d62aa4e6d 55,5311-5430
+src/paimon/core/operation/file_store_write_test.cpp
+  h_c2741d62aa4e6d 490
+src/paimon/core/operation/file_system_write_restore.h
+  h_c2741d62aa4e6d 45-46,49-50,63-64,67-72,84-97,100-103,122-123,130
+src/paimon/core/operation/file_system_write_restore_test.cpp
+  h_c2741d62aa4e6d 51-53,87,102,143,159,170-206
+src/paimon/core/operation/key_value_file_store_write.cpp
+  h_c2741d62aa4e6d 67-68,83-85
+src/paimon/core/operation/key_value_file_store_write.h
+  h_c2741d62aa4e6d 63-65
+src/paimon/core/operation/write_restore.h
+  h_c2741d62aa4e6d 46-47
+src/paimon/core/postpone/postpone_bucket_file_store_write.h
+  h_c2741d62aa4e6d 116-117
+src/paimon/core/table/file_store_table.cpp
+  h_c2741d62aa4e6d 573-576,578-579
+src/paimon/core/table/primary_key_file_store_table.cpp
+  h_c2741d62aa4e6d 37-39,43,127-128,135-143,192-223,259-260
+src/paimon/core/table/sink/commit_message.cpp
+  h_c2741d62aa4e6d 71,74-75
+src/paimon/core/table/sink/commit_message_impl.h
+  h_c2741d62aa4e6d 34-42,58-65,107-108
+test/inte/CMakeLists.txt
+  h_c2741d62aa4e6d 39-45
+test/inte/dynamic_bucket_inte_test.cpp
+  h_c2741d62aa4e6d 1-1585
+test/inte/scan_inte_test.cpp
+  h_c2741d62aa4e6d 1759-1777
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "246be46140909fd39700079aedbb8708f97fad79",
+  "prompts": {},
+  "humans": {
+    "h_c2741d62aa4e6d": {
+      "author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    }
+  }
+}

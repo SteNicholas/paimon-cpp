@@ -1,0 +1,106 @@
+src/paimon/core/operation/key_value_file_store_write.cpp
+  s_5ef79065bc0326::t_521e6e52a2cd1a 82
+  s_5ef79065bc0326::t_5ffc0098559054 83-84
+src/paimon/core/bucket/bucket_assigner.cpp
+  s_5ef79065bc0326::t_679dfabf157a72 1-284
+src/paimon/core/operation/append_only_file_store_write.cpp
+  s_5ef79065bc0326::t_74d67155afc4c6 109-114
+src/paimon/core/table/file_store_table.h
+  s_5ef79065bc0326::t_ed234359d94022 41,111-114
+  s_5ef79065bc0326::t_f3301832c6c194 115
+src/paimon/core/index/dynamic_bucket_assigner_test.cpp
+  s_5ef79065bc0326::t_74d67155afc4c6 558-563,573-577,612-613
+  s_5ef79065bc0326::t_fcd9d8015ea9ac 29-557,564-572,578-611,614-677
+  s_5ef79065bc0326::t_7b44d520ecbbb6 1-28,678-679
+include/paimon/defs.h
+  s_5ef79065bc0326::t_60fe80d6786a68 409-420
+  s_5ef79065bc0326::t_b51b8695831c71 406-408
+  s_5ef79065bc0326::t_c38f4435788b90 421-422
+src/paimon/core/postpone/postpone_bucket_file_store_write.h
+  s_5ef79065bc0326::t_74d67155afc4c6 113-119
+src/paimon/core/index/simple_hash_bucket_assigner.h
+  s_5ef79065bc0326::t_dc21c62d9b4979 30-42
+  s_5ef79065bc0326::t_01c2f6005c92ea 27-29
+  s_5ef79065bc0326::t_3d0fd1de7286b1 43-45
+docs/source/user_guide/write.rst
+  s_5ef79065bc0326::t_c80d256a8eadaf 93-189,203-206
+  s_5ef79065bc0326::t_4d30661998073b 90-92
+src/paimon/core/table/file_store_table.cpp
+  s_5ef79065bc0326::t_5b73e656726802 33,55,57,59,531-593,598-605,609-619
+  s_5ef79065bc0326::t_f38f9915df7d0c 594-597,606-608
+  s_5ef79065bc0326::t_3503dc3e62eb88 620-621
+include/paimon/bucket/bucket_assigner.h
+  s_5ef79065bc0326::t_b80bd3f9b38d8c 1-138
+test/inte/dynamic_bucket_inte_test.cpp
+  s_5ef79065bc0326::t_b73c0c77206cd3 34-227,236-239,250-252
+  s_5ef79065bc0326::t_74d67155afc4c6 437-438,446-451,893-902,1057-1058,1120-1121,1442-1443,1494-1495,1563-1568,1623-1626
+  s_5ef79065bc0326::t_dcb772a1856eba 228,240,243,258,261,263,275,293,296,299-300,310-312,321,323,325,333,339-340,342,378,380,387,395,397,409,421-424,426,968,972-973,975,989-1054,1063-1117,1133,1135-1438,1457-1490,1508-1557,1589-1590,1596-1597,1601-1604,1614-1621,1636-1770,1784
+  s_5ef79065bc0326::t_a42ee667bcd1e2 1780-1781
+  s_5ef79065bc0326::t_ee1902aa4c3ef0 430-431,441,454-887,912-949
+  s_5ef79065bc0326::t_7398d4b15c3fd2 1771-1779,1782-1783
+  s_5ef79065bc0326::t_9e727273aec7fc 1-33,229-235,241-242,244-249,253-257,259-260,262,264-274,276-292,294-295,297-298,301-309,313-320,322,324,326-332,334-338,341,343-377,379,381-386,388-394,396,398-408,410-420,425,427-429,432-436,439-440,442-445,452-453,888-892,903-911,950-967,969-971,974,976-988,1055-1056,1059-1062,1118-1119,1122-1132,1134,1439-1441,1444-1456,1491-1493,1496-1507,1558-1562,1569-1588,1591-1595,1598-1600,1605-1613,1622,1627-1635,1785-1786
+src/paimon/core/table/primary_key_file_store_table.cpp
+  s_5ef79065bc0326::t_188000f1c6d62d 240
+  s_5ef79065bc0326::t_ced9e1dacb2030 239
+include/paimon/record_batch.h
+  s_5ef79065bc0326::t_f8588b7f977b90 137-143
+  s_5ef79065bc0326::t_d4ee2c492b943c 136
+src/paimon/core/index/internal_bucket_assigner.h
+  s_5ef79065bc0326::t_5ae71828ec9a7c 23,32-35,46-51
+  s_5ef79065bc0326::t_1aea670830b850 1-22,24-31,36-45,52-53
+src/paimon/CMakeLists.txt
+  s_5ef79065bc0326::t_fd77b6f826cceb 253
+src/paimon/core/operation/abstract_file_store_write.cpp
+  s_5ef79065bc0326::t_b704364d977dc0 148-156,176-180,185-219
+  s_5ef79065bc0326::t_0fdf2dce448c8c 146-147
+  s_5ef79065bc0326::t_03b2bef419d8c0 220-222
+src/paimon/core/index/hash_bucket_assigner.h
+  s_5ef79065bc0326::t_8fe715c16d0ed5 42
+  s_5ef79065bc0326::t_74d67155afc4c6 30
+  s_5ef79065bc0326::t_486f2d87ce029c 1-29,31-41,43-89
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "bbed9b21128f426d799c342df609c4a60a4d4ace",
+  "prompts": {},
+  "sessions": {
+    "s_5ef79065bc0326": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "add22ab2-0bb1-4d81-a84a-ad09ed2d6ba2",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "子懿 <ziyi.jxf@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_188000f1c6d62d": 38,
+    "t_1aea670830b850": 38,
+    "t_4130513aba4d72": 38,
+    "t_521e6e52a2cd1a": 38,
+    "t_5ae71828ec9a7c": 38,
+    "t_5b73e656726802": 38,
+    "t_60fe80d6786a68": 38,
+    "t_61ea6306ee5935": 38,
+    "t_679dfabf157a72": 38,
+    "t_7398d4b15c3fd2": 38,
+    "t_74d67155afc4c6": 38,
+    "t_8fe715c16d0ed5": 38,
+    "t_95fa134174c96d": 38,
+    "t_a42ee667bcd1e2": 38,
+    "t_b704364d977dc0": 38,
+    "t_b73c0c77206cd3": 38,
+    "t_b80bd3f9b38d8c": 38,
+    "t_c80d256a8eadaf": 38,
+    "t_dc21c62d9b4979": 38,
+    "t_dcb772a1856eba": 38,
+    "t_dcea6d6fbe5b6d": 38,
+    "t_ed234359d94022": 38,
+    "t_ee1902aa4c3ef0": 38,
+    "t_f38f9915df7d0c": 38,
+    "t_f8588b7f977b90": 38,
+    "t_fcd9d8015ea9ac": 38,
+    "t_fd77b6f826cceb": 38
+  }
+}

@@ -1,0 +1,56 @@
+include/paimon/table/source/full_text_search_builder.h
+  s_f88172745a03a7::t_1c23c737050768 120-121
+docs/source/user_guide/global_index.rst
+  s_f88172745a03a7::t_76a37e1c53997d 375-376
+src/paimon/core/index/pk/primary_key_index_definitions_test.cpp
+  s_f88172745a03a7::t_954fb6f86164bb 217-222,239-242,250-251,280-285,308-309,312-315,321-324,356-359
+  s_f88172745a03a7::t_a8e66b211e4b6f 216,223-238,243-249,252-279,286-307,310-311,316-320,325-355,360-364
+src/paimon/common/defs.cpp
+  s_f88172745a03a7::t_d014ca2ebae30c 191
+src/paimon/core/table/source/full_text_search_builder.cpp
+  s_f88172745a03a7::t_d942ee1f755a9c 120,123
+src/paimon/core/index/pk/primary_key_index_definitions.cpp
+  s_f88172745a03a7::t_954fb6f86164bb 185-187
+  s_f88172745a03a7::t_124ab9ba06fa38 27
+  s_f88172745a03a7::t_c20c748eadae78 44,47-48,50,53-75,162,172,177-184,188-245,255-256,260,295-296,299,305-308
+  s_f88172745a03a7::t_f055a5dfbf560f 309
+src/paimon/core/index/pk/primary_key_index_definitions.h
+  s_f88172745a03a7::t_761752a03b9459 36-39,42-45
+  s_f88172745a03a7::t_dfa7ed4f024709 46
+docs/source/user_guide/primary_key_global_index.rst
+  s_f88172745a03a7::t_f11c99e8c62d10 83-88
+include/paimon/defs.h
+  s_f88172745a03a7::t_8f17e8737fc0c5 740-745
+src/paimon/core/table/source/data_evolution_full_text_read_test.cpp
+  s_f88172745a03a7::t_6bc626988fd66d 989-1012
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "95dfc8cd50f675ca07efd1b1f572e792ee452278",
+  "prompts": {},
+  "sessions": {
+    "s_f88172745a03a7": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "b2e4b8a2-aaa7-4b6a-a377-73d8c35f7ecd",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    }
+  },
+  "trace_turns": {
+    "t_124ab9ba06fa38": 13,
+    "t_1c23c737050768": 13,
+    "t_6bc626988fd66d": 13,
+    "t_761752a03b9459": 13,
+    "t_76a37e1c53997d": 13,
+    "t_8f17e8737fc0c5": 13,
+    "t_954fb6f86164bb": 13,
+    "t_a8e66b211e4b6f": 13,
+    "t_c20c748eadae78": 13,
+    "t_d014ca2ebae30c": 13,
+    "t_d942ee1f755a9c": 13,
+    "t_f11c99e8c62d10": 13
+  }
+}

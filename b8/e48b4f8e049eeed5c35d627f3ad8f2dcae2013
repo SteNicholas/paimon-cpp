@@ -1,0 +1,53 @@
+src/paimon/common/utils/linked_hash_map_test.cpp
+  s_f88172745a03a7::t_6f2b3717505e22 112-115
+  s_f88172745a03a7::t_9d47e388b01069 106-111
+src/paimon/common/utils/linked_hash_map.h
+  s_f88172745a03a7::t_307ea0cef2d2be 75-79
+src/paimon/core/append/append_only_writer.cpp
+  s_f88172745a03a7::t_88b1fc3cd12c53 314,554-556
+  s_f88172745a03a7::t_e6bf6ad4bef49a 288-298,319-337,553,558-559
+src/paimon/core/append/append_only_writer.h
+  s_f88172745a03a7::t_2e6cd10b8f1e49 31,163,180-181
+src/paimon/core/operation/append_only_file_store_write_test.cpp
+  s_f88172745a03a7::t_4b19dc652003b4 1493-1523,1526-1549,1554-1579,1581-1593
+  s_f88172745a03a7::t_a1b31d91b9308a 1524-1525,1550-1553
+  s_f88172745a03a7::t_65727cacaab0f1 1580
+  s_f88172745a03a7::t_9aee665fadf3c1 1594-1596
+src/paimon/core/append/append_only_writer_test.cpp
+  s_f88172745a03a7::t_e4f3eb4aadc3b7 60-61,63-64,66,651-677,681-683,685-707,711-725,728-732,736-742,744-754,757-766,770-772
+  s_f88172745a03a7::t_499c9dbf0e21dd 773-774
+  s_f88172745a03a7::t_80388aee407b45 755-756
+  s_f88172745a03a7::t_a1b31d91b9308a 800-804
+  s_f88172745a03a7::t_24e7f6fb33341e 678-680,684,708-710,726-727,733-735,743,767-769,781,783-799,807-809,819-828,830-833
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "b8e48b4f8e049eeed5c35d627f3ad8f2dcae2013",
+  "prompts": {},
+  "sessions": {
+    "s_f88172745a03a7": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "b2e4b8a2-aaa7-4b6a-a377-73d8c35f7ecd",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": null
+    }
+  },
+  "trace_turns": {
+    "t_24e7f6fb33341e": 4,
+    "t_2e6cd10b8f1e49": 2,
+    "t_307ea0cef2d2be": 2,
+    "t_4b19dc652003b4": 4,
+    "t_65727cacaab0f1": 5,
+    "t_6f2b3717505e22": 4,
+    "t_80388aee407b45": 3,
+    "t_88b1fc3cd12c53": 4,
+    "t_9aee665fadf3c1": 2,
+    "t_9d47e388b01069": 2,
+    "t_a1b31d91b9308a": 4,
+    "t_e4f3eb4aadc3b7": 2,
+    "t_e6bf6ad4bef49a": 2
+  }
+}

@@ -1,0 +1,64 @@
+docs/source/user_guide/primary_key_global_index.rst
+  s_f88172745a03a7::t_f11c99e8c62d10 83-88
+include/paimon/table/source/full_text_search_builder.h
+  s_f88172745a03a7::t_1c23c737050768 120-121
+src/paimon/core/index/pk/primary_key_index_definitions_test.cpp
+  s_f88172745a03a7::t_a8e66b211e4b6f 216,223-238,243-249,252-274,281-285,292-299,319-332,335-336,341-345,350-380,385-389
+  s_f88172745a03a7::t_954fb6f86164bb 217-222,239-242,250-251,286-291,333-334,337-340,346-349,381-384
+  s_f88172745a03a7::t_b5229c6caf3e33 312-314
+  s_f88172745a03a7::t_8db847cd19e294 275-280,300-311,315-318
+src/paimon/core/index/pk/primary_key_index_definitions.cpp
+  s_f88172745a03a7::t_124ab9ba06fa38 27
+  s_f88172745a03a7::t_c20c748eadae78 44,47-48,50,53-75,214,216,227-228,232,267-268,271,277-280
+  s_f88172745a03a7::t_c4ddc48dd64e1f 122-124,126-127,148-156,160,166-171,173,175-190,198,205
+  s_f88172745a03a7::t_f055a5dfbf560f 281
+  s_f88172745a03a7::t_e76dadb9d9e213 194-197,199-204,206-213,215,217
+src/paimon/core/index/pk/primary_key_index_definitions.h
+  s_f88172745a03a7::t_761752a03b9459 36-39,42-45
+  s_f88172745a03a7::t_dfa7ed4f024709 46
+src/paimon/core/table/source/full_text_search_builder.cpp
+  s_f88172745a03a7::t_d942ee1f755a9c 120,123
+src/paimon/common/defs.cpp
+  s_f88172745a03a7::t_d014ca2ebae30c 191
+src/paimon/core/table/source/data_evolution_full_text_read_test.cpp
+  s_f88172745a03a7::t_6bc626988fd66d 989-1012
+  s_f88172745a03a7::t_4362002107f446 1013-1017,1020-1023,1025-1028
+include/paimon/defs.h
+  s_f88172745a03a7::t_8f17e8737fc0c5 740-745
+docs/source/user_guide/global_index.rst
+  s_f88172745a03a7::t_76a37e1c53997d 375-376
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "9b5b2e8987f6cdfd894105cdc80def88f041c0f8",
+  "prompts": {},
+  "sessions": {
+    "s_f88172745a03a7": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "b2e4b8a2-aaa7-4b6a-a377-73d8c35f7ecd",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": null
+    }
+  },
+  "trace_turns": {
+    "t_124ab9ba06fa38": 13,
+    "t_1c23c737050768": 13,
+    "t_4362002107f446": 16,
+    "t_6bc626988fd66d": 13,
+    "t_761752a03b9459": 13,
+    "t_76a37e1c53997d": 13,
+    "t_8db847cd19e294": 16,
+    "t_8f17e8737fc0c5": 13,
+    "t_954fb6f86164bb": 13,
+    "t_a8e66b211e4b6f": 13,
+    "t_b5229c6caf3e33": 16,
+    "t_c20c748eadae78": 13,
+    "t_c4ddc48dd64e1f": 16,
+    "t_d014ca2ebae30c": 13,
+    "t_d942ee1f755a9c": 13,
+    "t_f11c99e8c62d10": 13
+  }
+}

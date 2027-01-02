@@ -1,0 +1,70 @@
+src/paimon/core/index/pk/primary_key_index_definitions.h
+  s_f88172745a03a7::t_53c76b028fd2f4 42-46
+  s_f88172745a03a7::t_35564b23c1c6de 47-49
+src/paimon/core/schema/schema_validation.cpp
+  s_f88172745a03a7::t_cca49201cdfb7a 720-721,759-760
+src/paimon/core/index/pk/primary_key_index_definitions.cpp
+  s_f88172745a03a7::t_d4e29622124bb5 206-208
+  s_f88172745a03a7::t_80adabccf64d2d 57,60,63,65,67-89,136-138,140-141,145,150,155,163-172,176,178-203,209-233,236,248-249,253,288-289,292,298-316,321
+  s_f88172745a03a7::t_12cb32173b1f22 27,44,47-48,50-51,54-56,58-59,61-62,64,66,204-205,317-320,322
+docs/source/user_guide/primary_key_global_index.rst
+  s_f88172745a03a7::t_b2c48c15a5754c 85-96
+  s_f88172745a03a7::t_e2f3bfa631bdb3 83-84
+src/paimon/core/schema/schema_validation_test.cpp
+  s_f88172745a03a7::t_f60e08c6e8d9e7 34,1601-1611,1615-1626,1630-1638,1642-1646
+  s_f88172745a03a7::t_d4e29622124bb5 1612-1614,1627-1629,1639-1641
+  s_f88172745a03a7::t_00d4bb5f5a099d 1647-1648
+src/paimon/core/index/pk/primary_key_index_definitions_test.cpp
+  s_f88172745a03a7::t_d4e29622124bb5 219-224,319-324
+  s_f88172745a03a7::t_0eeb51b739deb8 217-218,233-314,326,329,344,346-417,422-423
+  s_f88172745a03a7::t_c2b36aaa963cc4 216,225-232,315-318,325,327-328,330-343,345,418-421,424
+src/paimon/core/table/source/data_evolution_full_text_read_test.cpp
+  s_f88172745a03a7::t_47047facefdaa8 40,988-989,991-1041,1046-1066,1072-1074,1077
+  s_f88172745a03a7::t_2a6e5e5b3e38c0 1067-1071
+  s_f88172745a03a7::t_230f0f145e0c00 1075-1076
+src/paimon/core/table/source/full_text_search_builder.cpp
+  s_f88172745a03a7::t_7028f8d6a77076 122
+docs/source/user_guide/global_index.rst
+  s_e81645edbc66ae::t_1ca669195ce2fd 375-376
+include/paimon/defs.h
+  s_e81645edbc66ae::t_ebf0d9604f33fc 743-748
+include/paimon/table/source/full_text_search_builder.h
+  s_e81645edbc66ae::t_a6e52d14a7579b 120-121
+src/paimon/common/defs.cpp
+  s_e81645edbc66ae::t_b7e0d7b6d2eddd 193
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "f0d79f43973ac3f34f00a1a4cc1eee7b2c02faed",
+  "prompts": {},
+  "sessions": {
+    "s_e81645edbc66ae": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b809-306b-7322-b580-f22b7000f3a1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    },
+    "s_f88172745a03a7": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "b2e4b8a2-aaa7-4b6a-a377-73d8c35f7ecd",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "Nicholas Jiang <nicholasjiang@apache.org>"
+    }
+  },
+  "trace_turns": {
+    "t_0eeb51b739deb8": 29,
+    "t_47047facefdaa8": 29,
+    "t_53c76b028fd2f4": 29,
+    "t_7028f8d6a77076": 29,
+    "t_80adabccf64d2d": 29,
+    "t_b2c48c15a5754c": 29,
+    "t_cca49201cdfb7a": 29,
+    "t_d4e29622124bb5": 29,
+    "t_f60e08c6e8d9e7": 29
+  }
+}

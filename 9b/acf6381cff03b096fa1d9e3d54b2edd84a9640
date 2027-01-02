@@ -1,0 +1,114 @@
+src/paimon/format/nimble/nimble_column_writer.cpp
+  h_9e29ead854b7fd 1-741
+src/paimon/format/nimble/nimble_flatbuffers.h
+  h_9e29ead854b7fd 1-210
+src/paimon/format/nimble/nimble_column_writer.h
+  h_9e29ead854b7fd 1-70
+src/paimon/format/nimble/nimble_format_defs.h
+  h_9e29ead854b7fd 1-42,58
+  h_9e29ead854b7fd 43-57
+src/paimon/format/nimble/nimble_compression.h
+  h_9e29ead854b7fd 1-71
+src/paimon/format/nimble/nimble_compression.cpp
+  h_9e29ead854b7fd 1-171
+src/paimon/format/nimble/nimble_file_format.cpp
+  h_9e29ead854b7fd 1-63
+src/paimon/format/nimble/nimble_file_batch_reader.cpp
+  h_9e29ead854b7fd 1-41,43-102,106-167,181-189,197-246,248-256,265-331,336-384,388-411,413-428
+  h_9e29ead854b7fd 42,103-105,168-180,190-196,247,257-264,332-335,385-387,412
+src/paimon/format/nimble/nimble_format_writer.h
+  h_9e29ead854b7fd 1-92,94-101
+  h_9e29ead854b7fd 93
+test/generate_coverage.sh
+  h_9e29ead854b7fd 35
+src/paimon/format/nimble/nimble_metadata.cpp
+  h_9e29ead854b7fd 1-618
+docs/source/build_system.rst
+  h_9e29ead854b7fd 117
+src/paimon/format/nimble/nimble_tablet_writer.cpp
+  h_9e29ead854b7fd 1-241
+src/paimon/format/nimble/nimble_decoder.h
+  h_9e29ead854b7fd 1-105
+src/paimon/format/nimble/nimble_schema.h
+  h_9e29ead854b7fd 1-80
+src/paimon/format/nimble/nimble_stats.h
+  h_9e29ead854b7fd 1-112
+src/paimon/format/nimble/nimble_tablet_reader.h
+  h_9e29ead854b7fd 1-77,83-93,95-108
+  h_9e29ead854b7fd 78-82,94
+src/paimon/format/nimble/nimble_flatbuffers.cpp
+  h_9e29ead854b7fd 1-341
+src/paimon/format/nimble/nimble_file_format_factory.h
+  h_9e29ead854b7fd 1-42
+src/paimon/format/nimble/CMakeLists.txt
+  h_9e29ead854b7fd 1-68
+src/paimon/format/nimble/nimble_column_reader.cpp
+  h_9e29ead854b7fd 1-550
+CMakeLists.txt
+  h_9e29ead854b7fd 63,102-104,418-421,496-502,609-611
+src/paimon/format/nimble/nimble_types.h
+  h_9e29ead854b7fd 1-205
+src/paimon/format/nimble/nimble_stats_extractor.cpp
+  h_9e29ead854b7fd 1-59
+src/paimon/format/nimble/nimble_reader_builder.h
+  h_9e29ead854b7fd 1-56
+src/paimon/format/nimble/nimble_encoder.h
+  h_9e29ead854b7fd 1-60
+src/paimon/format/nimble/nimble_file_format.h
+  h_9e29ead854b7fd 1-55
+src/paimon/format/nimble/nimble_file_format_test.cpp
+  h_9e29ead854b7fd 1-54,56-159,161-194,196-262,266-369,373-394,396-397,399,402,408-409,412-414,423-554
+  h_9e29ead854b7fd 55,160,195,263-265,370-372,395,398,400-401,403-407,410-411,415-422
+src/paimon/format/nimble/nimble_decoder.cpp
+  h_9e29ead854b7fd 1-779
+src/paimon/format/nimble/nimble_stats.cpp
+  h_9e29ead854b7fd 1-736
+docs/source/building.rst
+  h_9e29ead854b7fd 193-194
+src/paimon/format/nimble/nimble_file_format_factory.cpp
+  h_9e29ead854b7fd 1-36
+src/paimon/format/nimble/nimble_writer_builder.h
+  h_9e29ead854b7fd 1-56
+docs/source/api/file_format.rst
+  h_9e29ead854b7fd 160-199
+src/paimon/format/nimble/nimble_writer_builder.cpp
+  h_9e29ead854b7fd 1-79
+src/paimon/format/nimble/nimble_encoder.cpp
+  h_9e29ead854b7fd 1-623
+src/paimon/format/nimble/nimble_encoding_test.cpp
+  h_9e29ead854b7fd 1-632
+src/paimon/format/nimble/nimble_tablet_writer.h
+  h_9e29ead854b7fd 1-100
+src/paimon/format/nimble/nimble_column_reader.h
+  h_9e29ead854b7fd 1-116
+src/paimon/format/nimble/nimble_schema.cpp
+  h_9e29ead854b7fd 1-465
+src/paimon/format/nimble/nimble_bytes.h
+  h_9e29ead854b7fd 1-150
+src/paimon/format/nimble/nimble_file_batch_reader.h
+  h_9e29ead854b7fd 1-31,33-89,92-115,117-129,134-136
+  h_9e29ead854b7fd 32,90-91,116,130-133
+src/paimon/format/nimble/nimble_format_writer.cpp
+  h_9e29ead854b7fd 1-108,110-173,175-229
+  h_9e29ead854b7fd 109,174
+src/paimon/format/nimble/nimble_stats_extractor.h
+  h_9e29ead854b7fd 1-57
+ci/scripts/build_paimon.sh
+  h_9e29ead854b7fd 161
+src/paimon/format/nimble/nimble_tablet_reader.cpp
+  h_9e29ead854b7fd 1-66,68-271
+  h_9e29ead854b7fd 67
+src/paimon/format/nimble/nimble_metadata.h
+  h_9e29ead854b7fd 1-132
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9bacf6381cff03b096fa1d9e3d54b2edd84a9640",
+  "prompts": {},
+  "humans": {
+    "h_9e29ead854b7fd": {
+      "author": "Nicholas Jiang <programgeek@163.com>"
+    }
+  }
+}

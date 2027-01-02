@@ -1,0 +1,55 @@
+src/paimon/core/append/append_only_writer.h
+  s_f88172745a03a7::t_2e6cd10b8f1e49 31,163,180-181
+src/paimon/common/utils/linked_hash_map.h
+  s_f88172745a03a7::t_307ea0cef2d2be 75-79
+src/paimon/core/append/append_only_writer_test.cpp
+  s_f88172745a03a7::t_24e7f6fb33341e 688,712-714,730-731,737-739,747,771-773,785-786,792,800-802,812,815-817,820-821,824,826,829
+  s_f88172745a03a7::t_e4f3eb4aadc3b7 60-61,63-64,66,666-676,685-687,689-711,715-729,732-736,740-746,748-758,761-770,774-776
+  s_f88172745a03a7::t_80388aee407b45 759-760
+  s_f88172745a03a7::t_499c9dbf0e21dd 777-778
+  s_f88172745a03a7::t_a1b31d91b9308a 793-797
+  s_f88172745a03a7::t_93c866b407db4b 328-342,677-684,787-791,813-814,818-819,822-823,827-828,830-832
+src/paimon/common/utils/linked_hash_map_test.cpp
+  s_f88172745a03a7::t_9d47e388b01069 106-111
+  s_f88172745a03a7::t_6f2b3717505e22 112-115
+src/paimon/core/operation/append_only_file_store_write_test.cpp
+  s_f88172745a03a7::t_a1b31d91b9308a 1524-1525,1550-1553
+  s_f88172745a03a7::t_9aee665fadf3c1 1594-1596
+  s_f88172745a03a7::t_65727cacaab0f1 1580
+  s_f88172745a03a7::t_4b19dc652003b4 1493-1523,1526-1549,1554-1579,1581-1593
+src/paimon/core/append/append_only_writer.cpp
+  s_f88172745a03a7::t_e6bf6ad4bef49a 288-298,319-337,553,558-559
+  s_f88172745a03a7::t_88b1fc3cd12c53 314,554-556
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "f06121a341c47e74e461a204e38189318edaa57d",
+  "prompts": {},
+  "sessions": {
+    "s_f88172745a03a7": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "b2e4b8a2-aaa7-4b6a-a377-73d8c35f7ecd",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": null
+    }
+  },
+  "trace_turns": {
+    "t_24e7f6fb33341e": 4,
+    "t_2e6cd10b8f1e49": 2,
+    "t_307ea0cef2d2be": 2,
+    "t_4b19dc652003b4": 4,
+    "t_65727cacaab0f1": 5,
+    "t_6f2b3717505e22": 4,
+    "t_80388aee407b45": 3,
+    "t_88b1fc3cd12c53": 4,
+    "t_93c866b407db4b": 7,
+    "t_9aee665fadf3c1": 2,
+    "t_9d47e388b01069": 2,
+    "t_a1b31d91b9308a": 4,
+    "t_e4f3eb4aadc3b7": 2,
+    "t_e6bf6ad4bef49a": 2
+  }
+}
